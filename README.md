@@ -2,7 +2,7 @@
 
 Research implementation of [*SCAPE: Condition-Checked Story Graphs for Interactive Video World Models*](https://arxiv.org/abs/2611.40523) (ICCE 2027).
 
-[Recompute results](#recompute-the-paper-results) · [Replay the controller](#try-the-controller) · [Citation](CITATION.cff)
+[Recompute results](#recompute-the-paper-results) · [Replay the controller](#try-the-controller) · [Citation](#citation)
 
 SCAPE turns a short story into a graph of scenes with starting images and visible landmarks. During play, the controller stages cues to bring a landmark into view and uses the video to choose an edge at a fork. It switches scenes when two consecutive checks confirm arrival at the landmark. LingBot-World 2.0 generates the video from player input.
 
@@ -51,10 +51,24 @@ The output records cue staging and a transition from `room` to `hall` at a chunk
 - The [story controller](scape_story/controller.py) applies cues and validates transitions. The [arrival gate](scape_gateway/arrival.py) handles branch selection and the separate visual arrival check.
 - The [WASD server](wasd_server.py) streams LingBot video to the browser and applies scene transitions.
 
-## Citation and credits
-
-Please cite the paper by Chanyeong Lim, Sumin Lee, Eunji Lee, Hyuk-Jae Lee and Nam-Joon Kim. Citation metadata is in [CITATION.cff](CITATION.cff).
+## License and credits
 
 The video backbone and base inference code come from [LingBot-World 2.0 by the Robbyant Team](https://github.com/Robbyant/lingbot-world-v2). Please also cite the [LingBot-World 2.0 paper](https://arxiv.org/abs/2607.07534) when using that backbone.
 
 Original SCAPE contributions and LingBot adaptations are shared under [CC BY-NC-SA 4.0](LICENSE.txt), which requires attribution, noncommercial use and the same license when sharing adaptations. See [licenses and notices](NOTICE.md) for the scope of the SCAPE license, the pinned LingBot source, modifications and other third-party terms.
+
+## Citation
+
+If you use SCAPE in your research, please cite the paper.
+
+```bibtex
+@misc{lim2026scape,
+  title         = {{SCAPE}: Condition-Checked Story Graphs for Interactive Video World Models},
+  author        = {Lim, Chanyeong and Lee, Sumin and Lee, Eunji and Lee, Hyuk-Jae and Kim, Nam-Joon},
+  year          = {2026},
+  eprint        = {2611.40523},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.HC},
+  url           = {https://arxiv.org/abs/2611.40523}
+}
+```
