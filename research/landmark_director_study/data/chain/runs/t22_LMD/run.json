@@ -1,0 +1,20 @@
+{
+  "premise_id": "t22",
+  "arm": "LMD",
+  "played_seconds": 241.45,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "arcade_hall",
+      "target_node_id": "prize_room",
+      "applied_before_chunk": 23,
+      "request_id": "qwen-0220179464ea4d02b15372c4707a97dd"
+    },
+    {
+      "source_node_id": "prize_room",
+      "target_node_id": "karaoke_stage",
+      "applied_before_chunk": 41,
+      "request_id": "qwen-3077d6c95e4f4b0b8ca6ac84fd827f5c"
+    }
+  ]
+}

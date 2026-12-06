@@ -1,0 +1,14 @@
+{
+  "premise_id": "f13",
+  "arm": "HED",
+  "played_seconds": 240.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "stone_hall",
+      "target_node_id": "cloud_island",
+      "applied_before_chunk": 27,
+      "request_id": "qwen-eaa23df111a4408b9da91ecd8f4a40cc"
+    }
+  ]
+}

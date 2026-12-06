@@ -1,0 +1,14 @@
+{
+  "premise_id": "f05",
+  "arm": "OBS",
+  "played_seconds": 240.34,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "riverbank_choice",
+      "target_node_id": "wildflower_meadow",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-75ffd94ed8074203ba4f94729cc7c07b"
+    }
+  ]
+}

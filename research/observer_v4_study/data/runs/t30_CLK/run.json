@@ -1,0 +1,20 @@
+{
+  "premise_id": "t30",
+  "arm": "CLK",
+  "played_seconds": 240.56,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "violet_desert",
+      "target_node_id": "oasis_pool",
+      "applied_before_chunk": 23,
+      "request_id": "clock-fa1834f020aa491fa0d2c82d3fca0378"
+    },
+    {
+      "source_node_id": "oasis_pool",
+      "target_node_id": "hall_of_light",
+      "applied_before_chunk": 46,
+      "request_id": "clock-be6230836452421db0fcbb2ef4eb0079"
+    }
+  ]
+}

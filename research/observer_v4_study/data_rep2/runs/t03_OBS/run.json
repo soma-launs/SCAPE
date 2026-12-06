@@ -1,0 +1,20 @@
+{
+  "premise_id": "t03",
+  "arm": "OBS",
+  "played_seconds": 241.66,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "violin_workshop",
+      "target_node_id": "varnish_room",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-28fb2be4acbc44ed95b95f487ea6009b"
+    },
+    {
+      "source_node_id": "varnish_room",
+      "target_node_id": "concert_room",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-389a1acc560646a1aa8841541f34107e"
+    }
+  ]
+}

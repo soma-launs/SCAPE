@@ -1,0 +1,20 @@
+{
+  "premise_id": "t06",
+  "arm": "CLK",
+  "played_seconds": 241.67,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "lab",
+      "target_node_id": "greenhouse",
+      "applied_before_chunk": 26,
+      "request_id": "clock-1da3998fb25e484b8629433a6af56280"
+    },
+    {
+      "source_node_id": "greenhouse",
+      "target_node_id": "rooftop",
+      "applied_before_chunk": 51,
+      "request_id": "clock-26f02bc2d57a4fc8973e89c70d7999ec"
+    }
+  ]
+}

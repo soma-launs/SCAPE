@@ -1,0 +1,20 @@
+{
+  "premise_id": "t17",
+  "arm": "CLK",
+  "played_seconds": 241.61,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "depot_yard",
+      "target_node_id": "open_bus_interior",
+      "applied_before_chunk": 25,
+      "request_id": "clock-bc816e90c75b4a62abb5c71bbc4ad01e"
+    },
+    {
+      "source_node_id": "open_bus_interior",
+      "target_node_id": "wash_bay",
+      "applied_before_chunk": 48,
+      "request_id": "clock-4393102925804fdeb96317b3681a1c11"
+    }
+  ]
+}

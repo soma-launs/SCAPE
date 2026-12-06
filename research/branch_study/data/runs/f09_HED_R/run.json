@@ -1,0 +1,14 @@
+{
+  "premise_id": "f09",
+  "arm": "HED",
+  "played_seconds": 240.19,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "subway_hall",
+      "target_node_id": "platform_train",
+      "applied_before_chunk": 21,
+      "request_id": "qwen-5df58cfbe2014f7fa560c37340ed71c2"
+    }
+  ]
+}

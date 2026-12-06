@@ -1,0 +1,14 @@
+{
+  "premise_id": "f04",
+  "arm": "OBS",
+  "played_seconds": 242.05,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "farmhouse_hallway",
+      "target_node_id": "pantry_herbs",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-24059a67157b48f29262bfc9d74c10f8"
+    }
+  ]
+}

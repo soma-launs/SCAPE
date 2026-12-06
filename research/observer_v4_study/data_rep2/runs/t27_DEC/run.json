@@ -1,0 +1,14 @@
+{
+  "premise_id": "t27",
+  "arm": "DEC",
+  "played_seconds": 241.97,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "tunnel_of_trinkets",
+      "target_node_id": "cavern_pool_market",
+      "applied_before_chunk": 92,
+      "request_id": "qwen-d84893b7c4a2455b8bd537402b416784"
+    }
+  ]
+}

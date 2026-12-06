@@ -1,0 +1,20 @@
+{
+  "premise_id": "t29",
+  "arm": "DEC",
+  "played_seconds": 240.72,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "pumpkin_field",
+      "target_node_id": "pumpkin_kitchen",
+      "applied_before_chunk": 34,
+      "request_id": "qwen-21c44ae0f382401db35ed017ac996441"
+    },
+    {
+      "source_node_id": "pumpkin_kitchen",
+      "target_node_id": "glowing_willow_path",
+      "applied_before_chunk": 72,
+      "request_id": "qwen-ffdf34e364aa4df48203aba8f60c75e1"
+    }
+  ]
+}

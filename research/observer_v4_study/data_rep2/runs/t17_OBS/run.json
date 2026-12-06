@@ -1,0 +1,20 @@
+{
+  "premise_id": "t17",
+  "arm": "OBS",
+  "played_seconds": 240.08,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "depot_yard",
+      "target_node_id": "open_bus_interior",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-280e1a6d74834d7d85b8cec5a179a08d"
+    },
+    {
+      "source_node_id": "open_bus_interior",
+      "target_node_id": "wash_bay",
+      "applied_before_chunk": 29,
+      "request_id": "qwen-68ef598b605f4a34b2cdd70d3812f4c0"
+    }
+  ]
+}

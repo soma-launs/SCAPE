@@ -1,0 +1,14 @@
+{
+  "premise_id": "f07",
+  "arm": "OBS",
+  "played_seconds": 241.81,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "snowy_pass",
+      "target_node_id": "frozen_lake",
+      "applied_before_chunk": 14,
+      "request_id": "qwen-c21811b9fbd3409bbc86e31f8f9dbe47"
+    }
+  ]
+}

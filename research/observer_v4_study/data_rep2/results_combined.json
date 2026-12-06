@@ -1,0 +1,280 @@
+{
+ "arms": [
+  "CLK",
+  "OBS",
+  "DEC"
+ ],
+ "worlds": 32,
+ "by_arm": {
+  "CLK": {
+   "rep1": {
+    "grounded": 42,
+    "premature": 23,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "median_scene_s": 45.8
+   },
+   "rep2": {
+    "grounded": 38,
+    "premature": 27,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "median_scene_s": 46.4
+   }
+  },
+  "OBS": {
+   "rep1": {
+    "grounded": 32,
+    "premature": 32,
+    "undecided": 1,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "median_scene_s": 27.4
+   },
+   "rep2": {
+    "grounded": 30,
+    "premature": 34,
+    "undecided": 1,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "median_scene_s": 27.12
+   }
+  },
+  "DEC": {
+   "rep1": {
+    "grounded": 54,
+    "premature": 3,
+    "undecided": 0,
+    "missed": 2,
+    "unmet": 5,
+    "unreached": 1,
+    "confirmed": 57,
+    "median_scene_s": 42.0
+   },
+   "rep2": {
+    "grounded": 49,
+    "premature": 7,
+    "undecided": 0,
+    "missed": 2,
+    "unmet": 6,
+    "unreached": 1,
+    "confirmed": 56,
+    "median_scene_s": 45.15
+   }
+  }
+ },
+ "paired_mean_over_reps": {
+  "premature": {
+   "DEC-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.0781,
+    "second_mean": 0.3828,
+    "mean_difference": -0.3047,
+    "bootstrap_95": [
+     -0.4141,
+     -0.1953
+    ],
+    "sign_flip_p": 2e-05,
+    "first_higher": 2,
+    "second_higher": 20,
+    "tied": 10
+   },
+   "DEC-OBS": {
+    "n_worlds": 32,
+    "first_mean": 0.0781,
+    "second_mean": 0.5104,
+    "mean_difference": -0.4323,
+    "bootstrap_95": [
+     -0.5469,
+     -0.3203
+    ],
+    "sign_flip_p": 0.0,
+    "first_higher": 0,
+    "second_higher": 23,
+    "tied": 9
+   },
+   "OBS-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.5104,
+    "second_mean": 0.3828,
+    "mean_difference": 0.1276,
+    "bootstrap_95": [
+     0.0156,
+     0.2422
+    ],
+    "sign_flip_p": 0.04385,
+    "first_higher": 13,
+    "second_higher": 7,
+    "tied": 12
+   }
+  },
+  "grounded": {
+   "DEC-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.7891,
+    "second_mean": 0.6172,
+    "mean_difference": 0.1719,
+    "bootstrap_95": [
+     0.0625,
+     0.2734
+    ],
+    "sign_flip_p": 0.00665,
+    "first_higher": 17,
+    "second_higher": 4,
+    "tied": 11
+   },
+   "DEC-OBS": {
+    "n_worlds": 32,
+    "first_mean": 0.7891,
+    "second_mean": 0.474,
+    "mean_difference": 0.3151,
+    "bootstrap_95": [
+     0.2057,
+     0.4245
+    ],
+    "sign_flip_p": 1e-05,
+    "first_higher": 21,
+    "second_higher": 2,
+    "tied": 9
+   },
+   "OBS-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.474,
+    "second_mean": 0.6172,
+    "mean_difference": -0.1432,
+    "bootstrap_95": [
+     -0.2578,
+     -0.0365
+    ],
+    "sign_flip_p": 0.01905,
+    "first_higher": 7,
+    "second_higher": 14,
+    "tied": 11
+   }
+  },
+  "net": {
+   "DEC-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.7109,
+    "second_mean": 0.2344,
+    "mean_difference": 0.4766,
+    "bootstrap_95": [
+     0.2734,
+     0.6797
+    ],
+    "sign_flip_p": 0.00016,
+    "first_higher": 20,
+    "second_higher": 4,
+    "tied": 8
+   },
+   "DEC-OBS": {
+    "n_worlds": 32,
+    "first_mean": 0.7109,
+    "second_mean": -0.0365,
+    "mean_difference": 0.7474,
+    "bootstrap_95": [
+     0.5365,
+     0.9609
+    ],
+    "sign_flip_p": 0.0,
+    "first_higher": 23,
+    "second_higher": 1,
+    "tied": 8
+   },
+   "OBS-CLK": {
+    "n_worlds": 32,
+    "first_mean": -0.0365,
+    "second_mean": 0.2344,
+    "mean_difference": -0.2708,
+    "bootstrap_95": [
+     -0.5,
+     -0.0521
+    ],
+    "sign_flip_p": 0.02959,
+    "first_higher": 7,
+    "second_higher": 14,
+    "tied": 11
+   }
+  },
+  "committed": {
+   "DEC-CLK": {
+    "n_worlds": 32,
+    "first_mean": 0.8672,
+    "second_mean": 1.0,
+    "mean_difference": -0.1328,
+    "bootstrap_95": [
+     -0.2109,
+     -0.0625
+    ],
+    "sign_flip_p": 0.00098,
+    "first_higher": 0,
+    "second_higher": 11,
+    "tied": 21
+   },
+   "DEC-OBS": {
+    "n_worlds": 32,
+    "first_mean": 0.8672,
+    "second_mean": 1.0,
+    "mean_difference": -0.1328,
+    "bootstrap_95": [
+     -0.2109,
+     -0.0625
+    ],
+    "sign_flip_p": 0.00098,
+    "first_higher": 0,
+    "second_higher": 11,
+    "tied": 21
+   },
+   "OBS-CLK": {
+    "n_worlds": 32,
+    "first_mean": 1.0,
+    "second_mean": 1.0,
+    "mean_difference": 0.0,
+    "bootstrap_95": [
+     0.0,
+     0.0
+    ],
+    "sign_flip_p": 1.0,
+    "first_higher": 0,
+    "second_higher": 0,
+    "tied": 32
+   }
+  }
+ },
+ "replicate_agreement": {
+  "CLK": {
+   "premature_per_world_spearman": 0.527,
+   "premature_per_world_equal": 22,
+   "premature_total_rep1_rep2": [
+    23,
+    27
+   ]
+  },
+  "OBS": {
+   "premature_per_world_spearman": 0.565,
+   "premature_per_world_equal": 21,
+   "premature_total_rep1_rep2": [
+    32,
+    34
+   ]
+  },
+  "DEC": {
+   "premature_per_world_spearman": 0.111,
+   "premature_per_world_equal": 25,
+   "premature_total_rep1_rep2": [
+    3,
+    7
+   ]
+  }
+ }
+}

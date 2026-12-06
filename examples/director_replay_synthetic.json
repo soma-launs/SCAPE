@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "name": "synthetic_door_cue",
+  "provenance": "synthetic",
+  "oracle": {
+    "mode": "stage_then_commit",
+    "cue_after_stage_video_frames": 8,
+    "omit_observations": false
+  },
+  "initial_variables": {},
+  "graph": {
+    "schema_version": 1,
+    "story_id": "synthetic_door_latency",
+    "initial_node_id": "room",
+    "background_prompt": "First-person eye-level photorealistic view with an upright camera.",
+    "nodes": [
+      {"id": "room", "prompt": "A quiet room with grey walls."},
+      {"id": "hall", "prompt": "A bright stone hall."}
+    ],
+    "edges": [
+      {
+        "id": "room_to_hall",
+        "source": "room",
+        "target": "hall",
+        "event_id": "door_approach",
+        "transition_mode": "prompt_only",
+        "trigger_type": "visual_observation",
+        "required_observations": ["door_fills_view"],
+        "min_confidence": 0.82,
+        "lead_in": {
+          "prompts": ["A faint red light outlines a far door.", "The same red door grows large in the room."],
+          "stage_interval_chunks": 2,
+          "timeout_chunks": 12,
+          "min_confidence": 0.55
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t18",
+  "arm": "CLK",
+  "played_seconds": 240.8,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "museum_hall",
+      "target_node_id": "carriage_corridor",
+      "applied_before_chunk": 25,
+      "request_id": "clock-08118d83124740c68bc3f2a2e302c607"
+    },
+    {
+      "source_node_id": "carriage_corridor",
+      "target_node_id": "station_platform",
+      "applied_before_chunk": 50,
+      "request_id": "clock-7930a87e3e7c492ca8acad9d1601a3e7"
+    }
+  ]
+}

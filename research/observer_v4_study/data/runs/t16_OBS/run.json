@@ -1,0 +1,20 @@
+{
+  "premise_id": "t16",
+  "arm": "OBS",
+  "played_seconds": 240.56,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "lagoon_beach",
+      "target_node_id": "stilt_hut_interior",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-83c3f67b7a474837b1666a4839cafdb0"
+    },
+    {
+      "source_node_id": "stilt_hut_interior",
+      "target_node_id": "palm_islet",
+      "applied_before_chunk": 38,
+      "request_id": "qwen-88f5a4e43cf64db5aa5167188ff53f0f"
+    }
+  ]
+}

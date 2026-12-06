@@ -1,0 +1,20 @@
+{
+  "premise_id": "t06",
+  "arm": "OBS",
+  "played_seconds": 241.83,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "lab",
+      "target_node_id": "greenhouse",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-c2deca97a8954e3ba5cd5aa822dae6e7"
+    },
+    {
+      "source_node_id": "greenhouse",
+      "target_node_id": "rooftop",
+      "applied_before_chunk": 37,
+      "request_id": "qwen-12e9e6aef11d46d9a1d745188aaf5be1"
+    }
+  ]
+}

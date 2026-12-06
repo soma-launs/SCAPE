@@ -1,0 +1,20 @@
+{
+  "premise_id": "t26",
+  "arm": "OBS",
+  "played_seconds": 240.91,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "lunar_plain",
+      "target_node_id": "lighthouse_interior",
+      "applied_before_chunk": 20,
+      "request_id": "qwen-8a71957134884245904d22b6dd7204fc"
+    },
+    {
+      "source_node_id": "lighthouse_interior",
+      "target_node_id": "star_balcony",
+      "applied_before_chunk": 39,
+      "request_id": "qwen-38507590d3924f2eade7417600b2a2f7"
+    }
+  ]
+}

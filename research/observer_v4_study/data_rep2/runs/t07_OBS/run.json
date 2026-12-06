@@ -1,0 +1,20 @@
+{
+  "premise_id": "t07",
+  "arm": "OBS",
+  "played_seconds": 241.09,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "armoury",
+      "target_node_id": "great_hall",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-21735f0fec9d48c9823f61fa21cc4b1d"
+    },
+    {
+      "source_node_id": "great_hall",
+      "target_node_id": "tower_room",
+      "applied_before_chunk": 35,
+      "request_id": "qwen-dc34b5257b464338b665cfcda9445d0c"
+    }
+  ]
+}

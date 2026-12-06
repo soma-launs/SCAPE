@@ -1,0 +1,20 @@
+{
+  "premise_id": "t09",
+  "arm": "CLK",
+  "played_seconds": 240.53,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "mirrored_flats",
+      "target_node_id": "bus_interior",
+      "applied_before_chunk": 25,
+      "request_id": "clock-4ce2dbb096754ad4885efc3ab07b2ab8"
+    },
+    {
+      "source_node_id": "bus_interior",
+      "target_node_id": "cactus_island",
+      "applied_before_chunk": 50,
+      "request_id": "clock-d2c1c224a21d494b998dbf5e9a63c8e7"
+    }
+  ]
+}

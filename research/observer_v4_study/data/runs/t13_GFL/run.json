@@ -1,0 +1,20 @@
+{
+  "premise_id": "t13",
+  "arm": "GFL",
+  "played_seconds": 241.0,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "olive_path",
+      "target_node_id": "chapel_interior",
+      "applied_before_chunk": 35,
+      "request_id": "qwen-dcdaedc73b4043a5979284266887d8c5"
+    },
+    {
+      "source_node_id": "chapel_interior",
+      "target_node_id": "sea_terrace",
+      "applied_before_chunk": 74,
+      "request_id": "qwen-b2b9829fc9dd4b53a78463141023f958"
+    }
+  ]
+}

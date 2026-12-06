@@ -1,0 +1,20 @@
+{
+  "premise_id": "t27",
+  "arm": "D35",
+  "played_seconds": 240.8,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "tunnel_of_trinkets",
+      "target_node_id": "cavern_pool_market",
+      "applied_before_chunk": 46,
+      "request_id": "qwen-0c2d0009b7be431f9476f446cd7e282b"
+    },
+    {
+      "source_node_id": "cavern_pool_market",
+      "target_node_id": "clockmakers_den",
+      "applied_before_chunk": 70,
+      "request_id": "qwen-5e5cda6ee86a4ac6b47122ef3bf1e5fb"
+    }
+  ]
+}

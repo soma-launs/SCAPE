@@ -1,0 +1,20 @@
+{
+  "premise_id": "t05",
+  "arm": "DEC",
+  "played_seconds": 240.28,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "printing_hall",
+      "target_node_id": "paper_store",
+      "applied_before_chunk": 23,
+      "request_id": "qwen-fce6713328b8443f9636eefb18e9c8d5"
+    },
+    {
+      "source_node_id": "paper_store",
+      "target_node_id": "rooftop_sign",
+      "applied_before_chunk": 38,
+      "request_id": "qwen-b816e1ae28114df0a87f849b4a031969"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t04",
+  "arm": "OBS",
+  "played_seconds": 241.58,
+  "last_chunk": 121,
+  "commits": [
+    {
+      "source_node_id": "lodge_hall",
+      "target_node_id": "dining_room",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-b0ad11640cf046508e927fc5432492d6"
+    },
+    {
+      "source_node_id": "dining_room",
+      "target_node_id": "snowy_terrace",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-633ec831ed4840069f72b62a04a8ab9e"
+    }
+  ]
+}

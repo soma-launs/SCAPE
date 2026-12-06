@@ -1,0 +1,20 @@
+{
+  "premise_id": "t10",
+  "arm": "OBS",
+  "played_seconds": 241.03,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "fjord_path",
+      "target_node_id": "boathouse_interior",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-da7abe1f32b54db1b016f92c27427da0"
+    },
+    {
+      "source_node_id": "boathouse_interior",
+      "target_node_id": "pier_ferry",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-a198dbda066e4d829acfa38d0ba565a0"
+    }
+  ]
+}

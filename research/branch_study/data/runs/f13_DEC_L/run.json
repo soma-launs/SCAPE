@@ -1,0 +1,14 @@
+{
+  "premise_id": "f13",
+  "arm": "DEC",
+  "played_seconds": 240.31,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "stone_hall",
+      "target_node_id": "observatory",
+      "applied_before_chunk": 27,
+      "request_id": "qwen-509ab59fe3244699be0fe6384cdf52f7"
+    }
+  ]
+}

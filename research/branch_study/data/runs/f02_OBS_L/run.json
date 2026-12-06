@@ -1,0 +1,14 @@
+{
+  "premise_id": "f02",
+  "arm": "OBS",
+  "played_seconds": 240.36,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "library_hall",
+      "target_node_id": "reading_room",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-efb8795650e24a99a4d7376b3a6ffe2d"
+    }
+  ]
+}

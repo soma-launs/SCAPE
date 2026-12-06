@@ -1,0 +1,14 @@
+{
+  "premise_id": "f05",
+  "arm": "OBS",
+  "played_seconds": 241.0,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "riverbank_choice",
+      "target_node_id": "crystal_chamber",
+      "applied_before_chunk": 25,
+      "request_id": "qwen-ce8757bb8d2c46b087c68b38d334d9b0"
+    }
+  ]
+}

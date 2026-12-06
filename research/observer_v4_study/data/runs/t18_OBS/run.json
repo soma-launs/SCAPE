@@ -1,0 +1,20 @@
+{
+  "premise_id": "t18",
+  "arm": "OBS",
+  "played_seconds": 240.22,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "museum_hall",
+      "target_node_id": "carriage_corridor",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-27c7608b71ba4c339714aa651602c0f5"
+    },
+    {
+      "source_node_id": "carriage_corridor",
+      "target_node_id": "station_platform",
+      "applied_before_chunk": 38,
+      "request_id": "qwen-50a4984eaf174e0781ae06333dce0275"
+    }
+  ]
+}

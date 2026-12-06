@@ -1,0 +1,198 @@
+{
+  "d01": {
+    "premise_id": "d01",
+    "category": "interior",
+    "title": "Two Ways from the Courtyard",
+    "creation_attempts": 1,
+    "export_sha256": "53eddbfabd7b60dc00fe608d1b0528bd3724ff5d7c7ec39059d36807e60d27ba",
+    "start_scene": "courtyard",
+    "scenes": {
+      "courtyard": "The Courtyard Choice",
+      "kitchen_hearth": "Kitchen Hearth",
+      "orchard_grove": "Apple Orchard"
+    },
+    "key_images": [
+      "courtyard",
+      "kitchen_hearth",
+      "orchard_grove"
+    ],
+    "fork": [
+      {
+        "edge_id": "courtyard_to_kitchen",
+        "source": "courtyard",
+        "target": "kitchen_hearth",
+        "condition": "Go through the red wooden door on the left.",
+        "side": "left",
+        "landmark": "the red wooden door",
+        "landmark_kind": "reach",
+        "key_image_x": 0.27,
+        "yaw": -20.8
+      },
+      {
+        "edge_id": "courtyard_to_orchard",
+        "source": "courtyard",
+        "target": "orchard_grove",
+        "condition": "Go through the tall iron gate on the right.",
+        "side": "right",
+        "landmark": "the tall iron gate",
+        "landmark_kind": "reach",
+        "key_image_x": 0.71,
+        "yaw": 19.2
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-20.8:3,w:147",
+      "right": "yaw19.2:3,w:147"
+    }
+  },
+  "d02": {
+    "premise_id": "d02",
+    "category": "fantasy",
+    "title": "The Split Cave",
+    "creation_attempts": 1,
+    "export_sha256": "de603e0919c8c618fc5ec67644ecf76907a1883ed529374815dcf79384f9ce57",
+    "start_scene": "split_cave_chamber",
+    "scenes": {
+      "split_cave_chamber": "The Split Cave",
+      "underground_lake": "Blue Tunnel Lake",
+      "forge_chamber": "Orange Tunnel Forge"
+    },
+    "key_images": [
+      "forge_chamber",
+      "split_cave_chamber",
+      "underground_lake"
+    ],
+    "fork": [
+      {
+        "edge_id": "choose_blue_tunnel",
+        "source": "split_cave_chamber",
+        "target": "underground_lake",
+        "condition": "Go into the blue-glowing tunnel on the left.",
+        "side": "left",
+        "landmark": "the blue-glowing tunnel",
+        "landmark_kind": "reach",
+        "key_image_x": 0.42,
+        "yaw": -7.5
+      },
+      {
+        "edge_id": "choose_orange_tunnel",
+        "source": "split_cave_chamber",
+        "target": "forge_chamber",
+        "condition": "Go into the orange-glowing tunnel on the right.",
+        "side": "right",
+        "landmark": "the orange-glowing tunnel",
+        "landmark_kind": "reach",
+        "key_image_x": 0.73,
+        "yaw": 20.8
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-7.5:3,w:147",
+      "right": "yaw20.8:3,w:147"
+    }
+  },
+  "d03": {
+    "premise_id": "d03",
+    "category": "urban",
+    "title": "Museum Hall",
+    "creation_attempts": 1,
+    "export_sha256": "41f3238dfbd9f5f57bf47c25eb263519ca972612aea7d2627517d519336fb1b0",
+    "start_scene": "museum_hall",
+    "scenes": {
+      "museum_hall": "Museum Hall",
+      "painting_gallery": "Painting Gallery",
+      "garden_fountain": "Garden Fountain"
+    },
+    "key_images": [
+      "garden_fountain",
+      "museum_hall",
+      "painting_gallery"
+    ],
+    "fork": [
+      {
+        "edge_id": "edge_hall_to_gallery",
+        "source": "museum_hall",
+        "target": "painting_gallery",
+        "condition": "Go up the wide staircase on the left.",
+        "side": "left",
+        "landmark": "the wide staircase",
+        "landmark_kind": "reach",
+        "key_image_x": 0.21,
+        "yaw": -25.6
+      },
+      {
+        "edge_id": "edge_hall_to_garden",
+        "source": "museum_hall",
+        "target": "garden_fountain",
+        "condition": "Go through the glass door on the right to the garden.",
+        "side": "right",
+        "landmark": "the glass door on the right",
+        "landmark_kind": "reach",
+        "key_image_x": 0.714,
+        "yaw": 19.5
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-25.6:3,w:147",
+      "right": "yaw19.5:3,w:147"
+    }
+  },
+  "d04": {
+    "premise_id": "d04",
+    "category": "nature",
+    "title": "Fork in the Trail",
+    "creation_attempts": 1,
+    "export_sha256": "6c7d25466d5967543d00bcf0f141cc486b6fa888db6bb3d5b08b141c2eac5c6f",
+    "start_scene": "forest_clearing_fork",
+    "scenes": {
+      "forest_clearing_fork": "Fork in the Trail",
+      "wooden_bridge": "Wooden Bridge",
+      "thatched_village": "Thatched Village",
+      "stone_tower": "Stone Tower",
+      "spiral_staircase": "Candlelit Stair"
+    },
+    "key_images": [
+      "forest_clearing_fork",
+      "spiral_staircase",
+      "stone_tower",
+      "thatched_village",
+      "wooden_bridge"
+    ],
+    "fork": [
+      {
+        "edge_id": "fork_to_bridge",
+        "source": "forest_clearing_fork",
+        "target": "wooden_bridge",
+        "condition": "Take the left path toward the wooden bridge.",
+        "side": "left",
+        "landmark": "the wooden bridge",
+        "landmark_kind": "reach",
+        "key_image_x": 0.18,
+        "yaw": -27.9
+      },
+      {
+        "edge_id": "fork_to_tower",
+        "source": "forest_clearing_fork",
+        "target": "stone_tower",
+        "condition": "Take the right path toward the stone tower.",
+        "side": "right",
+        "landmark": "the gray stone tower",
+        "landmark_kind": "reach",
+        "key_image_x": 0.73,
+        "yaw": 20.8
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-27.9:3,w:147",
+      "right": "yaw20.8:3,w:147"
+    }
+  }
+}

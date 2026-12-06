@@ -1,0 +1,20 @@
+{
+  "premise_id": "t15",
+  "arm": "LMD",
+  "played_seconds": 242.03,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "cherry_orchard_blossom_row",
+      "target_node_id": "farmyard_well_beehives",
+      "applied_before_chunk": 24,
+      "request_id": "qwen-79f27ec00b1143dc8dbe5e64fd86c044"
+    },
+    {
+      "source_node_id": "farmyard_well_beehives",
+      "target_node_id": "barn_hayloft_interior",
+      "applied_before_chunk": 44,
+      "request_id": "qwen-80b69910ba1240aea77c2104be498f09"
+    }
+  ]
+}

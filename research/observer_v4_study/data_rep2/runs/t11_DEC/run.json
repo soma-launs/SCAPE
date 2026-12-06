@@ -1,0 +1,20 @@
+{
+  "premise_id": "t11",
+  "arm": "DEC",
+  "played_seconds": 240.38,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "savanna_track",
+      "target_node_id": "tent_interior",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-6c7ea54b66f0481394c665d8cd5c3d17"
+    },
+    {
+      "source_node_id": "tent_interior",
+      "target_node_id": "lookout_platform",
+      "applied_before_chunk": 44,
+      "request_id": "qwen-9e262a43a6cf47429b435fd05601c440"
+    }
+  ]
+}

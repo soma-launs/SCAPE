@@ -1,0 +1,20 @@
+{
+  "premise_id": "t18",
+  "arm": "DEC",
+  "played_seconds": 240.52,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "museum_hall",
+      "target_node_id": "carriage_corridor",
+      "applied_before_chunk": 23,
+      "request_id": "qwen-cc0c84c5a34e421baa7a6979dc8100ea"
+    },
+    {
+      "source_node_id": "carriage_corridor",
+      "target_node_id": "station_platform",
+      "applied_before_chunk": 40,
+      "request_id": "qwen-6aa80545bd514841b0b3772c4a9b863b"
+    }
+  ]
+}

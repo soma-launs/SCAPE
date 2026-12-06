@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://soma-launs.github.io/scape/event_proposal.schema.json",
+  "title": "SCAPE VLM Director Event Proposal",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "request_id",
+    "current_node_id",
+    "edge_id",
+    "confidence",
+    "based_on_chunk"
+  ],
+  "properties": {
+    "schema_version": {"const": 1},
+    "request_id": {"type": "string", "minLength": 1},
+    "current_node_id": {"type": "string", "minLength": 1},
+    "edge_id": {"type": "string", "minLength": 1},
+    "event_id": {"type": ["string", "null"], "minLength": 1},
+    "confidence": {"type": "number", "minimum": 0, "maximum": 1},
+    "intent": {"enum": ["stage", "commit"]},
+    "observations": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "evidence": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {"type": "string", "minLength": 1}
+    },
+    "based_on_chunk": {"type": "integer", "minimum": 0}
+  }
+}

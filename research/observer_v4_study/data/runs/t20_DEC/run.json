@@ -1,0 +1,20 @@
+{
+  "premise_id": "t20",
+  "arm": "DEC",
+  "played_seconds": 241.56,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "old_pharmacy",
+      "target_node_id": "laboratory",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-e4d0d43a167c4b34aa9c47c6fb692d97"
+    },
+    {
+      "source_node_id": "laboratory",
+      "target_node_id": "herb_cellar",
+      "applied_before_chunk": 35,
+      "request_id": "qwen-2f8529987d314bce9fcc98c2ba4a7456"
+    }
+  ]
+}

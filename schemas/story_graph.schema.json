@@ -1,0 +1,104 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://soma-launs.github.io/scape/story_graph.schema.json",
+  "title": "SCAPE StoryGraph",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "story_id", "initial_node_id", "nodes", "edges"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "story_id": {"type": "string", "minLength": 1},
+    "initial_node_id": {"type": "string", "minLength": 1},
+    "nodes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "prompt"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "prompt": {"type": "string", "minLength": 1},
+          "anchor_path": {"type": ["string", "null"], "minLength": 1},
+          "metadata": {"type": "object"}
+        }
+      }
+    },
+    "edges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "source", "target", "transition_mode"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "source": {"type": "string", "minLength": 1},
+          "target": {"type": "string", "minLength": 1},
+          "transition_mode": {
+            "enum": [
+              "prompt_only",
+              "prompt_keep_recent",
+              "anchor_keep_kv",
+              "anchor_reset_kv"
+            ]
+          },
+          "event_id": {"type": ["string", "null"], "minLength": 1},
+          "required_observations": {
+            "type": "array",
+            "uniqueItems": true,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "required_state": {"type": "object"},
+          "state_updates": {"type": "object"},
+          "trigger_type": {
+            "enum": [
+              "player_action",
+              "visual_observation",
+              "control_instruction",
+              "objective_complete",
+              "automatic",
+              "ending"
+            ]
+          },
+          "min_confidence": {"type": "number", "minimum": 0, "maximum": 1},
+          "hint": {"type": ["string", "null"]},
+          "lead_in": {
+            "type": ["object", "null"],
+            "additionalProperties": false,
+            "required": ["prompts", "min_confidence"],
+            "properties": {
+              "prompts": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {"type": "string", "minLength": 1}
+              },
+              "stage_interval_chunks": {"type": "integer", "minimum": 1},
+              "timeout_chunks": {"type": "integer", "minimum": 1},
+              "stage_after_seconds": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {"type": "number", "minimum": 0}
+              },
+              "timeout_seconds": {
+                "type": ["number", "null"],
+                "exclusiveMinimum": 0
+              },
+              "idle_acceleration": {
+                "type": ["object", "null"],
+                "additionalProperties": false,
+                "required": ["after_seconds", "multiplier"],
+                "properties": {
+                  "after_seconds": {"type": "number", "minimum": 0},
+                  "multiplier": {"type": "number", "exclusiveMinimum": 1}
+                }
+              },
+              "min_confidence": {"type": "number", "minimum": 0, "maximum": 1}
+            }
+          }
+        }
+      }
+    }
+  }
+}

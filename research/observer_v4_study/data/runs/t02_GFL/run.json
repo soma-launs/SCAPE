@@ -1,0 +1,14 @@
+{
+  "premise_id": "t02",
+  "arm": "GFL",
+  "played_seconds": 240.58,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "planetarium_lobby",
+      "target_node_id": "dome_theatre",
+      "applied_before_chunk": 33,
+      "request_id": "qwen-9b008934dd274fc38871b97988caeb16"
+    }
+  ]
+}

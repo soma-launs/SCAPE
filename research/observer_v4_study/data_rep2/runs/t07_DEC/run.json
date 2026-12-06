@@ -1,0 +1,14 @@
+{
+  "premise_id": "t07",
+  "arm": "DEC",
+  "played_seconds": 240.84,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "armoury",
+      "target_node_id": "great_hall",
+      "applied_before_chunk": 24,
+      "request_id": "qwen-d9ca37aff8d84a919b3c0d452c1294fc"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t01",
+  "arm": "DEC",
+  "played_seconds": 240.38,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "bakery_floor",
+      "target_node_id": "storeroom",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-729b1b7bba224c15b4ef3b494cfe9e36"
+    },
+    {
+      "source_node_id": "storeroom",
+      "target_node_id": "cobbled_yard",
+      "applied_before_chunk": 35,
+      "request_id": "qwen-93b97565097745c4ac9744194d757bc8"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t31",
+  "arm": "LMD",
+  "played_seconds": 241.64,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "sky_platform",
+      "target_node_id": "glass_train_carriage",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-3e81a688895f4ef5899d553c5afb8cb9"
+    },
+    {
+      "source_node_id": "glass_train_carriage",
+      "target_node_id": "rail_end_meadow",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-55fcb5537da74ac1b190fd3db104e0be"
+    }
+  ]
+}

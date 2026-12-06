@@ -1,0 +1,20 @@
+{
+  "premise_id": "t01",
+  "arm": "OBS",
+  "played_seconds": 240.27,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "bakery_floor",
+      "target_node_id": "storeroom",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-488fc34df22e4534b37d8ab852f6f595"
+    },
+    {
+      "source_node_id": "storeroom",
+      "target_node_id": "cobbled_yard",
+      "applied_before_chunk": 26,
+      "request_id": "qwen-7cb6a966749d427da95a6391e42068cd"
+    }
+  ]
+}

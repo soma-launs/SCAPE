@@ -1,0 +1,14 @@
+{
+  "premise_id": "f04",
+  "arm": "OBS",
+  "played_seconds": 241.94,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "farmhouse_hallway",
+      "target_node_id": "sunroom_wicker",
+      "applied_before_chunk": 12,
+      "request_id": "qwen-89b019eae885426798beeeebcc08eead"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "f12",
+  "arm": "OBS",
+  "played_seconds": 241.28,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "square_rain",
+      "target_node_id": "cinema_foyer",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-4818821c305a4266927cd4ed300b1cb5"
+    }
+  ]
+}

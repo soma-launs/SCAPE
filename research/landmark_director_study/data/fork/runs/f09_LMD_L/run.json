@@ -1,0 +1,14 @@
+{
+  "premise_id": "f09",
+  "arm": "LMD",
+  "played_seconds": 242.05,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "subway_hall",
+      "target_node_id": "street_neon",
+      "applied_before_chunk": 22,
+      "request_id": "qwen-02453684544944b283bc5185f21350f5"
+    }
+  ]
+}

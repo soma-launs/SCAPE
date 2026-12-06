@@ -1,0 +1,1294 @@
+{
+  "t01": {
+    "premise_id": "t01",
+    "category": "interior",
+    "title": "Bakery Before Dawn",
+    "creation_attempts": 1,
+    "start_scene": "bakery_floor",
+    "scenes": {
+      "bakery_floor": "Bakery Before Dawn",
+      "storeroom": "Flour Storeroom",
+      "cobbled_yard": "Cobbled Delivery Yard"
+    },
+    "key_images": [
+      "bakery_floor",
+      "cobbled_yard",
+      "storeroom"
+    ],
+    "planned_edges": [
+      {
+        "source": "bakery_floor",
+        "target": "storeroom",
+        "condition": "Go through the flour-dusted wooden door beside the oven.",
+        "edge_id": "bakery_to_storeroom",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Flour Storeroom",
+        "landmark": "the flour-dusted wooden door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "storeroom",
+        "target": "cobbled_yard",
+        "condition": "Go through the blue door at the back to the yard.",
+        "edge_id": "storeroom_to_yard",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Cobbled Delivery Yard",
+        "landmark": "the blue door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "e2f7bbdd42196ca79cc76ad2abfde3f63ea4a07b6e49d5e27fd068138e130643"
+  },
+  "t02": {
+    "premise_id": "t02",
+    "category": "interior",
+    "title": "Planetarium",
+    "creation_attempts": 1,
+    "start_scene": "planetarium_lobby",
+    "scenes": {
+      "planetarium_lobby": "Planetarium Lobby",
+      "dome_theatre": "Dome Theatre",
+      "control_room": "Control Room"
+    },
+    "key_images": [
+      "control_room",
+      "dome_theatre",
+      "planetarium_lobby"
+    ],
+    "planned_edges": [
+      {
+        "source": "planetarium_lobby",
+        "target": "dome_theatre",
+        "condition": "Go through the tall black double door under the ring of lights.",
+        "edge_id": "lobby_to_theatre",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Dome Theatre",
+        "landmark": "the tall black double door under the ring of lights",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "dome_theatre",
+        "target": "control_room",
+        "condition": "Look beside the projector for the small silver door and go through.",
+        "edge_id": "theatre_to_control_room",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Control Room",
+        "landmark": "the small silver door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "3d23f4b8fa61bd5f305c21fc1c3de7e91e640c241f7b33ed9afe5118a53d64a9"
+  },
+  "t03": {
+    "premise_id": "t03",
+    "category": "interior",
+    "title": "Violin Workshop",
+    "creation_attempts": 1,
+    "start_scene": "violin_workshop",
+    "scenes": {
+      "violin_workshop": "Violin Workshop",
+      "varnish_room": "Varnish Room",
+      "concert_room": "Concert Room"
+    },
+    "key_images": [
+      "concert_room",
+      "varnish_room",
+      "violin_workshop"
+    ],
+    "planned_edges": [
+      {
+        "source": "violin_workshop",
+        "target": "varnish_room",
+        "condition": "Go through the green door between the workbenches.",
+        "edge_id": "violin_workshop_to_varnish_room",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Varnish Room",
+        "landmark": "the green door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "varnish_room",
+        "target": "concert_room",
+        "condition": "Climb the short wooden staircase at the far end.",
+        "edge_id": "varnish_room_to_concert_room",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Concert Room",
+        "landmark": "the short wooden staircase",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "778299d1b8b870edb3a8437c7a240f672220c94e4dd7057f9bb564b35221e9b1"
+  },
+  "t04": {
+    "premise_id": "t04",
+    "category": "interior",
+    "title": "Ski Lodge",
+    "creation_attempts": 1,
+    "start_scene": "lodge_hall",
+    "scenes": {
+      "lodge_hall": "Lodge Hall",
+      "dining_room": "Dining Room",
+      "snowy_terrace": "Snowy Terrace"
+    },
+    "key_images": [
+      "dining_room",
+      "lodge_hall",
+      "snowy_terrace"
+    ],
+    "planned_edges": [
+      {
+        "source": "lodge_hall",
+        "target": "dining_room",
+        "condition": "Go through the wide timber doorway next to the fireplace.",
+        "edge_id": "hall_to_dining",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Dining Room",
+        "landmark": "the wide timber doorway",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "dining_room",
+        "target": "snowy_terrace",
+        "condition": "Walk across the dining room and go out the glass doors to the terrace.",
+        "edge_id": "dining_to_terrace",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Snowy Terrace",
+        "landmark": "the glass doors",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "d7f17bd871110dd2cc8feaa17b254ac101bcfc58394a0a5ef2054335777fc028"
+  },
+  "t05": {
+    "premise_id": "t05",
+    "category": "interior",
+    "title": "Printing House",
+    "creation_attempts": 1,
+    "start_scene": "printing_hall",
+    "scenes": {
+      "printing_hall": "Printing Hall",
+      "paper_store": "Paper Store",
+      "rooftop_sign": "Rooftop Sign"
+    },
+    "key_images": [
+      "paper_store",
+      "printing_hall",
+      "rooftop_sign"
+    ],
+    "planned_edges": [
+      {
+        "source": "printing_hall",
+        "target": "paper_store",
+        "condition": "Go through the red metal door at the end of the presses.",
+        "edge_id": "edge_printing_hall_to_paper_store",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Paper Store",
+        "landmark": "the red metal door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "paper_store",
+        "target": "rooftop_sign",
+        "condition": "Step into the open freight lift at the back and ride up to the roof.",
+        "edge_id": "edge_paper_store_to_rooftop_sign",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Rooftop Sign",
+        "landmark": "the open-gated freight lift",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "75b77c89630268394101afd6bfe4677a51787179e81a14c8ece410a6efcb60de"
+  },
+  "t06": {
+    "premise_id": "t06",
+    "category": "interior",
+    "title": "Greenhouse Lab",
+    "creation_attempts": 1,
+    "start_scene": "lab",
+    "scenes": {
+      "lab": "Seedling Lab",
+      "greenhouse": "Fern Greenhouse",
+      "rooftop": "Turbine Rooftop"
+    },
+    "key_images": [
+      "greenhouse",
+      "lab",
+      "rooftop"
+    ],
+    "planned_edges": [
+      {
+        "source": "lab",
+        "target": "greenhouse",
+        "condition": "Walk to the white sliding door at the end of the benches and go through.",
+        "edge_id": "lab_to_greenhouse",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Fern Greenhouse",
+        "landmark": "the white sliding door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "greenhouse",
+        "target": "rooftop",
+        "condition": "Walk to the yellow hatch at the far end of the greenhouse and go through.",
+        "edge_id": "greenhouse_to_rooftop",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Turbine Rooftop",
+        "landmark": "the yellow hatch",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "7a3f0c6becdfe9e06c6b873e777af6355a29e8ba9b061e948f5245c4bafb25ef"
+  },
+  "t07": {
+    "premise_id": "t07",
+    "category": "interior",
+    "title": "Castle Armoury",
+    "creation_attempts": 1,
+    "start_scene": "armoury",
+    "scenes": {
+      "armoury": "Castle Armoury",
+      "great_hall": "Great Hall",
+      "tower_room": "Tower Room Over the Sea"
+    },
+    "key_images": [
+      "armoury",
+      "great_hall",
+      "tower_room"
+    ],
+    "planned_edges": [
+      {
+        "source": "armoury",
+        "target": "great_hall",
+        "condition": "Go through the heavy oak door at the far end.",
+        "edge_id": "armoury_to_great_hall",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Great Hall",
+        "landmark": "the heavy oak door with iron studs",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "great_hall",
+        "target": "tower_room",
+        "condition": "Go behind the high seat and climb the spiral stone stair.",
+        "edge_id": "great_hall_to_tower_room",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Tower Room Over the Sea",
+        "landmark": "the dark spiral stone stair",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "374cc9ae6df3b86df214643d87e094608f7cef543f3ca015d46de955d01d2e30"
+  },
+  "t08": {
+    "premise_id": "t08",
+    "category": "interior",
+    "title": "Circus Backstage",
+    "creation_attempts": 1,
+    "start_scene": "backstage_corridor",
+    "scenes": {
+      "backstage_corridor": "Backstage Corridor",
+      "circus_ring": "Circus Ring",
+      "animal_yard_wagon": "Animal Yard Wagon"
+    },
+    "key_images": [
+      "animal_yard_wagon",
+      "backstage_corridor",
+      "circus_ring"
+    ],
+    "planned_edges": [
+      {
+        "source": "backstage_corridor",
+        "target": "circus_ring",
+        "condition": "Go through the striped curtain at the end of the corridor.",
+        "edge_id": "backstage_to_ring",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Circus Ring",
+        "landmark": "the striped canvas curtain",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "circus_ring",
+        "target": "animal_yard_wagon",
+        "condition": "Walk across the ring toward the open door of the red wagon.",
+        "edge_id": "ring_to_wagon",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Animal Yard Wagon",
+        "landmark": "the open door of the red wagon",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "889e5802db63e69f21a6adbb5a066b882281fdfb34c775501c2efd9f6eedc00f"
+  },
+  "t09": {
+    "premise_id": "t09",
+    "category": "nature",
+    "title": "Salt Flats",
+    "creation_attempts": 1,
+    "start_scene": "mirrored_flats",
+    "scenes": {
+      "mirrored_flats": "Mirrored Flats",
+      "bus_interior": "Bus Interior",
+      "cactus_island": "Cactus Island"
+    },
+    "key_images": [
+      "bus_interior",
+      "cactus_island",
+      "mirrored_flats"
+    ],
+    "planned_edges": [
+      {
+        "source": "mirrored_flats",
+        "target": "bus_interior",
+        "condition": "Walk across the mirrored flats to the open bus door ahead.",
+        "edge_id": "mirrored_flats_to_bus_interior",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Bus Interior",
+        "landmark": "the open bus door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "bus_interior",
+        "target": "cactus_island",
+        "condition": "Walk down the aisle and go through the open back door.",
+        "edge_id": "bus_interior_to_cactus_island",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Cactus Island",
+        "landmark": "the open back door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "986abaf3f70a8be819d4ccb01ccc89b2405a881646f7bcafe04ed1ea6b40476f"
+  },
+  "t10": {
+    "premise_id": "t10",
+    "category": "nature",
+    "title": "Fjord Village",
+    "creation_attempts": 1,
+    "start_scene": "fjord_path",
+    "scenes": {
+      "fjord_path": "Gravel Path by the Fjord",
+      "boathouse_interior": "Inside the Boathouse",
+      "pier_ferry": "Pier with Waiting Ferry"
+    },
+    "key_images": [
+      "boathouse_interior",
+      "fjord_path",
+      "pier_ferry"
+    ],
+    "planned_edges": [
+      {
+        "source": "fjord_path",
+        "target": "boathouse_interior",
+        "condition": "Go through the open door of the red boathouse ahead.",
+        "edge_id": "fjord_path_to_boathouse",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Inside the Boathouse",
+        "landmark": "the open door of the red boathouse",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "boathouse_interior",
+        "target": "pier_ferry",
+        "condition": "Walk through the bright far doors to the pier where the ferry waits.",
+        "edge_id": "boathouse_to_pier",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Pier with Waiting Ferry",
+        "landmark": "the bright far doors",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "4b618ee1372e0b0cd21a9ea173e6a8544d0f7d99d33cd58f90bb42305cce38a1"
+  },
+  "t11": {
+    "premise_id": "t11",
+    "category": "nature",
+    "title": "Savanna Camp",
+    "creation_attempts": 1,
+    "start_scene": "savanna_track",
+    "scenes": {
+      "savanna_track": "Savanna Track",
+      "tent_interior": "Tent Interior",
+      "lookout_platform": "Lookout Over Watering Hole"
+    },
+    "key_images": [
+      "lookout_platform",
+      "savanna_track",
+      "tent_interior"
+    ],
+    "planned_edges": [
+      {
+        "source": "savanna_track",
+        "target": "tent_interior",
+        "condition": "Walk up the track to the open tent ahead.",
+        "edge_id": "savanna_track_to_tent_interior",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Tent Interior",
+        "landmark": "the open canvas safari tent",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "tent_interior",
+        "target": "lookout_platform",
+        "condition": "Go out the back of the tent onto the rope walkway.",
+        "edge_id": "tent_interior_to_lookout_platform",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Lookout Over Watering Hole",
+        "landmark": "the open flap",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "724649a80df6676c2936a8047bef74e42d35cd0cfe210a1e2ada044729cb23c1"
+  },
+  "t12": {
+    "premise_id": "t12",
+    "category": "nature",
+    "title": "Glacier Cave",
+    "creation_attempts": 1,
+    "start_scene": "snowfield_glacier_foot",
+    "scenes": {
+      "snowfield_glacier_foot": "Snowfield at the Glacier Foot",
+      "turquoise_ice_cave": "Turquoise Ice Cave",
+      "frozen_lake_peaks": "Frozen Lake Ringed by Peaks"
+    },
+    "key_images": [
+      "frozen_lake_peaks",
+      "snowfield_glacier_foot",
+      "turquoise_ice_cave"
+    ],
+    "planned_edges": [
+      {
+        "source": "snowfield_glacier_foot",
+        "target": "turquoise_ice_cave",
+        "condition": "Walk across the snowfield into the round ice cave mouth ahead.",
+        "edge_id": "snowfield_glacier_foot_to_turquoise_ice_cave",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Turquoise Ice Cave",
+        "landmark": "the round ice cave mouth",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "turquoise_ice_cave",
+        "target": "frozen_lake_peaks",
+        "condition": "Follow the stream through the bright narrow opening to the frozen lake.",
+        "edge_id": "turquoise_ice_cave_to_frozen_lake_peaks",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Frozen Lake Ringed by Peaks",
+        "landmark": "bright narrow opening",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "f1224a510817d8358b55fa243d8d2b22a53a968da422b9bf2615e9d0c2d9e26b"
+  },
+  "t13": {
+    "premise_id": "t13",
+    "category": "nature",
+    "title": "Olive Grove",
+    "creation_attempts": 1,
+    "start_scene": "olive_path",
+    "scenes": {
+      "olive_path": "Olive Grove Path",
+      "chapel_interior": "Chapel Interior",
+      "sea_terrace": "Sea Terrace"
+    },
+    "key_images": [
+      "chapel_interior",
+      "olive_path",
+      "sea_terrace"
+    ],
+    "planned_edges": [
+      {
+        "source": "olive_path",
+        "target": "chapel_interior",
+        "condition": "Go through the blue door of the white chapel ahead.",
+        "edge_id": "edge_path_to_chapel",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Chapel Interior",
+        "landmark": "the blue door of the white chapel",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "chapel_interior",
+        "target": "sea_terrace",
+        "condition": "Go through the side arch to the terrace by the sea.",
+        "edge_id": "edge_chapel_to_terrace",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Sea Terrace",
+        "landmark": "the side arch",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "d4bbd719c6b3a6d953c8c9a360e2c3adefb3ccf9656ceb8b6b0df456f43bc583"
+  },
+  "t14": {
+    "premise_id": "t14",
+    "category": "nature",
+    "title": "Bog Boardwalk",
+    "creation_attempts": 1,
+    "start_scene": "boardwalk_approach",
+    "scenes": {
+      "boardwalk_approach": "Bog Boardwalk",
+      "bird_hide_interior": "Inside the Bird Hide",
+      "jetty_boat": "Jetty and Rowing Boat"
+    },
+    "key_images": [
+      "bird_hide_interior",
+      "boardwalk_approach",
+      "jetty_boat"
+    ],
+    "planned_edges": [
+      {
+        "source": "boardwalk_approach",
+        "target": "bird_hide_interior",
+        "condition": "Walk along the boardwalk to the narrow doorway of the hide ahead.",
+        "edge_id": "boardwalk_to_hide",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Inside the Bird Hide",
+        "landmark": "the narrow dark doorway of the hide",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "bird_hide_interior",
+        "target": "jetty_boat",
+        "condition": "Go through the far doorway to the steps down to the jetty.",
+        "edge_id": "hide_to_jetty",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Jetty and Rowing Boat",
+        "landmark": "the open doorway",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "0e7143a2b89b4294336ad2dccb15f535368e176e3d5240a8a09984a7ccf67ace"
+  },
+  "t15": {
+    "premise_id": "t15",
+    "category": "nature",
+    "title": "Cherry Orchard",
+    "creation_attempts": 1,
+    "start_scene": "cherry_orchard_blossom_row",
+    "scenes": {
+      "cherry_orchard_blossom_row": "Blossom Orchard Row",
+      "farmyard_well_beehives": "Farmyard with Well",
+      "barn_hayloft_interior": "Barn Hayloft"
+    },
+    "key_images": [
+      "barn_hayloft_interior",
+      "cherry_orchard_blossom_row",
+      "farmyard_well_beehives"
+    ],
+    "planned_edges": [
+      {
+        "source": "cherry_orchard_blossom_row",
+        "target": "farmyard_well_beehives",
+        "condition": "Go through the wooden gate at the end of the blossom row.",
+        "edge_id": "edge_orchard_to_farmyard",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Farmyard with Well",
+        "landmark": "the wooden gate",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "farmyard_well_beehives",
+        "target": "barn_hayloft_interior",
+        "condition": "Walk across the yard and through the open barn door.",
+        "edge_id": "edge_farmyard_to_barn",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Barn Hayloft",
+        "landmark": "the open barn door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "349f7799965620acbf0771608a7fd200798285dda2aaca18c01ee04c3de5c8ab"
+  },
+  "t16": {
+    "premise_id": "t16",
+    "category": "nature",
+    "title": "Coral Lagoon",
+    "creation_attempts": 1,
+    "start_scene": "lagoon_beach",
+    "scenes": {
+      "lagoon_beach": "Lagoon Beach",
+      "stilt_hut_interior": "Stilt Hut Interior",
+      "palm_islet": "Palm Islet"
+    },
+    "key_images": [
+      "lagoon_beach",
+      "palm_islet",
+      "stilt_hut_interior"
+    ],
+    "planned_edges": [
+      {
+        "source": "lagoon_beach",
+        "target": "stilt_hut_interior",
+        "condition": "Walk up the wooden ramp into the thatched hut ahead.",
+        "edge_id": "lagoon_beach_to_stilt_hut_interior",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Stilt Hut Interior",
+        "landmark": "the wooden ramp",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "stilt_hut_interior",
+        "target": "palm_islet",
+        "condition": "Cross the rope bridge out back to the tiny palm island.",
+        "edge_id": "stilt_hut_interior_to_palm_islet",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Palm Islet",
+        "landmark": "the rope bridge",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "376cdf1639b804d187e8204a499cf00e8aa55ade486add84e2ff8e713e80fbe4"
+  },
+  "t17": {
+    "premise_id": "t17",
+    "category": "urban",
+    "title": "Night Bus Depot",
+    "creation_attempts": 1,
+    "start_scene": "depot_yard",
+    "scenes": {
+      "depot_yard": "Night Depot Yard",
+      "open_bus_interior": "Empty Bus Interior",
+      "wash_bay": "Wash Bay"
+    },
+    "key_images": [
+      "depot_yard",
+      "open_bus_interior",
+      "wash_bay"
+    ],
+    "planned_edges": [
+      {
+        "source": "depot_yard",
+        "target": "open_bus_interior",
+        "condition": "Walk to the lit bus ahead and step through its open front doors.",
+        "edge_id": "depot_to_bus",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Empty Bus Interior",
+        "landmark": "the open front doors of the lit bus",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "open_bus_interior",
+        "target": "wash_bay",
+        "condition": "Walk down the aisle to the glowing rear door.",
+        "edge_id": "bus_to_wash",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Wash Bay",
+        "landmark": "the glowing rear door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "627ea95dca5555d2e5018c86b44cfc37a28a388e708900dfdf614e0ffd9b8daf"
+  },
+  "t18": {
+    "premise_id": "t18",
+    "category": "urban",
+    "title": "Museum of Trains",
+    "creation_attempts": 1,
+    "start_scene": "museum_hall",
+    "scenes": {
+      "museum_hall": "Museum Hall with Locomotive",
+      "carriage_corridor": "Inside the Carriage Corridor",
+      "station_platform": "Platform with Station Clock"
+    },
+    "key_images": [
+      "carriage_corridor",
+      "museum_hall",
+      "station_platform"
+    ],
+    "planned_edges": [
+      {
+        "source": "museum_hall",
+        "target": "carriage_corridor",
+        "condition": "Walk past the locomotive and go through the open carriage door ahead.",
+        "edge_id": "museum_to_carriage",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Inside the Carriage Corridor",
+        "landmark": "the open carriage door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "carriage_corridor",
+        "target": "station_platform",
+        "condition": "Walk down the corridor and go through the open door at the end onto the platform.",
+        "edge_id": "carriage_to_platform",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Platform with Station Clock",
+        "landmark": "the open doorway",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "f971513bb0a2e1af29cad2f8923567c99f5f6bee6fe74fd0b13e5dee388c6885"
+  },
+  "t19": {
+    "premise_id": "t19",
+    "category": "urban",
+    "title": "Skyscraper Lobby",
+    "creation_attempts": 1,
+    "start_scene": "marble_lobby",
+    "scenes": {
+      "marble_lobby": "Marble Lobby",
+      "lift_interior": "Lift Interior",
+      "sky_garden": "Sky Garden"
+    },
+    "key_images": [
+      "lift_interior",
+      "marble_lobby",
+      "sky_garden"
+    ],
+    "planned_edges": [
+      {
+        "source": "marble_lobby",
+        "target": "lift_interior",
+        "condition": "Walk toward the open golden lift doors at the far end of the lobby.",
+        "edge_id": "lobby_to_lift",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Lift Interior",
+        "landmark": "open golden lift doors",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "lift_interior",
+        "target": "sky_garden",
+        "condition": "Wait in the lift and watch the golden doors as they open to the garden.",
+        "edge_id": "lift_to_garden",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Sky Garden",
+        "landmark": "the golden doors",
+        "landmark_kind": "appear"
+      }
+    ],
+    "export_sha256": "538e21cc63ff83f7cb0c0d6dd784cd27bfdcdbc92ef921e73d95d3e4d9c8e56e"
+  },
+  "t20": {
+    "premise_id": "t20",
+    "category": "urban",
+    "title": "Old Pharmacy",
+    "creation_attempts": 1,
+    "start_scene": "old_pharmacy",
+    "scenes": {
+      "old_pharmacy": "Old Pharmacy",
+      "laboratory": "Laboratory",
+      "herb_cellar": "Herb Cellar"
+    },
+    "key_images": [
+      "herb_cellar",
+      "laboratory",
+      "old_pharmacy"
+    ],
+    "planned_edges": [
+      {
+        "source": "old_pharmacy",
+        "target": "laboratory",
+        "condition": "Go through the frosted glass door behind the counter.",
+        "edge_id": "edge_old_pharmacy_to_laboratory",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Laboratory",
+        "landmark": "the frosted glass door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "laboratory",
+        "target": "herb_cellar",
+        "condition": "Go down the narrow staircase at the back of the laboratory.",
+        "edge_id": "edge_laboratory_to_herb_cellar",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Herb Cellar",
+        "landmark": "the narrow staircase",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "09a42536cccad08ae06c5996cdbba1cce198824de80888d6ded97e27fd83632a"
+  },
+  "t21": {
+    "premise_id": "t21",
+    "category": "urban",
+    "title": "Container Port",
+    "creation_attempts": 1,
+    "start_scene": "container_port_dawn",
+    "scenes": {
+      "container_port_dawn": "Container Port at Dawn",
+      "inside_red_container": "Inside the Red Container",
+      "ships_deck_bridge": "Ship's Deck and Bridge"
+    },
+    "key_images": [
+      "container_port_dawn",
+      "inside_red_container",
+      "ships_deck_bridge"
+    ],
+    "planned_edges": [
+      {
+        "source": "container_port_dawn",
+        "target": "inside_red_container",
+        "condition": "Walk straight ahead into the open red container.",
+        "edge_id": "enter_red_container",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Inside the Red Container",
+        "landmark": "the open red container",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "inside_red_container",
+        "target": "ships_deck_bridge",
+        "condition": "Walk to the opening cut in the far end and go through.",
+        "edge_id": "pass_to_ship_deck",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Ship's Deck and Bridge",
+        "landmark": "the rough opening cut in the far end wall",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "9187ec8435d6b9dd1a3351f1af68e6571a31062fbacbb343bbde55fd37bb2ba3"
+  },
+  "t22": {
+    "premise_id": "t22",
+    "category": "urban",
+    "title": "Arcade Hall",
+    "creation_attempts": 1,
+    "start_scene": "arcade_hall",
+    "scenes": {
+      "arcade_hall": "Dark Arcade Hall",
+      "prize_room": "Prize Room",
+      "karaoke_stage": "Karaoke Stage"
+    },
+    "key_images": [
+      "arcade_hall",
+      "karaoke_stage",
+      "prize_room"
+    ],
+    "planned_edges": [
+      {
+        "source": "arcade_hall",
+        "target": "prize_room",
+        "condition": "Go through the neon rocket archway ahead.",
+        "edge_id": "arcade_hall_to_prize_room",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Prize Room",
+        "landmark": "neon rocket archway",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "prize_room",
+        "target": "karaoke_stage",
+        "condition": "Go through the silver door at the back of the prize room.",
+        "edge_id": "prize_room_to_karaoke_stage",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Karaoke Stage",
+        "landmark": "the silver door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "42122b1195f2f1c9d5ac1ccd442c7ada31f40a0fc5fcb8dd8281f6c96ac18afc"
+  },
+  "t23": {
+    "premise_id": "t23",
+    "category": "urban",
+    "title": "Hilltop Funicular",
+    "creation_attempts": 1,
+    "start_scene": "foot_station",
+    "scenes": {
+      "foot_station": "Foot Station",
+      "funicular_car": "Funicular Car",
+      "hilltop_terrace": "Hilltop Terrace"
+    },
+    "key_images": [
+      "foot_station",
+      "funicular_car",
+      "hilltop_terrace"
+    ],
+    "planned_edges": [
+      {
+        "source": "foot_station",
+        "target": "funicular_car",
+        "condition": "Walk up the slope to the open yellow car.",
+        "edge_id": "edge_foot_station_to_car",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Funicular Car",
+        "landmark": "the open yellow car",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "funicular_car",
+        "target": "hilltop_terrace",
+        "condition": "Go through the open front door at the top of the car.",
+        "edge_id": "edge_car_to_terrace",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Hilltop Terrace",
+        "landmark": "the open front door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "b325aae55f52f9f08793c5a56a0200b80fe07fc7b9cb4fbac393f69188d18056"
+  },
+  "t24": {
+    "premise_id": "t24",
+    "category": "urban",
+    "title": "Courthouse Steps",
+    "creation_attempts": 1,
+    "start_scene": "courthouse_plaza",
+    "scenes": {
+      "courthouse_plaza": "Courthouse Plaza",
+      "marble_hall": "Marble Hall",
+      "courtroom_bench": "Courtroom"
+    },
+    "key_images": [
+      "courthouse_plaza",
+      "courtroom_bench",
+      "marble_hall"
+    ],
+    "planned_edges": [
+      {
+        "source": "courthouse_plaza",
+        "target": "marble_hall",
+        "condition": "Go up the steps and through the bronze doors ahead.",
+        "edge_id": "edge_plaza_to_hall",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Marble Hall",
+        "landmark": "the bronze doors",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "marble_hall",
+        "target": "courtroom_bench",
+        "condition": "Walk past the statue and through the wooden double door.",
+        "edge_id": "edge_hall_to_courtroom",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Courtroom",
+        "landmark": "the wooden double door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "76b0445e9ff1520a4361f59ee51f5243d768f617bc87efecb36d04e7b180bba5"
+  },
+  "t25": {
+    "premise_id": "t25",
+    "category": "fantasy",
+    "title": "Candy Canyon",
+    "creation_attempts": 1,
+    "start_scene": "candy_canyon_path",
+    "scenes": {
+      "candy_canyon_path": "Candy Canyon Path",
+      "gingerbread_gate": "Gingerbread Gate",
+      "cake_village_fountain": "Cake Village Fountain",
+      "lollipop_staircase_cloud": "Lollipop Staircase Cloud"
+    },
+    "key_images": [
+      "cake_village_fountain",
+      "candy_canyon_path",
+      "gingerbread_gate",
+      "lollipop_staircase_cloud"
+    ],
+    "planned_edges": [
+      {
+        "source": "candy_canyon_path",
+        "target": "gingerbread_gate",
+        "condition": "Walk down the path to the gingerbread gate ahead.",
+        "edge_id": "canyon_to_gate",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Gingerbread Gate",
+        "landmark": "the gingerbread gate trimmed with white icing",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "gingerbread_gate",
+        "target": "cake_village_fountain",
+        "condition": "Go through the gingerbread arch toward the fountain village.",
+        "edge_id": "gate_to_village",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Cake Village Fountain",
+        "landmark": "gingerbread arch",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "cake_village_fountain",
+        "target": "lollipop_staircase_cloud",
+        "condition": "Walk around the fountain to the lollipop staircase behind it.",
+        "edge_id": "village_to_staircase",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Lollipop Staircase Cloud",
+        "landmark": "the bright lollipop staircase",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "e1f286e58c10a7dc96b4762e016d3e1dc2686361d4ad617b5f5199c685437ee0"
+  },
+  "t26": {
+    "premise_id": "t26",
+    "category": "fantasy",
+    "title": "Moon Lighthouse",
+    "creation_attempts": 1,
+    "start_scene": "lunar_plain",
+    "scenes": {
+      "lunar_plain": "Lunar Plain",
+      "lighthouse_interior": "Crystal Ramp",
+      "star_balcony": "Star Balcony"
+    },
+    "key_images": [
+      "lighthouse_interior",
+      "lunar_plain",
+      "star_balcony"
+    ],
+    "planned_edges": [
+      {
+        "source": "lunar_plain",
+        "target": "lighthouse_interior",
+        "condition": "Walk across the plain and go through the round blue door ahead.",
+        "edge_id": "edge_plain_to_interior",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Crystal Ramp",
+        "landmark": "the round blue door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "lighthouse_interior",
+        "target": "star_balcony",
+        "condition": "Climb the ramp toward the glowing archway at the top.",
+        "edge_id": "edge_interior_to_balcony",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Star Balcony",
+        "landmark": "the glowing archway",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "43936543a741ecf94948a6b12affe2ca7794250f8eb001f7b255648b10871b2e"
+  },
+  "t27": {
+    "premise_id": "t27",
+    "category": "fantasy",
+    "title": "Goblin Market",
+    "creation_attempts": 1,
+    "start_scene": "tunnel_of_trinkets",
+    "scenes": {
+      "tunnel_of_trinkets": "Tunnel of Trinkets",
+      "cavern_pool_market": "Cavern Pool Market",
+      "clockmakers_den": "Clockmaker's Den"
+    },
+    "key_images": [
+      "cavern_pool_market",
+      "clockmakers_den",
+      "tunnel_of_trinkets"
+    ],
+    "planned_edges": [
+      {
+        "source": "tunnel_of_trinkets",
+        "target": "cavern_pool_market",
+        "condition": "Walk forward through the key-hung wooden arch at the end of the tunnel.",
+        "edge_id": "edge_tunnel_to_cavern",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Cavern Pool Market",
+        "landmark": "the key-hung wooden arch",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "cavern_pool_market",
+        "target": "clockmakers_den",
+        "condition": "Head around the pool to the brass door on the far side.",
+        "edge_id": "edge_cavern_to_den",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Clockmaker's Den",
+        "landmark": "the brass door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "39d5efc5ce3736fe4c57330461be0671ca462e5819eafa138d879bf045b79d37"
+  },
+  "t28": {
+    "premise_id": "t28",
+    "category": "fantasy",
+    "title": "Floating Library",
+    "creation_attempts": 1,
+    "start_scene": "sky_bridge",
+    "scenes": {
+      "sky_bridge": "Sky Bridge to Floating Shelves",
+      "flying_books_hall": "Round Hall of Flying Books",
+      "light_ladder_dome": "Ladder of Light to Star Dome"
+    },
+    "key_images": [
+      "flying_books_hall",
+      "light_ladder_dome",
+      "sky_bridge"
+    ],
+    "planned_edges": [
+      {
+        "source": "sky_bridge",
+        "target": "flying_books_hall",
+        "condition": "Walk forward and go through the stained-glass door at the end of the bridge.",
+        "edge_id": "sky_bridge_to_flying_books_hall",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Round Hall of Flying Books",
+        "landmark": "the stained-glass door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "flying_books_hall",
+        "target": "light_ladder_dome",
+        "condition": "Walk toward the glowing ladder in the center of the hall.",
+        "edge_id": "flying_books_hall_to_light_ladder_dome",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Ladder of Light to Star Dome",
+        "landmark": "the glowing ladder",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "69c36e495470ce240850a0621dafd06f285049b66073b05b7c75c35d23d5eb84"
+  },
+  "t29": {
+    "premise_id": "t29",
+    "category": "fantasy",
+    "title": "Pumpkin Hollow",
+    "creation_attempts": 1,
+    "start_scene": "pumpkin_field",
+    "scenes": {
+      "pumpkin_field": "Pumpkin Field",
+      "pumpkin_kitchen": "Pumpkin Kitchen",
+      "glowing_willow_path": "Willow Graveyard"
+    },
+    "key_images": [
+      "glowing_willow_path",
+      "pumpkin_field",
+      "pumpkin_kitchen"
+    ],
+    "planned_edges": [
+      {
+        "source": "pumpkin_field",
+        "target": "pumpkin_kitchen",
+        "condition": "Walk forward through the field to the round orange door.",
+        "edge_id": "edge_field_to_kitchen",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Pumpkin Kitchen",
+        "landmark": "the round orange door",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "pumpkin_kitchen",
+        "target": "glowing_willow_path",
+        "condition": "Go through the small back door to the graveyard path.",
+        "edge_id": "edge_kitchen_to_willow",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Willow Graveyard",
+        "landmark": "the small wooden back door",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "982582ed23de25c7b2d60f7b960e78c6c5a2a673246aec3d337a29dcc6a18416"
+  },
+  "t30": {
+    "premise_id": "t30",
+    "category": "fantasy",
+    "title": "Crystal Desert",
+    "creation_attempts": 1,
+    "start_scene": "violet_desert",
+    "scenes": {
+      "violet_desert": "Violet Desert",
+      "oasis_pool": "Mirror Oasis",
+      "hall_of_light": "Hall of Light"
+    },
+    "key_images": [
+      "hall_of_light",
+      "oasis_pool",
+      "violet_desert"
+    ],
+    "planned_edges": [
+      {
+        "source": "violet_desert",
+        "target": "oasis_pool",
+        "condition": "Go through the pink glowing arch between the spires.",
+        "edge_id": "edge_desert_to_oasis",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Mirror Oasis",
+        "landmark": "the pink glowing arch",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "oasis_pool",
+        "target": "hall_of_light",
+        "condition": "Go around the pool to the glass stair on the far side and go down.",
+        "edge_id": "edge_oasis_to_hall",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Hall of Light",
+        "landmark": "the glass stair",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "b21397bd82c44050ad3462b63156d8bd957eeff25094b3337b1b5464f49290f7"
+  },
+  "t31": {
+    "premise_id": "t31",
+    "category": "fantasy",
+    "title": "Dream Train",
+    "creation_attempts": 1,
+    "start_scene": "sky_platform",
+    "scenes": {
+      "sky_platform": "Floating Sky Platform",
+      "glass_train_carriage": "Blue Glass Carriage",
+      "rail_end_meadow": "Meadow Where Rails End"
+    },
+    "key_images": [
+      "glass_train_carriage",
+      "rail_end_meadow",
+      "sky_platform"
+    ],
+    "planned_edges": [
+      {
+        "source": "sky_platform",
+        "target": "glass_train_carriage",
+        "condition": "Go through the open door of the blue glass train ahead.",
+        "edge_id": "board_glass_train",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Blue Glass Carriage",
+        "landmark": "the open door of the blue glass train",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "glass_train_carriage",
+        "target": "rail_end_meadow",
+        "condition": "Walk through the glowing doorway at the end of the carriage.",
+        "edge_id": "step_into_meadow",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Meadow Where Rails End",
+        "landmark": "the glowing doorway",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "423d97668bde68a6ee6ee6218262a15a816c084c3c0a33365bc19015cf85aec2"
+  },
+  "t32": {
+    "premise_id": "t32",
+    "category": "fantasy",
+    "title": "Frost Forge",
+    "creation_attempts": 1,
+    "start_scene": "ice_forge_hall",
+    "scenes": {
+      "ice_forge_hall": "Ice Forge Hall",
+      "statue_hall": "Hall of Ice Statues",
+      "storm_window_lookout": "Storm Window Lookout"
+    },
+    "key_images": [
+      "ice_forge_hall",
+      "statue_hall",
+      "storm_window_lookout"
+    ],
+    "planned_edges": [
+      {
+        "source": "ice_forge_hall",
+        "target": "statue_hall",
+        "condition": "Go through the open black iron gate ahead.",
+        "edge_id": "edge_ice_forge_to_statues",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Hall of Ice Statues",
+        "landmark": "the open black iron gate",
+        "landmark_kind": "reach"
+      },
+      {
+        "source": "statue_hall",
+        "target": "storm_window_lookout",
+        "condition": "Go behind the tallest statue and climb the silver stair to the window.",
+        "edge_id": "edge_statues_to_window",
+        "transition_mode": "anchor_reset_kv",
+        "target_summary": "Storm Window Lookout",
+        "landmark": "the silver stair",
+        "landmark_kind": "reach"
+      }
+    ],
+    "export_sha256": "8c9be1a471127c8ab08108c6fb8abe9ac850b3ed77d0d4c535a8ee2747ee1493"
+  }
+}

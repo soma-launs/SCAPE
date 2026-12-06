@@ -1,0 +1,20 @@
+{
+  "premise_id": "t25",
+  "arm": "GFL",
+  "played_seconds": 240.67,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "candy_canyon_path",
+      "target_node_id": "gingerbread_gate",
+      "applied_before_chunk": 78,
+      "request_id": "qwen-3b81b8286d3745a0925aa2dbe2c3a6da"
+    },
+    {
+      "source_node_id": "gingerbread_gate",
+      "target_node_id": "cake_village_fountain",
+      "applied_before_chunk": 125,
+      "request_id": "qwen-0eeb3b552b6b4ae9964529ece01b4982"
+    }
+  ]
+}

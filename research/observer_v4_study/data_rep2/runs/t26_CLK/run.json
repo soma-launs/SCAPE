@@ -1,0 +1,20 @@
+{
+  "premise_id": "t26",
+  "arm": "CLK",
+  "played_seconds": 240.59,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "lunar_plain",
+      "target_node_id": "lighthouse_interior",
+      "applied_before_chunk": 25,
+      "request_id": "clock-e95745f1d81d439f9a269c3227171117"
+    },
+    {
+      "source_node_id": "lighthouse_interior",
+      "target_node_id": "star_balcony",
+      "applied_before_chunk": 50,
+      "request_id": "clock-cfbb32778f4c4150b8a1aba701405d0b"
+    }
+  ]
+}

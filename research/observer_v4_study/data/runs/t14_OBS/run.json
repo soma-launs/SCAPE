@@ -1,0 +1,20 @@
+{
+  "premise_id": "t14",
+  "arm": "OBS",
+  "played_seconds": 241.14,
+  "last_chunk": 113,
+  "commits": [
+    {
+      "source_node_id": "boardwalk_approach",
+      "target_node_id": "bird_hide_interior",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-62bce0bcde6441d3b1d17215739fba8e"
+    },
+    {
+      "source_node_id": "bird_hide_interior",
+      "target_node_id": "jetty_boat",
+      "applied_before_chunk": 29,
+      "request_id": "qwen-59bc83cc08e04a07abca63db7e1826ed"
+    }
+  ]
+}

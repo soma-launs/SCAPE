@@ -1,0 +1,14 @@
+{
+  "premise_id": "t19",
+  "arm": "GFL",
+  "played_seconds": 240.98,
+  "last_chunk": 119,
+  "commits": [
+    {
+      "source_node_id": "marble_lobby",
+      "target_node_id": "lift_interior",
+      "applied_before_chunk": 115,
+      "request_id": "qwen-75908456c21b4bd2a76c26ddd9b07f1c"
+    }
+  ]
+}

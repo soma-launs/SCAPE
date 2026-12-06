@@ -1,0 +1,14 @@
+{
+  "premise_id": "t30",
+  "arm": "D35",
+  "played_seconds": 240.3,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "violet_desert",
+      "target_node_id": "oasis_pool",
+      "applied_before_chunk": 67,
+      "request_id": "qwen-e6261975b7cd499f84fe910fb7133b90"
+    }
+  ]
+}

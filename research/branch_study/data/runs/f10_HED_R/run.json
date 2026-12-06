@@ -1,0 +1,14 @@
+{
+  "premise_id": "f10",
+  "arm": "HED",
+  "played_seconds": 241.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "alley_at_dusk",
+      "target_node_id": "lantern_courtyard",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-96247d161809416682266e0d7dfb4e6c"
+    }
+  ]
+}

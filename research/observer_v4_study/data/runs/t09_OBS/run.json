@@ -1,0 +1,20 @@
+{
+  "premise_id": "t09",
+  "arm": "OBS",
+  "played_seconds": 241.38,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "mirrored_flats",
+      "target_node_id": "bus_interior",
+      "applied_before_chunk": 12,
+      "request_id": "qwen-8072c5fa9ca048a3b4aa21d344f76c9a"
+    },
+    {
+      "source_node_id": "bus_interior",
+      "target_node_id": "cactus_island",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-e09458a8d1e84aa587290631c302c386"
+    }
+  ]
+}

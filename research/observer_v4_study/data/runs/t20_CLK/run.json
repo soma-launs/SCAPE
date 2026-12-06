@@ -1,0 +1,20 @@
+{
+  "premise_id": "t20",
+  "arm": "CLK",
+  "played_seconds": 241.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "old_pharmacy",
+      "target_node_id": "laboratory",
+      "applied_before_chunk": 25,
+      "request_id": "clock-2f0a94e761a245bc873ffb52b49d3245"
+    },
+    {
+      "source_node_id": "laboratory",
+      "target_node_id": "herb_cellar",
+      "applied_before_chunk": 48,
+      "request_id": "clock-655654d857ea4edc98a7b6e3fe9f8baa"
+    }
+  ]
+}

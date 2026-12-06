@@ -1,0 +1,20 @@
+{
+  "premise_id": "t08",
+  "arm": "CLK",
+  "played_seconds": 241.27,
+  "last_chunk": 114,
+  "commits": [
+    {
+      "source_node_id": "backstage_corridor",
+      "target_node_id": "circus_ring",
+      "applied_before_chunk": 25,
+      "request_id": "clock-4cd26ab941f044a5b413bef2c760b43a"
+    },
+    {
+      "source_node_id": "circus_ring",
+      "target_node_id": "animal_yard_wagon",
+      "applied_before_chunk": 50,
+      "request_id": "clock-1c6d2fef8f744a2a99358bfc7db0de27"
+    }
+  ]
+}

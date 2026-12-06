@@ -1,0 +1,20 @@
+{
+  "premise_id": "t10",
+  "arm": "CLK",
+  "played_seconds": 241.2,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "fjord_path",
+      "target_node_id": "boathouse_interior",
+      "applied_before_chunk": 25,
+      "request_id": "clock-4194a939a87c4ebe86a1c7025272fccf"
+    },
+    {
+      "source_node_id": "boathouse_interior",
+      "target_node_id": "pier_ferry",
+      "applied_before_chunk": 48,
+      "request_id": "clock-d88a8ef5a7d446f4bcd546f37d8ab2e0"
+    }
+  ]
+}

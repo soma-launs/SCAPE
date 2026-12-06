@@ -1,0 +1,20 @@
+{
+  "premise_id": "t31",
+  "arm": "CLK",
+  "played_seconds": 240.98,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "sky_platform",
+      "target_node_id": "glass_train_carriage",
+      "applied_before_chunk": 25,
+      "request_id": "clock-1f87fa8119514609b53358fc55d39d78"
+    },
+    {
+      "source_node_id": "glass_train_carriage",
+      "target_node_id": "rail_end_meadow",
+      "applied_before_chunk": 50,
+      "request_id": "clock-ace915bad57449aaae0aa467526f3622"
+    }
+  ]
+}

@@ -1,0 +1,217 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>SCAPE rollout playlist</title>
+<style>
+body{margin:0;background:#111;color:#9a9;font:12px monospace;overflow:hidden}
+canvas{display:block;margin:0 auto;height:100vh;image-rendering:auto}
+#hud{position:fixed;top:8px;left:8px;white-space:pre-wrap;pointer-events:none;
+ max-width:min(760px,72vw);padding:10px 12px;border-radius:7px;
+ background:#07100ddd;text-shadow:0 1px 2px #000;line-height:1.35}
+#panel{position:fixed;top:8px;right:8px;text-align:right}
+#panel input[type=range]{width:140px}
+#operator button{margin-top:6px;padding:6px 9px;border:1px solid #698;
+ border-radius:6px;background:#14251fdd;color:#dfd;font:bold 12px monospace;cursor:pointer}
+#operator button.active{background:#486c;color:white}
+#finish{display:none;margin-top:10px;margin-left:auto;padding:8px 12px;
+ border:1px solid #9a9;border-radius:6px;background:#14251fdd;color:#dfd;
+ font:bold 12px monospace;cursor:pointer}
+#pad{position:fixed;left:20px;bottom:20px;display:grid;
+ grid-template-columns:52px 52px 52px;gap:6px;z-index:2}
+#pad button{width:52px;height:52px;border:1px solid #9a9;border-radius:8px;
+ background:#111b;color:#cfc;font:bold 18px monospace}
+#pad button[data-key=w]{grid-column:2}
+#pad button[data-key=a]{grid-column:1;grid-row:2}
+#pad button[data-key=s]{grid-column:2;grid-row:2}
+#pad button[data-key=d]{grid-column:3;grid-row:2}
+#pad button.active{background:#486c;color:white}
+#playlist{display:flex;position:fixed;inset:0;z-index:10;background:#07100df2;
+ align-items:center;justify-content:center}
+#playlist-card{width:min(680px,86vw);padding:28px;border:1px solid #597;
+ border-radius:12px;background:#0c1714;color:#cfd;box-shadow:0 20px 80px #000}
+#playlist-card h1{font-size:20px;margin:0 0 8px;color:#efe}
+#playlist-status{margin:0 0 18px;color:#9ba;white-space:pre-wrap}
+#scenario-list{display:grid;gap:10px}
+.scenario{display:flex;align-items:center;justify-content:space-between;gap:16px;
+ padding:13px;border:1px solid #354b43;border-radius:8px;background:#101d19}
+.scenario button{padding:8px 12px;border:1px solid #698;border-radius:6px;
+ background:#1b352b;color:#efe;font:bold 12px monospace;cursor:pointer}
+.scenario button:disabled{opacity:.35;cursor:not-allowed}
+.scenario small{display:block;margin-top:4px;color:#789;overflow-wrap:anywhere}
+</style>
+<canvas id="cv" tabindex="0"></canvas>
+<div id="hud">모델 서버에 연결하는 중...</div>
+<div id="panel">
+ speed <span id="tspeedval">0.5</span>
+ <input id="tspeed" type="range" min="0.01" max="1.0" step="0.01" value="0.5"><br>
+ sens <input id="msens" type="range" min="0.01" max="0.2" step="0.01" value="0.04">
+ <div id="operator"><button id="cruise">W 전진 고정</button>
+ <button id="stop-forward">정지 / 다음 장면 대기</button></div>
+ <button id="finish">실험 종료 및 녹화 검증</button>
+</div>
+<div id="pad">
+ <button data-key="w">W</button><button data-key="a">A</button>
+ <button data-key="s">S</button><button data-key="d">D</button>
+</div>
+<div id="playlist"><div id="playlist-card">
+ <h1 id="playlist-title">Rollout experiments</h1>
+ <div id="playlist-status">서버 상태를 확인하는 중...</div>
+ <div id="scenario-list"></div>
+</div></div>
+<script>
+const cv=document.getElementById('cv'),ctx=cv.getContext('2d');
+const hud=document.getElementById('hud'),finish=document.getElementById('finish');
+const playlist=document.getElementById('playlist');
+const playlistTitle=document.getElementById('playlist-title');
+const playlistStatus=document.getElementById('playlist-status');
+const scenarioList=document.getElementById('scenario-list');
+const tspeed=document.getElementById('tspeed');
+const tspeedval=document.getElementById('tspeedval');
+tspeed.addEventListener('input',()=>{tspeedval.textContent=tspeed.value});
+const held=new Set(),pressed=new Set(),queue=[];
+let mdx=0,mdy=0,lastMeta={},playbackTimer=null,targetFrameMs=1000/16;
+let lastBatchAt=0,smoothedBatchMs=null,ws=null,inputTimer=null;
+let refreshTimer=null;
+let cruiseForward=false;
+const CODE={KeyW:'w',KeyA:'a',KeyS:'s',KeyD:'d'};
+window.addEventListener('keydown',e=>{if(CODE[e.code]){e.preventDefault();
+ held.add(CODE[e.code]);pressed.add(CODE[e.code])}});
+window.addEventListener('keyup',e=>{if(CODE[e.code]){e.preventDefault();
+ held.delete(CODE[e.code])}});
+window.addEventListener('blur',()=>held.clear());
+const cruise=document.getElementById('cruise');
+function setCruise(enabled){cruiseForward=enabled;
+ cruise.classList.toggle('active',enabled);
+ cruise.textContent=enabled?'W 전진 중 (0.5)':'W 전진 고정'}
+cruise.addEventListener('click',()=>setCruise(!cruiseForward));
+document.getElementById('stop-forward').addEventListener('click',()=>{
+ setCruise(false);held.clear();pressed.clear()});
+cv.addEventListener('click',()=>{cv.focus();const lock=cv.requestPointerLock();
+ if(lock&&lock.catch)lock.catch(()=>{})});
+for(const btn of document.querySelectorAll('#pad button')){
+ const key=btn.dataset.key;
+ const down=e=>{e.preventDefault();held.add(key);pressed.add(key);btn.classList.add('active')};
+ const up=e=>{e.preventDefault();held.delete(key);btn.classList.remove('active')};
+ btn.addEventListener('pointerdown',down);btn.addEventListener('pointerup',up);
+ btn.addEventListener('pointercancel',up);btn.addEventListener('pointerleave',up);
+}
+document.addEventListener('mousemove',e=>{if(document.pointerLockElement===cv){
+ mdx+=e.movementX;mdy+=e.movementY}});
+
+function resetPlayback(){
+ queue.splice(0);lastMeta={};lastBatchAt=0;smoothedBatchMs=null;
+ targetFrameMs=1000/16;held.clear();pressed.clear();mdx=0;mdy=0;
+ setCruise(false);
+ if(playbackTimer!==null)clearTimeout(playbackTimer);
+ playbackTimer=null;finish.style.display='none';finish.disabled=false;
+}
+function wsUrl(id){const scheme=location.protocol==='https:'?'wss':'ws';
+ return `${scheme}://${location.host}/ws?scenario=${encodeURIComponent(id)}`}
+function connectScenario(id){
+ if(ws&&ws.readyState<WebSocket.CLOSING)return;
+ resetPlayback();playlist.style.display='none';hud.textContent=`${id} 준비 중...`;
+ ws=new WebSocket(wsUrl(id));
+ ws.onmessage=handleMessage;
+ ws.onopen=()=>{inputTimer=setInterval(()=>{
+   if(!ws||ws.readyState!==WebSocket.OPEN)return;
+   const activeKeys=new Set(held);if(cruiseForward)activeKeys.add('w');
+   ws.send(JSON.stringify({keys:[...activeKeys],pressed:[...pressed],mdx,mdy,
+    tspeed:+tspeed.value,msens:+document.getElementById('msens').value,
+    buffered:queue.length}));pressed.clear();mdx=0;mdy=0;
+  },50)};
+ ws.onclose=()=>{
+  if(inputTimer!==null)clearInterval(inputTimer);inputTimer=null;ws=null;
+  finish.style.display='none';if(document.pointerLockElement)document.exitPointerLock();
+  hud.textContent+='\n연결 종료 — 녹화 파일을 확정하고 검증하는 중...';
+  playlist.style.display='flex';playlistStatus.textContent='녹화 종료 및 무결성 검증을 기다리는 중...';
+  setTimeout(loadPlaylist,500);
+ };
+}
+function handleMessage(ev){
+ const m=JSON.parse(ev.data);
+ if(m.error){hud.textContent='SERVER ERROR: '+m.error;finish.disabled=false;return}
+ if(m.experiment_finishing){hud.textContent+='\n녹화 종료 및 검증을 시작합니다...';return}
+ if(!m.frames)return;
+ const now=performance.now(),observed=lastBatchAt?now-lastBatchAt:0;
+ const batchMs=observed||(Number(m.chunk_ms)||0);
+ if(batchMs>0){smoothedBatchMs=smoothedBatchMs===null?batchMs:
+  smoothedBatchMs*.8+batchMs*.2;
+  targetFrameMs=Math.max(1000/16,smoothedBatchMs/m.frames.length)}
+ lastBatchAt=now;lastMeta=m;for(const frame of m.frames)queue.push(frame);
+ const maxBuffered=Math.max(1,m.frames.length);
+ if(queue.length>maxBuffered)queue.splice(0,queue.length-maxBuffered);
+ if(playbackTimer===null)drawNext();
+}
+finish.addEventListener('click',()=>{
+ if(ws&&ws.readyState===WebSocket.OPEN){finish.disabled=true;
+  ws.send(JSON.stringify({type:'finish_experiment'}))}
+});
+
+function drawNext(){
+ if(!queue.length){playbackTimer=null;return}
+ const img=new Image();img.onload=()=>{cv.width=img.width;cv.height=img.height;
+  ctx.drawImage(img,0,0)};img.src='data:image/jpeg;base64,'+queue.shift();
+ const displayFps=1000/targetFrameMs,story=lastMeta.story||null;
+ const director=story&&story.director,node=story&&story.current_node;
+ const metadata=node&&node.metadata||{};
+ const title=metadata.title_ko||metadata.title||(node&&node.id)||'-';
+ const goal=metadata.player_goal_ko||metadata.player_goal||'-';
+ const choices=story?(story.allowed_edges||[]).map(e=>
+  `${e.id}→${e.target_title_ko||e.target_title||e.target_node_id}`).join(', ')||'-':'-';
+ const decision=director&&director.last_result||null;
+ const confidence=decision&&decision.qwen_confidence;
+ const idleRemaining=director&&director.enabled?
+  Math.max(0,director.idle_advance_seconds-director.idle_seconds):0;
+ const sceneRemaining=director&&director.enabled?
+  Math.max(0,director.linear_advance_seconds-director.scene_seconds):0;
+ const minSceneRemaining=director&&director.enabled?
+  Math.max(0,director.min_scene_seconds-director.scene_seconds):0;
+ const storyLine=story?`\nscene ${story.current_node_id} (${story.revision})  ${title}`+
+  `\ngoal ${goal}\nnext ${choices}`+(director&&director.enabled?
+  `\nqwen ${decision&&decision.qwen_decision||director.last_source||'-'} `+
+  `confidence ${confidence==null?'-':Number(confidence).toFixed(2)}  `+
+  `calls ${director.calls}/${director.max_calls}  idle ${director.idle_seconds.toFixed(1)}s `+
+  `(min dwell ${minSceneRemaining.toFixed(1)}s, idle fallback ${idleRemaining.toFixed(1)}s, `+
+  `scene cap ${sceneRemaining.toFixed(1)}s)`:'')+
+  `\nrecord ${story.recording&&story.recording.mode||'-'}`:'';
+ const terminal=!!story&&(story.allowed_edges||[]).length===0;
+ finish.style.display=terminal?'block':'none';
+ hud.textContent=`chunk ${lastMeta.chunk_id??'-'}  dit+dec ${lastMeta.chunk_ms??'-'} ms  `+
+  `display ${displayFps.toFixed(1)} fps  buffer ${queue.length}f\n`+
+  `keys ${cruiseForward?'w (고정)':[...held].join('')||'-'}   click canvas, WASD to move`+storyLine;
+ playbackTimer=setTimeout(drawNext,targetFrameMs);
+}
+
+function renderPlaylist(state){
+ playlist.style.display=state.active_scenario_id?'none':'flex';
+ playlistTitle.textContent=state.title;
+ const completed=state.completed_count||0;
+ playlistStatus.textContent=state.all_completed?
+  `모든 실험과 녹화 검증 완료 (${completed}/${state.scenarios.length})`:
+  state.finalizing?'녹화 종료 및 무결성 검증을 기다리는 중...':
+  `모델은 계속 로드된 상태입니다. 순서대로 진행하세요. (${completed}/${state.scenarios.length})`;
+ scenarioList.replaceChildren();
+ for(const scenario of state.scenarios){
+  const row=document.createElement('div');row.className='scenario';
+  const label=document.createElement('div');label.textContent=`${scenario.order}. ${scenario.title_ko}`;
+  const detail=document.createElement('small'),last=scenario.last_attempt;
+  detail.textContent=scenario.status==='completed'?`완료 · ${last&&last.session_dir||''}`:
+   scenario.status==='failed'?`검증 실패 · ${(last&&last.errors||[]).join('; ')}`:
+   scenario.status==='ready'?'실행 준비됨':'이전 실험 완료 대기';
+  label.appendChild(detail);
+  const button=document.createElement('button');
+  button.textContent=scenario.status==='failed'?'다시 실행':'시작';
+  button.disabled=!scenario.can_start;
+  button.addEventListener('click',()=>connectScenario(scenario.id));
+  row.append(label,button);scenarioList.appendChild(row);
+ }
+}
+async function loadPlaylist(){
+ if(refreshTimer!==null)clearTimeout(refreshTimer);
+ try{const response=await fetch('/api/rollout/playlist',{cache:'no-store'});
+  const state=await response.json();renderPlaylist(state);
+  if(state.finalizing)refreshTimer=setTimeout(loadPlaylist,1000);
+ }catch(error){playlist.style.display='flex';playlistStatus.textContent=`상태 조회 실패: ${error}`;
+  refreshTimer=setTimeout(loadPlaylist,1500)}
+}
+loadPlaylist();
+</script>

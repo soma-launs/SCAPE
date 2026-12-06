@@ -1,0 +1,20 @@
+{
+  "premise_id": "t07",
+  "arm": "CLK",
+  "played_seconds": 240.31,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "armoury",
+      "target_node_id": "great_hall",
+      "applied_before_chunk": 25,
+      "request_id": "clock-23c564bd2bcd4e5aad9ddf8ede093caa"
+    },
+    {
+      "source_node_id": "great_hall",
+      "target_node_id": "tower_room",
+      "applied_before_chunk": 50,
+      "request_id": "clock-9845de9d313f48f080e8bdbfd3a6013f"
+    }
+  ]
+}

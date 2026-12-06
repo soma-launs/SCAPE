@@ -1,0 +1,722 @@
+{
+  "f01": {
+    "premise_id": "f01",
+    "category": "interior",
+    "title": "Hotel Lobby",
+    "creation_attempts": 1,
+    "start_scene": "lobby",
+    "scenes": {
+      "lobby": "Hotel Lobby",
+      "elevator_cabin": "Mirrored Elevator Cabin",
+      "upstairs_corridor": "Upstairs Corridor"
+    },
+    "key_images": [
+      "elevator_cabin",
+      "lobby",
+      "upstairs_corridor"
+    ],
+    "fork": [
+      {
+        "edge_id": "lobby_to_elevator_cabin",
+        "source": "lobby",
+        "target": "elevator_cabin",
+        "condition": "Go to the brass elevator doors on the left.",
+        "side": "left",
+        "landmark": "the brass elevator doors",
+        "landmark_kind": "reach",
+        "key_image_x": 0.15,
+        "yaw": -30.1
+      },
+      {
+        "edge_id": "lobby_to_upstairs_corridor",
+        "source": "lobby",
+        "target": "upstairs_corridor",
+        "condition": "Climb the wide wooden staircase on the right.",
+        "side": "right",
+        "landmark": "the wide wooden staircase",
+        "landmark_kind": "reach",
+        "key_image_x": 0.804,
+        "yaw": 26.7
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-30.1:3,w:237",
+      "right": "yaw26.7:3,w:237"
+    },
+    "export_sha256": "f34bf61c8264abc4d6b4b160b4efb657e986e1c1fd3eb526316998fa5790be91"
+  },
+  "f02": {
+    "premise_id": "f02",
+    "category": "interior",
+    "title": "Library Hall",
+    "creation_attempts": 1,
+    "start_scene": "library_hall",
+    "scenes": {
+      "library_hall": "Library Hall",
+      "reading_room": "Reading Room",
+      "map_room": "Map Room"
+    },
+    "key_images": [
+      "library_hall",
+      "map_room",
+      "reading_room"
+    ],
+    "fork": [
+      {
+        "edge_id": "hall_to_reading_room",
+        "source": "library_hall",
+        "target": "reading_room",
+        "condition": "Go through the green door on the left.",
+        "side": "left",
+        "landmark": "the green door",
+        "landmark_kind": "reach",
+        "key_image_x": 0.3,
+        "yaw": -18.3
+      },
+      {
+        "edge_id": "hall_to_map_room",
+        "source": "library_hall",
+        "target": "map_room",
+        "condition": "Go through the stone archway on the right.",
+        "side": "right",
+        "landmark": "the rough stone archway",
+        "landmark_kind": "reach",
+        "key_image_x": 0.72,
+        "yaw": 20.0
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-18.3:3,w:237",
+      "right": "yaw20:3,w:237"
+    },
+    "export_sha256": "3488e282a72135b997bcd11fc1ed9a49e8e8352542a40a26ac968eb0eb5b51d5"
+  },
+  "f04": {
+    "premise_id": "f04",
+    "category": "interior",
+    "title": "Farmhouse Hallway",
+    "creation_attempts": 1,
+    "start_scene": "farmhouse_hallway",
+    "scenes": {
+      "farmhouse_hallway": "Farmhouse Hallway",
+      "pantry_herbs": "Pantry with Hanging Herbs",
+      "sunroom_wicker": "Sunroom with Wicker Chairs"
+    },
+    "key_images": [
+      "farmhouse_hallway",
+      "pantry_herbs",
+      "sunroom_wicker"
+    ],
+    "fork": [
+      {
+        "edge_id": "hallway_to_pantry",
+        "source": "farmhouse_hallway",
+        "target": "pantry_herbs",
+        "condition": "Go through the yellow door on the left.",
+        "side": "left",
+        "landmark": "the yellow door",
+        "landmark_kind": "reach",
+        "key_image_x": 0.32,
+        "yaw": -16.6
+      },
+      {
+        "edge_id": "hallway_to_sunroom",
+        "source": "farmhouse_hallway",
+        "target": "sunroom_wicker",
+        "condition": "Go through the curtained doorway on the right.",
+        "side": "right",
+        "landmark": "the red curtain",
+        "landmark_kind": "reach",
+        "key_image_x": 0.59,
+        "yaw": 8.5
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-16.6:3,w:237",
+      "right": "yaw8.5:3,w:237"
+    },
+    "export_sha256": "01ab5a77a5d43050d4bc0c8989a8f49efffb408bd2f2fc9ecff428ac67e07c47"
+  },
+  "f05": {
+    "premise_id": "f05",
+    "category": "nature",
+    "title": "River Crossing",
+    "creation_attempts": 1,
+    "start_scene": "riverbank_choice",
+    "scenes": {
+      "riverbank_choice": "Riverbank Choice",
+      "wildflower_meadow": "Wildflower Meadow",
+      "crystal_chamber": "Crystal Chamber"
+    },
+    "key_images": [
+      "crystal_chamber",
+      "riverbank_choice",
+      "wildflower_meadow"
+    ],
+    "fork": [
+      {
+        "edge_id": "riverbank_to_meadow",
+        "source": "riverbank_choice",
+        "target": "wildflower_meadow",
+        "condition": "Walk toward the rope bridge on the left to cross the river.",
+        "side": "left",
+        "landmark": "the weathered rope bridge",
+        "landmark_kind": "reach",
+        "key_image_x": 0.265,
+        "yaw": -21.2
+      },
+      {
+        "edge_id": "riverbank_to_chamber",
+        "source": "riverbank_choice",
+        "target": "crystal_chamber",
+        "condition": "Walk toward the cave mouth on the right to enter the cliff.",
+        "side": "right",
+        "landmark": "the dark cave mouth",
+        "landmark_kind": "reach",
+        "key_image_x": 0.73,
+        "yaw": 20.8
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-21.2:3,w:237",
+      "right": "yaw20.8:3,w:237"
+    },
+    "export_sha256": "58b9a5570842fcf51465dc8f4df48fc049f93ef5c53dffbe7a41ce5b3cfa66aa"
+  },
+  "f06": {
+    "premise_id": "f06",
+    "category": "nature",
+    "title": "Desert Ruins",
+    "creation_attempts": 1,
+    "start_scene": "desert_plain",
+    "scenes": {
+      "desert_plain": "Desert Plain Choice",
+      "walled_garden": "Walled Garden Pool",
+      "red_tent_interior": "Red Tent Interior"
+    },
+    "key_images": [
+      "desert_plain",
+      "red_tent_interior",
+      "walled_garden"
+    ],
+    "fork": [
+      {
+        "edge_id": "choose_gateway",
+        "source": "desert_plain",
+        "target": "walled_garden",
+        "condition": "Go through the stone gateway on the left.",
+        "side": "left",
+        "landmark": "the stone gateway",
+        "landmark_kind": "reach",
+        "key_image_x": 0.16,
+        "yaw": -29.4
+      },
+      {
+        "edge_id": "choose_tent",
+        "source": "desert_plain",
+        "target": "red_tent_interior",
+        "condition": "Go inside the large red tent on the right.",
+        "side": "right",
+        "landmark": "the large red tent",
+        "landmark_kind": "reach",
+        "key_image_x": 0.81,
+        "yaw": 27.1
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-29.4:3,w:237",
+      "right": "yaw27.1:3,w:237"
+    },
+    "export_sha256": "dd77fcd71172628c034a1aa8fbdb89cae733a9f597d4efe4151a58b2b0a4f105"
+  },
+  "f07": {
+    "premise_id": "f07",
+    "category": "nature",
+    "title": "Snowy Pass",
+    "creation_attempts": 1,
+    "start_scene": "snowy_pass",
+    "scenes": {
+      "snowy_pass": "Snowy Pass",
+      "cabin_interior": "Cabin Interior",
+      "frozen_lake": "Frozen Lake"
+    },
+    "key_images": [
+      "cabin_interior",
+      "frozen_lake",
+      "snowy_pass"
+    ],
+    "fork": [
+      {
+        "edge_id": "pass_to_cabin",
+        "source": "snowy_pass",
+        "target": "cabin_interior",
+        "condition": "Go through the lit doorway of the cabin on the left.",
+        "side": "left",
+        "landmark": "the lit doorway of the cabin on the left",
+        "landmark_kind": "reach",
+        "key_image_x": 0.22,
+        "yaw": -24.9
+      },
+      {
+        "edge_id": "pass_to_lake",
+        "source": "snowy_pass",
+        "target": "frozen_lake",
+        "condition": "Enter the ice tunnel into the glacier on the right.",
+        "side": "right",
+        "landmark": "the blue ice tunnel",
+        "landmark_kind": "reach",
+        "key_image_x": 0.76,
+        "yaw": 23.3
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-24.9:3,w:237",
+      "right": "yaw23.3:3,w:237"
+    },
+    "export_sha256": "b882c8753d10611b65eb36e592281bc2099842a6ba80ccfda1e44eb0557d66be"
+  },
+  "f08": {
+    "premise_id": "f08",
+    "category": "nature",
+    "title": "Beach Cove",
+    "creation_attempts": 1,
+    "start_scene": "cove_sunset",
+    "scenes": {
+      "cove_sunset": "Sandy Cove at Sunset",
+      "lighthouse_interior": "Inside the Lighthouse",
+      "pier_boat_deck": "End of the Pier"
+    },
+    "key_images": [
+      "cove_sunset",
+      "lighthouse_interior",
+      "pier_boat_deck"
+    ],
+    "fork": [
+      {
+        "edge_id": "cove_to_lighthouse",
+        "source": "cove_sunset",
+        "target": "lighthouse_interior",
+        "condition": "Go through the open door of the white lighthouse on the left.",
+        "side": "left",
+        "landmark": "the open door of the white lighthouse",
+        "landmark_kind": "reach",
+        "key_image_x": 0.235,
+        "yaw": -23.7
+      },
+      {
+        "edge_id": "cove_to_pier",
+        "source": "cove_sunset",
+        "target": "pier_boat_deck",
+        "condition": "Walk to the end of the long wooden pier on the right.",
+        "side": "right",
+        "landmark": "the long wooden pier",
+        "landmark_kind": "reach",
+        "key_image_x": 0.72,
+        "yaw": 20.0
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-23.7:3,w:237",
+      "right": "yaw20:3,w:237"
+    },
+    "export_sha256": "607ccc2b4dd28a7753aa8145bba49dc2233cdca1e54b20ecabbfe83c434d19bf"
+  },
+  "f09": {
+    "premise_id": "f09",
+    "category": "urban",
+    "title": "Subway Hall",
+    "creation_attempts": 1,
+    "start_scene": "subway_hall",
+    "scenes": {
+      "subway_hall": "Subway Hall",
+      "street_neon": "Neon Street",
+      "platform_train": "Waiting Train"
+    },
+    "key_images": [
+      "platform_train",
+      "street_neon",
+      "subway_hall"
+    ],
+    "fork": [
+      {
+        "edge_id": "subway_hall_to_street_neon",
+        "source": "subway_hall",
+        "target": "street_neon",
+        "condition": "Ride the escalator on the left up toward the neon glow.",
+        "side": "left",
+        "landmark": "the escalator on the left",
+        "landmark_kind": "reach",
+        "key_image_x": 0.26,
+        "yaw": -21.7
+      },
+      {
+        "edge_id": "subway_hall_to_platform_train",
+        "source": "subway_hall",
+        "target": "platform_train",
+        "condition": "Go through the platform gate on the right to the waiting train.",
+        "side": "right",
+        "landmark": "the metal platform gate",
+        "landmark_kind": "reach",
+        "key_image_x": 0.77,
+        "yaw": 24.1
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-21.7:3,w:237",
+      "right": "yaw24.1:3,w:237"
+    },
+    "export_sha256": "896bf3122328db1fd1c8ff0fe4bd1e1c8e6515ad24551c2e992b6e0a188aaf9f"
+  },
+  "f10": {
+    "premise_id": "f10",
+    "category": "urban",
+    "title": "Alley at Dusk",
+    "creation_attempts": 1,
+    "start_scene": "alley_at_dusk",
+    "scenes": {
+      "alley_at_dusk": "Alley at Dusk",
+      "tea_shop_interior": "Tea Shop Interior",
+      "lantern_courtyard": "Lantern Courtyard"
+    },
+    "key_images": [
+      "alley_at_dusk",
+      "lantern_courtyard",
+      "tea_shop_interior"
+    ],
+    "fork": [
+      {
+        "edge_id": "alley_to_tea_shop",
+        "source": "alley_at_dusk",
+        "target": "tea_shop_interior",
+        "condition": "Go through the shop door under the green awning on the left.",
+        "side": "left",
+        "landmark": "the shop door under the green awning",
+        "landmark_kind": "reach",
+        "key_image_x": 0.315,
+        "yaw": -17.0
+      },
+      {
+        "edge_id": "alley_to_courtyard",
+        "source": "alley_at_dusk",
+        "target": "lantern_courtyard",
+        "condition": "Go through the metal gate on the right into the courtyard.",
+        "side": "right",
+        "landmark": "the tall metal gate",
+        "landmark_kind": "reach",
+        "key_image_x": 0.78,
+        "yaw": 24.9
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-17:3,w:237",
+      "right": "yaw24.9:3,w:237"
+    },
+    "export_sha256": "911e5669acc601506f6e42598a9e33a8876a73c043952e4e0868293b08be2866"
+  },
+  "f11": {
+    "premise_id": "f11",
+    "category": "urban",
+    "title": "Parking Garage",
+    "creation_attempts": 1,
+    "start_scene": "parking_garage",
+    "scenes": {
+      "parking_garage": "Parking Garage",
+      "stairwell_interior": "Stairwell",
+      "rooftop_view": "Rooftop"
+    },
+    "key_images": [
+      "parking_garage",
+      "rooftop_view",
+      "stairwell_interior"
+    ],
+    "fork": [
+      {
+        "edge_id": "choose_stairwell_door",
+        "source": "parking_garage",
+        "target": "stairwell_interior",
+        "condition": "Go through the orange door on the left.",
+        "side": "left",
+        "landmark": "the orange stairwell door",
+        "landmark_kind": "reach",
+        "key_image_x": 0.128,
+        "yaw": -31.6
+      },
+      {
+        "edge_id": "choose_upward_ramp",
+        "source": "parking_garage",
+        "target": "rooftop_view",
+        "condition": "Go up the ramp on the right toward daylight.",
+        "side": "right",
+        "landmark": "the wide concrete ramp",
+        "landmark_kind": "reach",
+        "key_image_x": 0.81,
+        "yaw": 27.1
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-31.6:3,w:237",
+      "right": "yaw27.1:3,w:237"
+    },
+    "export_sha256": "49b683a652c07f4808abef589978d13f053e00b79e95b8301a8f803835722baf"
+  },
+  "f12": {
+    "premise_id": "f12",
+    "category": "urban",
+    "title": "Square in the Rain",
+    "creation_attempts": 1,
+    "start_scene": "square_rain",
+    "scenes": {
+      "square_rain": "Square in the Rain",
+      "cinema_foyer": "Red Foyer",
+      "garden_benches": "Quiet Garden"
+    },
+    "key_images": [
+      "cinema_foyer",
+      "garden_benches",
+      "square_rain"
+    ],
+    "fork": [
+      {
+        "edge_id": "square_to_foyer",
+        "source": "square_rain",
+        "target": "cinema_foyer",
+        "condition": "Go through the glass entrance on the left into the cinema.",
+        "side": "left",
+        "landmark": "the glass cinema entrance",
+        "landmark_kind": "reach",
+        "key_image_x": 0.16,
+        "yaw": -29.4
+      },
+      {
+        "edge_id": "square_to_garden",
+        "source": "square_rain",
+        "target": "garden_benches",
+        "condition": "Go through the brick archway on the right into the garden.",
+        "side": "right",
+        "landmark": "the brick archway",
+        "landmark_kind": "reach",
+        "key_image_x": 0.79,
+        "yaw": 25.6
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-29.4:3,w:237",
+      "right": "yaw25.6:3,w:237"
+    },
+    "export_sha256": "4ae8d2c4a9fcdd1c51ae9a84f2943c531b51d76d199f30f22b8176aa669405c0"
+  },
+  "f13": {
+    "premise_id": "f13",
+    "category": "fantasy",
+    "title": "Wizard's Hall",
+    "creation_attempts": 1,
+    "start_scene": "stone_hall",
+    "scenes": {
+      "stone_hall": "Wizard's Hall",
+      "observatory": "Observatory",
+      "cloud_island": "Floating Island"
+    },
+    "key_images": [
+      "cloud_island",
+      "observatory",
+      "stone_hall"
+    ],
+    "fork": [
+      {
+        "edge_id": "hall_to_observatory",
+        "source": "stone_hall",
+        "target": "observatory",
+        "condition": "Go through the purple star-carved door on the left.",
+        "side": "left",
+        "landmark": "the purple star-carved door",
+        "landmark_kind": "reach",
+        "key_image_x": 0.17,
+        "yaw": -28.6
+      },
+      {
+        "edge_id": "hall_to_cloud_island",
+        "source": "stone_hall",
+        "target": "cloud_island",
+        "condition": "Step into the rippling mirror portal on the right.",
+        "side": "right",
+        "landmark": "the rippling mirror portal",
+        "landmark_kind": "reach",
+        "key_image_x": 0.83,
+        "yaw": 28.6
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-28.6:3,w:237",
+      "right": "yaw28.6:3,w:237"
+    },
+    "export_sha256": "6e5cef24cfbfae28077476e8b58f4734da0b939efb7986d9366b3b76a3585d65"
+  },
+  "f14": {
+    "premise_id": "f14",
+    "category": "fantasy",
+    "title": "Dwarven Hall",
+    "creation_attempts": 1,
+    "start_scene": "carved_hall",
+    "scenes": {
+      "carved_hall": "Carved Hall",
+      "treasure_vault": "Treasure Vault",
+      "throne_room": "Throne Room"
+    },
+    "key_images": [
+      "carved_hall",
+      "throne_room",
+      "treasure_vault"
+    ],
+    "fork": [
+      {
+        "edge_id": "hall_to_vault",
+        "source": "carved_hall",
+        "target": "treasure_vault",
+        "condition": "Go through the golden gate on the left.",
+        "side": "left",
+        "landmark": "the golden gate",
+        "landmark_kind": "reach",
+        "key_image_x": 0.18,
+        "yaw": -27.9
+      },
+      {
+        "edge_id": "hall_to_throne",
+        "source": "carved_hall",
+        "target": "throne_room",
+        "condition": "Climb the glowing rune stairway on the right.",
+        "side": "right",
+        "landmark": "the glowing rune stairway",
+        "landmark_kind": "reach",
+        "key_image_x": 0.82,
+        "yaw": 27.9
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-27.9:3,w:237",
+      "right": "yaw27.9:3,w:237"
+    },
+    "export_sha256": "f6761950c389046b34d64eada54768884ee55616ea46969a398c23d7482c343a"
+  },
+  "f15": {
+    "premise_id": "f15",
+    "category": "fantasy",
+    "title": "Moonlit Glade",
+    "creation_attempts": 1,
+    "start_scene": "moonlit_glade",
+    "scenes": {
+      "moonlit_glade": "Moonlit Glade",
+      "tree_interior": "Inside the Hollow Tree",
+      "stone_light_field": "Field of Floating Lights"
+    },
+    "key_images": [
+      "moonlit_glade",
+      "stone_light_field",
+      "tree_interior"
+    ],
+    "fork": [
+      {
+        "edge_id": "glade_to_tree_room",
+        "source": "moonlit_glade",
+        "target": "tree_interior",
+        "condition": "Go through the small glowing door in the hollow tree on the left.",
+        "side": "left",
+        "landmark": "the small glowing door in the hollow tree",
+        "landmark_kind": "reach",
+        "key_image_x": 0.205,
+        "yaw": -26.0
+      },
+      {
+        "edge_id": "glade_to_stone_lights",
+        "source": "moonlit_glade",
+        "target": "stone_light_field",
+        "condition": "Walk into the ring of standing stones on the right.",
+        "side": "right",
+        "landmark": "the ring of tall standing stones",
+        "landmark_kind": "reach",
+        "key_image_x": 0.73,
+        "yaw": 20.8
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-26:3,w:237",
+      "right": "yaw20.8:3,w:237"
+    },
+    "export_sha256": "fba4581b214df9a6f5c6990b831022b051298a68cafff00c60031a44add0ce04"
+  },
+  "f16": {
+    "premise_id": "f16",
+    "category": "fantasy",
+    "title": "Sky Dock",
+    "creation_attempts": 1,
+    "start_scene": "sky_dock",
+    "scenes": {
+      "sky_dock": "Sky Dock",
+      "airship_deck": "Airship Deck",
+      "crystal_hall": "Crystal Hall"
+    },
+    "key_images": [
+      "airship_deck",
+      "crystal_hall",
+      "sky_dock"
+    ],
+    "fork": [
+      {
+        "edge_id": "edge_sky_dock_to_airship_deck",
+        "source": "sky_dock",
+        "target": "airship_deck",
+        "condition": "Walk left across the gangplank to board the red airship.",
+        "side": "left",
+        "landmark": "the narrow gangplank",
+        "landmark_kind": "reach",
+        "key_image_x": 0.25,
+        "yaw": -22.5
+      },
+      {
+        "edge_id": "edge_sky_dock_to_crystal_hall",
+        "source": "sky_dock",
+        "target": "crystal_hall",
+        "condition": "Walk right through the crystal gate into the ice hall.",
+        "side": "right",
+        "landmark": "the tall faceted crystal gate",
+        "landmark_kind": "reach",
+        "key_image_x": 0.66,
+        "yaw": 14.8
+      }
+    ],
+    "usable": true,
+    "unusable_reason": null,
+    "tapes": {
+      "left": "yaw-22.5:3,w:237",
+      "right": "yaw14.8:3,w:237"
+    },
+    "export_sha256": "4ddbd956f76d9c7d4be1354c1342243481024a85f3c0b896cfd7c1cf67d6f25b"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "f01",
+  "arm": "OBS",
+  "played_seconds": 241.56,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "lobby",
+      "target_node_id": "elevator_cabin",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-4ea5791a039943538cd881d45c71bd27"
+    }
+  ]
+}

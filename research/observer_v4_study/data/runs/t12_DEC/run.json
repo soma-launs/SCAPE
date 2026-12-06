@@ -1,0 +1,14 @@
+{
+  "premise_id": "t12",
+  "arm": "DEC",
+  "played_seconds": 242.02,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "snowfield_glacier_foot",
+      "target_node_id": "turquoise_ice_cave",
+      "applied_before_chunk": 33,
+      "request_id": "qwen-44c2b7794c094e1b99a30f5761a232b2"
+    }
+  ]
+}

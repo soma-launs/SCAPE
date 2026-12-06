@@ -1,0 +1,20 @@
+{
+  "premise_id": "t31",
+  "arm": "OBS",
+  "played_seconds": 240.22,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "sky_platform",
+      "target_node_id": "glass_train_carriage",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-ed6ae653caea42dc9ee7dbfffd928435"
+    },
+    {
+      "source_node_id": "glass_train_carriage",
+      "target_node_id": "rail_end_meadow",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-689d70906bed4d738a1596e6b78688fe"
+    }
+  ]
+}

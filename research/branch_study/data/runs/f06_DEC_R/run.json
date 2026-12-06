@@ -1,0 +1,14 @@
+{
+  "premise_id": "f06",
+  "arm": "DEC",
+  "played_seconds": 241.25,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "desert_plain",
+      "target_node_id": "red_tent_interior",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-436ad181c24748a19f1717d3b9130d0e"
+    }
+  ]
+}

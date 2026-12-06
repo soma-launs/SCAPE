@@ -1,0 +1,14 @@
+{
+  "premise_id": "f12",
+  "arm": "DEC",
+  "played_seconds": 241.67,
+  "last_chunk": 90,
+  "commits": [
+    {
+      "source_node_id": "square_rain",
+      "target_node_id": "cinema_foyer",
+      "applied_before_chunk": 33,
+      "request_id": "qwen-8160939677094660a12d2a362e71c9f7"
+    }
+  ]
+}

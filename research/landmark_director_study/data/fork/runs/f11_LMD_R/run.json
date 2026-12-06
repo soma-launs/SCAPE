@@ -1,0 +1,14 @@
+{
+  "premise_id": "f11",
+  "arm": "LMD",
+  "played_seconds": 240.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "parking_garage",
+      "target_node_id": "rooftop_view",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-3c9ab038d4a54708bc1ac7908956bad3"
+    }
+  ]
+}

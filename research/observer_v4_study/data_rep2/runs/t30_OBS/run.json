@@ -1,0 +1,20 @@
+{
+  "premise_id": "t30",
+  "arm": "OBS",
+  "played_seconds": 241.91,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "violet_desert",
+      "target_node_id": "oasis_pool",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-fdbdbc3dc7c14f56afa813c01686e766"
+    },
+    {
+      "source_node_id": "oasis_pool",
+      "target_node_id": "hall_of_light",
+      "applied_before_chunk": 26,
+      "request_id": "qwen-ed8adb658caa49f799ad1fb0e03b3801"
+    }
+  ]
+}

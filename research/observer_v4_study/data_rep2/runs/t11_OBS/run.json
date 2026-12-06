@@ -1,0 +1,20 @@
+{
+  "premise_id": "t11",
+  "arm": "OBS",
+  "played_seconds": 240.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "savanna_track",
+      "target_node_id": "tent_interior",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-6b7632d76ff249febee3b96f6ad6c923"
+    },
+    {
+      "source_node_id": "tent_interior",
+      "target_node_id": "lookout_platform",
+      "applied_before_chunk": 27,
+      "request_id": "qwen-801566b2011742f9a06d60a78331a71c"
+    }
+  ]
+}

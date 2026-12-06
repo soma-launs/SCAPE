@@ -1,0 +1,14 @@
+{
+  "premise_id": "f01",
+  "arm": "HED",
+  "played_seconds": 240.73,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "lobby",
+      "target_node_id": "upstairs_corridor",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-ce9f96a98c414d209990f1dd4cadae44"
+    }
+  ]
+}

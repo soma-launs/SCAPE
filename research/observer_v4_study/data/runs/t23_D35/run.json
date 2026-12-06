@@ -1,0 +1,20 @@
+{
+  "premise_id": "t23",
+  "arm": "D35",
+  "played_seconds": 241.34,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "foot_station",
+      "target_node_id": "funicular_car",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-6e2248bde8014a758848712e621f6887"
+    },
+    {
+      "source_node_id": "funicular_car",
+      "target_node_id": "hilltop_terrace",
+      "applied_before_chunk": 32,
+      "request_id": "qwen-2893146d22614d86ab04658198a19e03"
+    }
+  ]
+}

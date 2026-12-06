@@ -1,0 +1,14 @@
+{
+  "premise_id": "f10",
+  "arm": "OBS",
+  "played_seconds": 240.51,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "alley_at_dusk",
+      "target_node_id": "tea_shop_interior",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-8b285d67900b47e99c09e5237569b0ce"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "f07",
+  "arm": "OBS",
+  "played_seconds": 240.97,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "snowy_pass",
+      "target_node_id": "cabin_interior",
+      "applied_before_chunk": 29,
+      "request_id": "qwen-49099755ed774f60855c807cdae0327f"
+    }
+  ]
+}

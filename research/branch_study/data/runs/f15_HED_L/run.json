@@ -1,0 +1,14 @@
+{
+  "premise_id": "f15",
+  "arm": "HED",
+  "played_seconds": 242.05,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "moonlit_glade",
+      "target_node_id": "tree_interior",
+      "applied_before_chunk": 60,
+      "request_id": "qwen-49657e8e0a014512ba2e112d48a95dd2"
+    }
+  ]
+}

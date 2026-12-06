@@ -1,0 +1,14 @@
+{
+  "premise_id": "t14",
+  "arm": "DEC",
+  "played_seconds": 240.42,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "boardwalk_approach",
+      "target_node_id": "bird_hide_interior",
+      "applied_before_chunk": 110,
+      "request_id": "qwen-efaced05d1d34510955942e994033ccc"
+    }
+  ]
+}

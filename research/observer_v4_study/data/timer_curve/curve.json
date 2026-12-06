@@ -1,0 +1,139 @@
+{
+ "grid": [
+  30,
+  46,
+  60,
+  90,
+  120,
+  180
+ ],
+ "arm": "DEC",
+ "by_seconds": {
+  "30": {
+   "cases": 124,
+   "left_out": 6,
+   "counts": {
+    "judged not arrived": 60,
+    "cut before, grounded": 15,
+    "judged arrived": 48,
+    "left out": 6,
+    "cut before, not grounded": 1
+   },
+   "arrived_low": 63.0,
+   "arrived_high": 64.0,
+   "share_low": 0.5081,
+   "share_high": 0.5161,
+   "world_mean_low": 0.487,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.3776,
+    0.599
+   ]
+  },
+  "46": {
+   "cases": 123,
+   "left_out": 7,
+   "counts": {
+    "cut before, grounded": 61,
+    "judged not arrived": 33,
+    "cut before, not grounded": 7,
+    "judged arrived": 22,
+    "left out": 7
+   },
+   "arrived_low": 83.0,
+   "arrived_high": 90.0,
+   "share_low": 0.6748,
+   "share_high": 0.7317,
+   "world_mean_low": 0.6458,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.526,
+    0.7578
+   ]
+  },
+  "60": {
+   "cases": 123,
+   "left_out": 7,
+   "counts": {
+    "cut before, grounded": 77,
+    "judged not arrived": 27,
+    "cut before, not grounded": 8,
+    "judged arrived": 11,
+    "left out": 7
+   },
+   "arrived_low": 88.0,
+   "arrived_high": 96.0,
+   "share_low": 0.7154,
+   "share_high": 0.7805,
+   "world_mean_low": 0.6927,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.5964,
+    0.7839
+   ]
+  },
+  "90": {
+   "cases": 122,
+   "left_out": 8,
+   "counts": {
+    "cut before, grounded": 86,
+    "judged arrived": 9,
+    "judged not arrived": 18,
+    "cut before, not grounded": 9,
+    "left out": 8
+   },
+   "arrived_low": 95.0,
+   "arrived_high": 104.0,
+   "share_low": 0.7787,
+   "share_high": 0.8525,
+   "world_mean_low": 0.7552,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.6615,
+    0.8438
+   ]
+  },
+  "120": {
+   "cases": 121,
+   "left_out": 9,
+   "counts": {
+    "cut before, grounded": 89,
+    "judged arrived": 7,
+    "judged not arrived": 16,
+    "cut before, not grounded": 9,
+    "left out": 9
+   },
+   "arrived_low": 96.0,
+   "arrived_high": 105.0,
+   "share_low": 0.7934,
+   "share_high": 0.8678,
+   "world_mean_low": 0.7682,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.6745,
+    0.8516
+   ]
+  },
+  "180": {
+   "cases": 120,
+   "left_out": 10,
+   "counts": {
+    "cut before, grounded": 94,
+    "judged not arrived": 9,
+    "cut before, not grounded": 10,
+    "left out": 10,
+    "judged arrived": 7
+   },
+   "arrived_low": 101.0,
+   "arrived_high": 111.0,
+   "share_low": 0.8417,
+   "share_high": 0.925,
+   "world_mean_low": 0.8255,
+   "worlds": 32,
+   "bootstrap_95": [
+    0.737,
+    0.9036
+   ]
+  }
+ }
+}

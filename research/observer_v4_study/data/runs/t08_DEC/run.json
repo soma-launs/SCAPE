@@ -1,0 +1,20 @@
+{
+  "premise_id": "t08",
+  "arm": "DEC",
+  "played_seconds": 241.89,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "backstage_corridor",
+      "target_node_id": "circus_ring",
+      "applied_before_chunk": 19,
+      "request_id": "qwen-1bd88ce0c25045a1b89d1949f6992c79"
+    },
+    {
+      "source_node_id": "circus_ring",
+      "target_node_id": "animal_yard_wagon",
+      "applied_before_chunk": 41,
+      "request_id": "qwen-8272f04b70ce4914b0bca7a68ac3afe6"
+    }
+  ]
+}

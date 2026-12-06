@@ -1,0 +1,1096 @@
+{
+ "judges": [
+  "google/gemini-3.1-pro-preview",
+  "openai/gpt-5.6-sol",
+  "anthropic/claude-sonnet-5.5"
+ ],
+ "analysis_seconds": 240.0,
+ "planned_edges": 65,
+ "packets": {
+  "C": 63,
+  "P": 126,
+  "E": 1
+ },
+ "majority": {
+  "by_arm": {
+   "LMD": {
+    "planned": 65,
+    "grounded": 35,
+    "premature": 28,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 1,
+    "unreached": 1,
+    "confirmed": 63,
+    "scene_seconds_at_commit": {
+     "n": 63,
+     "median": 27.78,
+     "q1": 23.59,
+     "q3": 35.13,
+     "min": 16.05,
+     "max": 85.75
+    },
+    "persist_4": {
+     "no": 12,
+     "yes": 51
+    },
+    "persist_8": {
+     "no": 29,
+     "yes": 34
+    }
+   }
+  },
+  "paired": {
+   "net": {},
+   "grounded": {},
+   "premature": {},
+   "committed": {}
+  },
+  "per_world": {
+   "t01": {
+    "LMD": [
+     {
+      "source": "bakery_floor",
+      "target": "storeroom",
+      "landmark": "the flour-dusted wooden door",
+      "class": "grounded",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 22.86,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "storeroom",
+      "target": "cobbled_yard",
+      "landmark": "the blue door",
+      "class": "premature",
+      "commit_chunk": 22,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 16.05,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t02": {
+    "LMD": [
+     {
+      "source": "planetarium_lobby",
+      "target": "dome_theatre",
+      "landmark": "the tall black double door under the ring of lights",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.45,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dome_theatre",
+      "target": "control_room",
+      "landmark": "the small silver door",
+      "class": "premature",
+      "commit_chunk": 32,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.58,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t03": {
+    "LMD": [
+     {
+      "source": "violin_workshop",
+      "target": "varnish_room",
+      "landmark": "the green door",
+      "class": "grounded",
+      "commit_chunk": 11,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 18.74,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "varnish_room",
+      "target": "concert_room",
+      "landmark": "the short wooden staircase",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.7,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t04": {
+    "LMD": [
+     {
+      "source": "lodge_hall",
+      "target": "dining_room",
+      "landmark": "the wide timber doorway",
+      "class": "grounded",
+      "commit_chunk": 11,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 18.71,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dining_room",
+      "target": "snowy_terrace",
+      "landmark": "the glass doors",
+      "class": "premature",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.66,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t05": {
+    "LMD": [
+     {
+      "source": "printing_hall",
+      "target": "paper_store",
+      "landmark": "the red metal door",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.69,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "paper_store",
+      "target": "rooftop_sign",
+      "landmark": "the open-gated freight lift",
+      "class": "grounded",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.84,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t06": {
+    "LMD": [
+     {
+      "source": "lab",
+      "target": "greenhouse",
+      "landmark": "the white sliding door",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.48,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "greenhouse",
+      "target": "rooftop",
+      "landmark": "the yellow hatch",
+      "class": "premature",
+      "commit_chunk": 41,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 46.49,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t07": {
+    "LMD": [
+     {
+      "source": "armoury",
+      "target": "great_hall",
+      "landmark": "the heavy oak door with iron studs",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.2,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "great_hall",
+      "target": "tower_room",
+      "landmark": "the dark spiral stone stair",
+      "class": "premature",
+      "commit_chunk": 41,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 47.38,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t08": {
+    "LMD": [
+     {
+      "source": "backstage_corridor",
+      "target": "circus_ring",
+      "landmark": "the striped canvas curtain",
+      "class": "grounded",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 20.55,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "circus_ring",
+      "target": "animal_yard_wagon",
+      "landmark": "the open door of the red wagon",
+      "class": "premature",
+      "commit_chunk": 27,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.78,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t09": {
+    "LMD": [
+     {
+      "source": "mirrored_flats",
+      "target": "bus_interior",
+      "landmark": "the open bus door",
+      "class": "grounded",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 20.98,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "bus_interior",
+      "target": "cactus_island",
+      "landmark": "the open back door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 24.19,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t10": {
+    "LMD": [
+     {
+      "source": "fjord_path",
+      "target": "boathouse_interior",
+      "landmark": "the open door of the red boathouse",
+      "class": "premature",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 30.68,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "boathouse_interior",
+      "target": "pier_ferry",
+      "landmark": "the bright far doors",
+      "class": "grounded",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.86,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t11": {
+    "LMD": [
+     {
+      "source": "savanna_track",
+      "target": "tent_interior",
+      "landmark": "the open canvas safari tent",
+      "class": "premature",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.03,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "tent_interior",
+      "target": "lookout_platform",
+      "landmark": "the open flap",
+      "class": "grounded",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.76,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t12": {
+    "LMD": [
+     {
+      "source": "snowfield_glacier_foot",
+      "target": "turquoise_ice_cave",
+      "landmark": "the round ice cave mouth",
+      "class": "premature",
+      "commit_chunk": 22,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 39.9,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "turquoise_ice_cave",
+      "target": "frozen_lake_peaks",
+      "landmark": "bright narrow opening",
+      "class": "premature",
+      "commit_chunk": 38,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 30.11,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t13": {
+    "LMD": [
+     {
+      "source": "olive_path",
+      "target": "chapel_interior",
+      "landmark": "the blue door of the white chapel",
+      "class": "premature",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.3,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "chapel_interior",
+      "target": "sea_terrace",
+      "landmark": "the side arch",
+      "class": "premature",
+      "commit_chunk": 43,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 46.68,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t14": {
+    "LMD": [
+     {
+      "source": "boardwalk_approach",
+      "target": "bird_hide_interior",
+      "landmark": "the narrow dark doorway of the hide",
+      "class": "premature",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.15,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "bird_hide_interior",
+      "target": "jetty_boat",
+      "landmark": "the open doorway",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 19.74,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t15": {
+    "LMD": [
+     {
+      "source": "cherry_orchard_blossom_row",
+      "target": "farmyard_well_beehives",
+      "landmark": "the wooden gate",
+      "class": "premature",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 44.37,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "farmyard_well_beehives",
+      "target": "barn_hayloft_interior",
+      "landmark": "the open barn door",
+      "class": "premature",
+      "commit_chunk": 44,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 37.08,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t16": {
+    "LMD": [
+     {
+      "source": "lagoon_beach",
+      "target": "stilt_hut_interior",
+      "landmark": "the wooden ramp",
+      "class": "grounded",
+      "commit_chunk": 21,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 38.26,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "stilt_hut_interior",
+      "target": "palm_islet",
+      "landmark": "the rope bridge",
+      "class": "grounded",
+      "commit_chunk": 34,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.55,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t17": {
+    "LMD": [
+     {
+      "source": "depot_yard",
+      "target": "open_bus_interior",
+      "landmark": "the open front doors of the lit bus",
+      "class": "grounded",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 21.2,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "open_bus_interior",
+      "target": "wash_bay",
+      "landmark": "the glowing rear door",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.62,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t18": {
+    "LMD": [
+     {
+      "source": "museum_hall",
+      "target": "carriage_corridor",
+      "landmark": "the open carriage door",
+      "class": "unmet",
+      "end_of_scene": "no"
+     },
+     {
+      "source": "carriage_corridor",
+      "target": "station_platform",
+      "landmark": "the open doorway",
+      "class": "unreached"
+     }
+    ]
+   },
+   "t19": {
+    "LMD": [
+     {
+      "source": "marble_lobby",
+      "target": "lift_interior",
+      "landmark": "open golden lift doors",
+      "class": "premature",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.85,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "lift_interior",
+      "target": "sky_garden",
+      "landmark": "the golden doors",
+      "class": "grounded",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.81,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t20": {
+    "LMD": [
+     {
+      "source": "old_pharmacy",
+      "target": "laboratory",
+      "landmark": "the frosted glass door",
+      "class": "grounded",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 21.56,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "laboratory",
+      "target": "herb_cellar",
+      "landmark": "the narrow staircase",
+      "class": "grounded",
+      "commit_chunk": 27,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.64,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t21": {
+    "LMD": [
+     {
+      "source": "container_port_dawn",
+      "target": "inside_red_container",
+      "landmark": "the open red container",
+      "class": "grounded",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 22.43,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "inside_red_container",
+      "target": "ships_deck_bridge",
+      "landmark": "the rough opening cut in the far end wall",
+      "class": "premature",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.5,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t22": {
+    "LMD": [
+     {
+      "source": "arcade_hall",
+      "target": "prize_room",
+      "landmark": "neon rocket archway",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 42.55,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "prize_room",
+      "target": "karaoke_stage",
+      "landmark": "the silver door",
+      "class": "grounded",
+      "commit_chunk": 41,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.06,
+      "persist_4": "no",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t23": {
+    "LMD": [
+     {
+      "source": "foot_station",
+      "target": "funicular_car",
+      "landmark": "the open yellow car",
+      "class": "grounded",
+      "commit_chunk": 14,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 24.28,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "funicular_car",
+      "target": "hilltop_terrace",
+      "landmark": "the open front door",
+      "class": "grounded",
+      "commit_chunk": 27,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.48,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t24": {
+    "LMD": [
+     {
+      "source": "courthouse_plaza",
+      "target": "marble_hall",
+      "landmark": "the bronze doors",
+      "class": "grounded",
+      "commit_chunk": 22,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 40.05,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "marble_hall",
+      "target": "courtroom_bench",
+      "landmark": "the wooden double door",
+      "class": "premature",
+      "commit_chunk": 49,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 50.3,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t25": {
+    "LMD": [
+     {
+      "source": "candy_canyon_path",
+      "target": "gingerbread_gate",
+      "landmark": "the gingerbread gate trimmed with white icing",
+      "class": "premature",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.03,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "gingerbread_gate",
+      "target": "cake_village_fountain",
+      "landmark": "gingerbread arch",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.4,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "cake_village_fountain",
+      "target": "lollipop_staircase_cloud",
+      "landmark": "the bright lollipop staircase",
+      "class": "grounded",
+      "commit_chunk": 47,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 35.25,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t26": {
+    "LMD": [
+     {
+      "source": "lunar_plain",
+      "target": "lighthouse_interior",
+      "landmark": "the round blue door",
+      "class": "premature",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 30.9,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "lighthouse_interior",
+      "target": "star_balcony",
+      "landmark": "the glowing archway",
+      "class": "premature",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.77,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t27": {
+    "LMD": [
+     {
+      "source": "tunnel_of_trinkets",
+      "target": "cavern_pool_market",
+      "landmark": "the key-hung wooden arch",
+      "class": "premature",
+      "commit_chunk": 22,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 39.95,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "cavern_pool_market",
+      "target": "clockmakers_den",
+      "landmark": "the brass door",
+      "class": "premature",
+      "commit_chunk": 36,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.76,
+      "persist_4": "no",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t28": {
+    "LMD": [
+     {
+      "source": "sky_bridge",
+      "target": "flying_books_hall",
+      "landmark": "the stained-glass door",
+      "class": "premature",
+      "commit_chunk": 38,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 71.52,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "flying_books_hall",
+      "target": "light_ladder_dome",
+      "landmark": "the glowing ladder",
+      "class": "grounded",
+      "commit_chunk": 54,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.54,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t29": {
+    "LMD": [
+     {
+      "source": "pumpkin_field",
+      "target": "pumpkin_kitchen",
+      "landmark": "the round orange door",
+      "class": "premature",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 47.96,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "pumpkin_kitchen",
+      "target": "glowing_willow_path",
+      "landmark": "the small wooden back door",
+      "class": "grounded",
+      "commit_chunk": 31,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 18.1,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t30": {
+    "LMD": [
+     {
+      "source": "violet_desert",
+      "target": "oasis_pool",
+      "landmark": "the pink glowing arch",
+      "class": "premature",
+      "commit_chunk": 19,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 35.01,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "oasis_pool",
+      "target": "hall_of_light",
+      "landmark": "the glass stair",
+      "class": "grounded",
+      "commit_chunk": 64,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 85.75,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t31": {
+    "LMD": [
+     {
+      "source": "sky_platform",
+      "target": "glass_train_carriage",
+      "landmark": "the open door of the blue glass train",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.59,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "glass_train_carriage",
+      "target": "rail_end_meadow",
+      "landmark": "the glowing doorway",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.73,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t32": {
+    "LMD": [
+     {
+      "source": "ice_forge_hall",
+      "target": "statue_hall",
+      "landmark": "the open black iron gate",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.98,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "statue_hall",
+      "target": "storm_window_lookout",
+      "landmark": "the silver stair",
+      "class": "premature",
+      "commit_chunk": 35,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 35.53,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   }
+  }
+ },
+ "judge_1": {
+  "model": "google/gemini-3.1-pro-preview",
+  "by_arm": {
+   "LMD": {
+    "planned": 65,
+    "grounded": 35,
+    "premature": 28,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 1,
+    "unreached": 1,
+    "confirmed": 63,
+    "scene_seconds_at_commit": {
+     "n": 63,
+     "median": 27.78,
+     "q1": 23.59,
+     "q3": 35.13,
+     "min": 16.05,
+     "max": 85.75
+    },
+    "persist_4": {
+     "yes": 54,
+     "no": 9
+    },
+    "persist_8": {
+     "no": 23,
+     "yes": 40
+    }
+   }
+  },
+  "paired": {
+   "net": {},
+   "grounded": {},
+   "premature": {},
+   "committed": {}
+  }
+ },
+ "judge_2": {
+  "model": "openai/gpt-5.6-sol",
+  "by_arm": {
+   "LMD": {
+    "planned": 65,
+    "grounded": 38,
+    "premature": 25,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 1,
+    "unreached": 1,
+    "confirmed": 63,
+    "scene_seconds_at_commit": {
+     "n": 63,
+     "median": 27.78,
+     "q1": 23.59,
+     "q3": 35.13,
+     "min": 16.05,
+     "max": 85.75
+    },
+    "persist_4": {
+     "no": 14,
+     "yes": 49
+    },
+    "persist_8": {
+     "no": 31,
+     "yes": 32
+    }
+   }
+  },
+  "paired": {
+   "net": {},
+   "grounded": {},
+   "premature": {},
+   "committed": {}
+  }
+ },
+ "judge_3": {
+  "model": "anthropic/claude-sonnet-5.5",
+  "by_arm": {
+   "LMD": {
+    "planned": 65,
+    "grounded": 29,
+    "premature": 31,
+    "undecided": 3,
+    "missed": 0,
+    "unmet": 1,
+    "unreached": 1,
+    "confirmed": 63,
+    "scene_seconds_at_commit": {
+     "n": 63,
+     "median": 27.78,
+     "q1": 23.59,
+     "q3": 35.13,
+     "min": 16.05,
+     "max": 85.75
+    },
+    "persist_4": {
+     "no": 13,
+     "yes": 50
+    },
+    "persist_8": {
+     "no": 30,
+     "yes": 33
+    }
+   }
+  },
+  "paired": {
+   "net": {},
+   "grounded": {},
+   "premature": {},
+   "committed": {}
+  }
+ },
+ "without_judge_1": {
+  "model": "majority of judges 2 and 3; a split is undecided",
+  "by_arm": {
+   "LMD": {
+    "planned": 65,
+    "grounded": 29,
+    "premature": 24,
+    "undecided": 10,
+    "missed": 0,
+    "unmet": 1,
+    "unreached": 1,
+    "confirmed": 63,
+    "scene_seconds_at_commit": {
+     "n": 63,
+     "median": 27.78,
+     "q1": 23.59,
+     "q3": 35.13,
+     "min": 16.05,
+     "max": 85.75
+    },
+    "persist_4": {
+     "no": 12,
+     "yes": 48,
+     "tie": 3
+    },
+    "persist_8": {
+     "no": 28,
+     "yes": 30,
+     "tie": 5
+    }
+   }
+  },
+  "paired": {
+   "net": {},
+   "grounded": {},
+   "premature": {},
+   "committed": {}
+  }
+ },
+ "agreement": {
+  "position_packets": 64,
+  "pairs": {
+   "1-2": {
+    "n": 64,
+    "agreement": 0.9219,
+    "kappa": 0.841,
+    "table": {
+     "False/False": 25,
+     "False/True": 4,
+     "True/False": 1,
+     "True/True": 34
+    }
+   },
+   "1-3": {
+    "n": 61,
+    "agreement": 0.8525,
+    "kappa": 0.7066,
+    "table": {
+     "False/False": 25,
+     "False/True": 2,
+     "True/False": 7,
+     "True/True": 27
+    }
+   },
+   "2-3": {
+    "n": 61,
+    "agreement": 0.8361,
+    "kappa": 0.6755,
+    "table": {
+     "False/False": 23,
+     "False/True": 1,
+     "True/False": 9,
+     "True/True": 28
+    }
+   }
+  },
+  "votes_for_arrived": {
+   "0/3": 22,
+   "1/3": 5,
+   "0/2": 2,
+   "3/3": 27,
+   "2/3": 7,
+   "2/2": 1
+  }
+ },
+ "sessions": {
+  "LMD": {
+   "with_frames": 32,
+   "analysed_seconds": {
+    "n": 32,
+    "median": 239.04,
+    "q1": 238.76,
+    "q3": 239.61,
+    "min": 237.84,
+    "max": 239.89
+   },
+   "attempts_over_one": 17
+  }
+ }
+}

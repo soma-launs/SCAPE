@@ -1,0 +1,14 @@
+{
+  "premise_id": "t28",
+  "arm": "DEC",
+  "played_seconds": 241.72,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "sky_bridge",
+      "target_node_id": "flying_books_hall",
+      "applied_before_chunk": 109,
+      "request_id": "qwen-a8360513ba834cada8cfa601bf3464c5"
+    }
+  ]
+}

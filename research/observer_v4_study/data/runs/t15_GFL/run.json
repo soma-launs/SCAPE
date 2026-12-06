@@ -1,0 +1,14 @@
+{
+  "premise_id": "t15",
+  "arm": "GFL",
+  "played_seconds": 240.48,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "cherry_orchard_blossom_row",
+      "target_node_id": "farmyard_well_beehives",
+      "applied_before_chunk": 88,
+      "request_id": "qwen-72ad9d78634c42f48e678647ab072d0f"
+    }
+  ]
+}

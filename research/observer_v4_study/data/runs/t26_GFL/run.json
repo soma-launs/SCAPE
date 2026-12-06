@@ -1,0 +1,14 @@
+{
+  "premise_id": "t26",
+  "arm": "GFL",
+  "played_seconds": 241.25,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "lunar_plain",
+      "target_node_id": "lighthouse_interior",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-911c9a70366d4e6f9937b0cdb72b96f7"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t32",
+  "arm": "CLK",
+  "played_seconds": 241.48,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "ice_forge_hall",
+      "target_node_id": "statue_hall",
+      "applied_before_chunk": 25,
+      "request_id": "clock-14154e3fec504a0e9bd454a93438ade6"
+    },
+    {
+      "source_node_id": "statue_hall",
+      "target_node_id": "storm_window_lookout",
+      "applied_before_chunk": 48,
+      "request_id": "clock-d487c70ad4ab4af7ba5266269a99beb7"
+    }
+  ]
+}

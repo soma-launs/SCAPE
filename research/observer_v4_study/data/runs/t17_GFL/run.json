@@ -1,0 +1,20 @@
+{
+  "premise_id": "t17",
+  "arm": "GFL",
+  "played_seconds": 240.25,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "depot_yard",
+      "target_node_id": "open_bus_interior",
+      "applied_before_chunk": 25,
+      "request_id": "qwen-0d330b18c7f64afda00dd550f71e2aea"
+    },
+    {
+      "source_node_id": "open_bus_interior",
+      "target_node_id": "wash_bay",
+      "applied_before_chunk": 94,
+      "request_id": "qwen-de49ff5659354ec99c05f8c45112068f"
+    }
+  ]
+}

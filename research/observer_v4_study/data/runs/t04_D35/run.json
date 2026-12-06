@@ -1,0 +1,20 @@
+{
+  "premise_id": "t04",
+  "arm": "D35",
+  "played_seconds": 241.41,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "lodge_hall",
+      "target_node_id": "dining_room",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-28723792f6f941598c3a1c4f300392cd"
+    },
+    {
+      "source_node_id": "dining_room",
+      "target_node_id": "snowy_terrace",
+      "applied_before_chunk": 46,
+      "request_id": "qwen-485bd33b0a134879b8740acc1f8c0e25"
+    }
+  ]
+}

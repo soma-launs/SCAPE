@@ -1,0 +1,14 @@
+{
+  "premise_id": "f09",
+  "arm": "OBS",
+  "played_seconds": 240.7,
+  "last_chunk": 122,
+  "commits": [
+    {
+      "source_node_id": "subway_hall",
+      "target_node_id": "platform_train",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-5f323dd37329495c888fe7b44d6be981"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t19",
+  "arm": "DEC",
+  "played_seconds": 241.83,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "marble_lobby",
+      "target_node_id": "lift_interior",
+      "applied_before_chunk": 98,
+      "request_id": "qwen-9ed76e646dd14182ac02340867225042"
+    },
+    {
+      "source_node_id": "lift_interior",
+      "target_node_id": "sky_garden",
+      "applied_before_chunk": 118,
+      "request_id": "qwen-bb572dc907504b15a5f37a89c6bb30e7"
+    }
+  ]
+}

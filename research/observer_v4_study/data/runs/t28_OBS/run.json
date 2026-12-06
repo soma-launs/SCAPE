@@ -1,0 +1,20 @@
+{
+  "premise_id": "t28",
+  "arm": "OBS",
+  "played_seconds": 241.97,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "sky_bridge",
+      "target_node_id": "flying_books_hall",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-92466aa3f0434ccdb58d27cd75c41374"
+    },
+    {
+      "source_node_id": "flying_books_hall",
+      "target_node_id": "light_ladder_dome",
+      "applied_before_chunk": 29,
+      "request_id": "qwen-4a145c0c067043ce8ec4cd13bb283b16"
+    }
+  ]
+}

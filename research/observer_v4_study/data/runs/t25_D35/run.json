@@ -1,0 +1,26 @@
+{
+  "premise_id": "t25",
+  "arm": "D35",
+  "played_seconds": 240.45,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "candy_canyon_path",
+      "target_node_id": "gingerbread_gate",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-a520747785c34ad6820d56682215f025"
+    },
+    {
+      "source_node_id": "gingerbread_gate",
+      "target_node_id": "cake_village_fountain",
+      "applied_before_chunk": 45,
+      "request_id": "qwen-ad4df25923a84764a8fc7d900d8b55fc"
+    },
+    {
+      "source_node_id": "cake_village_fountain",
+      "target_node_id": "lollipop_staircase_cloud",
+      "applied_before_chunk": 66,
+      "request_id": "qwen-b4a8ff8296ac4638a099668f83b3690c"
+    }
+  ]
+}

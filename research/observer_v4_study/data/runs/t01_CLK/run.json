@@ -1,0 +1,20 @@
+{
+  "premise_id": "t01",
+  "arm": "CLK",
+  "played_seconds": 241.47,
+  "last_chunk": 123,
+  "commits": [
+    {
+      "source_node_id": "bakery_floor",
+      "target_node_id": "storeroom",
+      "applied_before_chunk": 22,
+      "request_id": "clock-c6d86c97403b4487b3e7134047f539c9"
+    },
+    {
+      "source_node_id": "storeroom",
+      "target_node_id": "cobbled_yard",
+      "applied_before_chunk": 45,
+      "request_id": "clock-a7496121bf624d9a80e1b134c6a40fe0"
+    }
+  ]
+}

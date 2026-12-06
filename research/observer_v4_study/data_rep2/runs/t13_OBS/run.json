@@ -1,0 +1,20 @@
+{
+  "premise_id": "t13",
+  "arm": "OBS",
+  "played_seconds": 240.61,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "olive_path",
+      "target_node_id": "chapel_interior",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-5d3ff5331f86442aab4248fa21885270"
+    },
+    {
+      "source_node_id": "chapel_interior",
+      "target_node_id": "sea_terrace",
+      "applied_before_chunk": 45,
+      "request_id": "qwen-5b62bb1470404c0c9abe4f92216d6796"
+    }
+  ]
+}

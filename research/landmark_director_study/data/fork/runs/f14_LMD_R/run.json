@@ -1,0 +1,14 @@
+{
+  "premise_id": "f14",
+  "arm": "LMD",
+  "played_seconds": 241.8,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "carved_hall",
+      "target_node_id": "treasure_vault",
+      "applied_before_chunk": 46,
+      "request_id": "qwen-8de431e00c5441dfa4be6cc6b5dd043d"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "f11",
+  "arm": "OBS",
+  "played_seconds": 241.75,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "parking_garage",
+      "target_node_id": "stairwell_interior",
+      "applied_before_chunk": 28,
+      "request_id": "qwen-7d843e67650245e8a04d06c2e8d47ae6"
+    }
+  ]
+}

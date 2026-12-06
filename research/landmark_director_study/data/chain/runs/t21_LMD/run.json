@@ -1,0 +1,20 @@
+{
+  "premise_id": "t21",
+  "arm": "LMD",
+  "played_seconds": 241.62,
+  "last_chunk": 128,
+  "commits": [
+    {
+      "source_node_id": "container_port_dawn",
+      "target_node_id": "inside_red_container",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-c248b80f46b3414491d2b79c67df2200"
+    },
+    {
+      "source_node_id": "inside_red_container",
+      "target_node_id": "ships_deck_bridge",
+      "applied_before_chunk": 26,
+      "request_id": "qwen-cb4709fdaeec47aeb5e174ff9a5a9ed1"
+    }
+  ]
+}

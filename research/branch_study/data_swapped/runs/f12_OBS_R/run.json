@@ -1,0 +1,14 @@
+{
+  "premise_id": "f12",
+  "arm": "OBS",
+  "played_seconds": 240.59,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "square_rain",
+      "target_node_id": "garden_benches",
+      "applied_before_chunk": 14,
+      "request_id": "qwen-60270a1cf2a5477bb454eb436ae81e3f"
+    }
+  ]
+}

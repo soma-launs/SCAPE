@@ -1,0 +1,20 @@
+{
+  "premise_id": "t32",
+  "arm": "OBS",
+  "played_seconds": 241.72,
+  "last_chunk": 130,
+  "commits": [
+    {
+      "source_node_id": "ice_forge_hall",
+      "target_node_id": "statue_hall",
+      "applied_before_chunk": 13,
+      "request_id": "qwen-400e57fdfa97495a9bd273c59560e773"
+    },
+    {
+      "source_node_id": "statue_hall",
+      "target_node_id": "storm_window_lookout",
+      "applied_before_chunk": 26,
+      "request_id": "qwen-7284c40129494690ae3bea0b04cda3a1"
+    }
+  ]
+}

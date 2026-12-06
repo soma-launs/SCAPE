@@ -1,0 +1,14 @@
+{
+  "premise_id": "f04",
+  "arm": "DEC",
+  "played_seconds": 240.38,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "farmhouse_hallway",
+      "target_node_id": "sunroom_wicker",
+      "applied_before_chunk": 36,
+      "request_id": "qwen-dd986eaad7524a4b95af250983bc86c8"
+    }
+  ]
+}

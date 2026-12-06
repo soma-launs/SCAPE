@@ -1,0 +1,14 @@
+{
+  "premise_id": "f08",
+  "arm": "OBS",
+  "played_seconds": 240.45,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "cove_sunset",
+      "target_node_id": "lighthouse_interior",
+      "applied_before_chunk": 14,
+      "request_id": "qwen-417de544044c4968bf6e960d5d46c457"
+    }
+  ]
+}

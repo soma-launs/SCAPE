@@ -1,0 +1,14 @@
+{
+  "premise_id": "f16",
+  "arm": "DEC",
+  "played_seconds": 241.14,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "sky_dock",
+      "target_node_id": "crystal_hall",
+      "applied_before_chunk": 23,
+      "request_id": "qwen-3643d705c46640dd8c380fbd8632cff2"
+    }
+  ]
+}

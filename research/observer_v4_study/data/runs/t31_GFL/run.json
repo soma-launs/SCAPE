@@ -1,0 +1,20 @@
+{
+  "premise_id": "t31",
+  "arm": "GFL",
+  "played_seconds": 240.33,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "sky_platform",
+      "target_node_id": "glass_train_carriage",
+      "applied_before_chunk": 26,
+      "request_id": "qwen-d22c8e02bee746c18733a42de9188b79"
+    },
+    {
+      "source_node_id": "glass_train_carriage",
+      "target_node_id": "rail_end_meadow",
+      "applied_before_chunk": 45,
+      "request_id": "qwen-ad591116b3ed4a46b3f9173971713a12"
+    }
+  ]
+}

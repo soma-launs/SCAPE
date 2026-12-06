@@ -1,0 +1,20 @@
+{
+  "premise_id": "t06",
+  "arm": "DEC",
+  "played_seconds": 240.17,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "lab",
+      "target_node_id": "greenhouse",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-ef59712f7ffc40dcae15aadfeb9351ef"
+    },
+    {
+      "source_node_id": "greenhouse",
+      "target_node_id": "rooftop",
+      "applied_before_chunk": 121,
+      "request_id": "qwen-9780758b3b5d4acfbde42f61dd254ff3"
+    }
+  ]
+}

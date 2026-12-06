@@ -1,0 +1,14 @@
+{
+  "premise_id": "t31",
+  "arm": "DEC",
+  "played_seconds": 240.98,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "sky_platform",
+      "target_node_id": "glass_train_carriage",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-d60bc6f4f0d849bfaf5573a3bdaac367"
+    }
+  ]
+}

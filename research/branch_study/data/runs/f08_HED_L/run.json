@@ -1,0 +1,14 @@
+{
+  "premise_id": "f08",
+  "arm": "HED",
+  "played_seconds": 240.16,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "cove_sunset",
+      "target_node_id": "lighthouse_interior",
+      "applied_before_chunk": 20,
+      "request_id": "qwen-27a6cedd625d45c3a13549b7943ae926"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "f10",
+  "arm": "LMD",
+  "played_seconds": 241.28,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "alley_at_dusk",
+      "target_node_id": "tea_shop_interior",
+      "applied_before_chunk": 15,
+      "request_id": "qwen-dac0b5d52fdb4eff8ee7b523f313b985"
+    }
+  ]
+}

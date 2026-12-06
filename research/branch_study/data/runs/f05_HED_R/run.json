@@ -1,0 +1,14 @@
+{
+  "premise_id": "f05",
+  "arm": "HED",
+  "played_seconds": 240.06,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "riverbank_choice",
+      "target_node_id": "crystal_chamber",
+      "applied_before_chunk": 20,
+      "request_id": "qwen-2121ee1847b943b9a13a1ed87a02797d"
+    }
+  ]
+}

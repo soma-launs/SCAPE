@@ -1,0 +1,26 @@
+{
+  "premise_id": "t25",
+  "arm": "OBS",
+  "played_seconds": 241.34,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "candy_canyon_path",
+      "target_node_id": "gingerbread_gate",
+      "applied_before_chunk": 12,
+      "request_id": "qwen-3efa679898e24c129027965ec3405713"
+    },
+    {
+      "source_node_id": "gingerbread_gate",
+      "target_node_id": "cake_village_fountain",
+      "applied_before_chunk": 25,
+      "request_id": "qwen-25a2c7efd1eb465a8d2966ae15095cb1"
+    },
+    {
+      "source_node_id": "cake_village_fountain",
+      "target_node_id": "lollipop_staircase_cloud",
+      "applied_before_chunk": 46,
+      "request_id": "qwen-c62e903dbef4446db5865ba2a1aa93af"
+    }
+  ]
+}

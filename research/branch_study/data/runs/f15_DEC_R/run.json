@@ -1,0 +1,14 @@
+{
+  "premise_id": "f15",
+  "arm": "DEC",
+  "played_seconds": 240.59,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "moonlit_glade",
+      "target_node_id": "stone_light_field",
+      "applied_before_chunk": 104,
+      "request_id": "qwen-7930bb59bb1f4e5fb7e3106a2d61a750"
+    }
+  ]
+}

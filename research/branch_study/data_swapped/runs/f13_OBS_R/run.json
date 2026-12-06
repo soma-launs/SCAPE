@@ -1,0 +1,14 @@
+{
+  "premise_id": "f13",
+  "arm": "OBS",
+  "played_seconds": 240.84,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "stone_hall",
+      "target_node_id": "cloud_island",
+      "applied_before_chunk": 71,
+      "request_id": "qwen-4d977bbde6f045539b54bdc36a3dd227"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "premise_id": "t05",
+  "arm": "CLK",
+  "played_seconds": 241.42,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "printing_hall",
+      "target_node_id": "paper_store",
+      "applied_before_chunk": 25,
+      "request_id": "clock-7e91c1ab79144ee79b7da8462134254f"
+    },
+    {
+      "source_node_id": "paper_store",
+      "target_node_id": "rooftop_sign",
+      "applied_before_chunk": 50,
+      "request_id": "clock-b086b1f4b7df4a399f62eaa867c97afe"
+    }
+  ]
+}

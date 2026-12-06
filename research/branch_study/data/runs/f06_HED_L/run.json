@@ -1,0 +1,14 @@
+{
+  "premise_id": "f06",
+  "arm": "HED",
+  "played_seconds": 241.05,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "desert_plain",
+      "target_node_id": "walled_garden",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-06c03d31903d445386a9ba1777e629f4"
+    }
+  ]
+}

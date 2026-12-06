@@ -1,0 +1,20 @@
+{
+  "premise_id": "t24",
+  "arm": "OBS",
+  "played_seconds": 240.14,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "courthouse_plaza",
+      "target_node_id": "marble_hall",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-de74b581bd8644ecb739590a3846c3c9"
+    },
+    {
+      "source_node_id": "marble_hall",
+      "target_node_id": "courtroom_bench",
+      "applied_before_chunk": 36,
+      "request_id": "qwen-6668068d7fa44e59b61f2362d431c533"
+    }
+  ]
+}

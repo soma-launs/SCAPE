@@ -1,0 +1,20 @@
+{
+  "premise_id": "t10",
+  "arm": "LMD",
+  "played_seconds": 241.44,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "fjord_path",
+      "target_node_id": "boathouse_interior",
+      "applied_before_chunk": 17,
+      "request_id": "qwen-6d171494c73e43c6b81cd0fd39130c6b"
+    },
+    {
+      "source_node_id": "boathouse_interior",
+      "target_node_id": "pier_ferry",
+      "applied_before_chunk": 30,
+      "request_id": "qwen-842bbb6fff944284aea621dba2255ba5"
+    }
+  ]
+}

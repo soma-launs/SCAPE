@@ -1,0 +1,14 @@
+{
+  "premise_id": "t24",
+  "arm": "GFL",
+  "played_seconds": 240.17,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "courthouse_plaza",
+      "target_node_id": "marble_hall",
+      "applied_before_chunk": 67,
+      "request_id": "qwen-48822083b6034ab8b76c5bc2b8968997"
+    }
+  ]
+}

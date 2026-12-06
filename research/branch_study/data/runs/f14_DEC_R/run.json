@@ -1,0 +1,14 @@
+{
+  "premise_id": "f14",
+  "arm": "DEC",
+  "played_seconds": 240.09,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "carved_hall",
+      "target_node_id": "throne_room",
+      "applied_before_chunk": 105,
+      "request_id": "qwen-a75395d4de3a4f1781876101cab9447b"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use SCAPE, please cite the paper."
+title: SCAPE research code
+type: software
+repository-code: "https://github.com/soma-launs/SCAPE"
+authors:
+  - family-names: Lim
+    given-names: Chanyeong
+  - family-names: Lee
+    given-names: Sumin
+  - family-names: Lee
+    given-names: Eunji
+  - family-names: Lee
+    given-names: Hyuk-Jae
+  - family-names: Kim
+    given-names: Nam-Joon
+preferred-citation:
+  type: article
+  title: "SCAPE: Condition-Checked Story Graphs for Interactive Video World Models"
+  authors:
+    - family-names: Lim
+      given-names: Chanyeong
+    - family-names: Lee
+      given-names: Sumin
+    - family-names: Lee
+      given-names: Eunji
+    - family-names: Lee
+      given-names: Hyuk-Jae
+    - family-names: Kim
+      given-names: Nam-Joon
+  journal: arXiv
+  year: 2026
+  url: "https://arxiv.org/abs/2611.40523"

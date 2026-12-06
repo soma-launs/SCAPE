@@ -1,0 +1,20 @@
+{
+  "premise_id": "t21",
+  "arm": "OBS",
+  "played_seconds": 240.7,
+  "last_chunk": 128,
+  "commits": [
+    {
+      "source_node_id": "container_port_dawn",
+      "target_node_id": "inside_red_container",
+      "applied_before_chunk": 14,
+      "request_id": "qwen-503ead60e10f43e6b6a356587b483e71"
+    },
+    {
+      "source_node_id": "inside_red_container",
+      "target_node_id": "ships_deck_bridge",
+      "applied_before_chunk": 27,
+      "request_id": "qwen-893d8d3873904b799464d1e048ff363a"
+    }
+  ]
+}

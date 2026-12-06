@@ -1,0 +1,20 @@
+{
+  "premise_id": "t24",
+  "arm": "DEC",
+  "played_seconds": 241.3,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "courthouse_plaza",
+      "target_node_id": "marble_hall",
+      "applied_before_chunk": 24,
+      "request_id": "qwen-7c700ce8b1064d44b7d84c32e37396f3"
+    },
+    {
+      "source_node_id": "marble_hall",
+      "target_node_id": "courtroom_bench",
+      "applied_before_chunk": 66,
+      "request_id": "qwen-cc45e5e39d1449a199c9aee6bf453e74"
+    }
+  ]
+}

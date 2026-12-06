@@ -1,0 +1,14 @@
+{
+  "premise_id": "t21",
+  "arm": "DEC",
+  "played_seconds": 240.66,
+  "last_chunk": 127,
+  "commits": [
+    {
+      "source_node_id": "container_port_dawn",
+      "target_node_id": "inside_red_container",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-17c5524500ab469a9ae583dd370d5128"
+    }
+  ]
+}

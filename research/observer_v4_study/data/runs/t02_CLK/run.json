@@ -1,0 +1,20 @@
+{
+  "premise_id": "t02",
+  "arm": "CLK",
+  "played_seconds": 240.59,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "planetarium_lobby",
+      "target_node_id": "dome_theatre",
+      "applied_before_chunk": 25,
+      "request_id": "clock-0c2087fff03b47aca18da5bddeeb382f"
+    },
+    {
+      "source_node_id": "dome_theatre",
+      "target_node_id": "control_room",
+      "applied_before_chunk": 50,
+      "request_id": "clock-f6b9bd51fd8a422f95b9b32c85138d7c"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "premise_id": "t22",
+  "arm": "D35",
+  "played_seconds": 241.75,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "arcade_hall",
+      "target_node_id": "prize_room",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-0d6126f8d9fc4dbfbb30264aa61a4c85"
+    }
+  ]
+}

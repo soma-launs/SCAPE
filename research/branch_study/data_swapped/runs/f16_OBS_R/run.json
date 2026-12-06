@@ -1,0 +1,14 @@
+{
+  "premise_id": "f16",
+  "arm": "OBS",
+  "played_seconds": 240.89,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "sky_dock",
+      "target_node_id": "crystal_hall",
+      "applied_before_chunk": 14,
+      "request_id": "qwen-660b566b2a7c4b5da6ad8134ab60d3b5"
+    }
+  ]
+}

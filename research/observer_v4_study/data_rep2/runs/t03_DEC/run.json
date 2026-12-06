@@ -1,0 +1,20 @@
+{
+  "premise_id": "t03",
+  "arm": "DEC",
+  "played_seconds": 241.05,
+  "last_chunk": 124,
+  "commits": [
+    {
+      "source_node_id": "violin_workshop",
+      "target_node_id": "varnish_room",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-fedad15343644b2e9285e09bb1db00d3"
+    },
+    {
+      "source_node_id": "varnish_room",
+      "target_node_id": "concert_room",
+      "applied_before_chunk": 31,
+      "request_id": "qwen-993909f1927341b99f1cfb6c8eb53996"
+    }
+  ]
+}

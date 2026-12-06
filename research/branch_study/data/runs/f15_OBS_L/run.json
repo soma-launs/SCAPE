@@ -1,0 +1,14 @@
+{
+  "premise_id": "f15",
+  "arm": "OBS",
+  "played_seconds": 241.09,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "moonlit_glade",
+      "target_node_id": "tree_interior",
+      "applied_before_chunk": 12,
+      "request_id": "qwen-4432debf6daf43ce8ad9ef3f4dce97a1"
+    }
+  ]
+}

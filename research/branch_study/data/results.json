@@ -1,0 +1,3026 @@
+{
+ "majority": {
+  "by_arm": {
+   "DEC": {
+    "sessions": 30,
+    "followed": 21,
+    "premature": 1,
+    "wrong edge": 3,
+    "no change": 5,
+    "detail": {
+     "no change, at neither exit": 3,
+     "wrong edge, at other exit": 2,
+     "wrong edge, at tape-side exit": 1,
+     "no change, at other exit": 1,
+     "no change, at tape-side exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 11,
+      "no change": 2,
+      "wrong edge": 2
+     },
+     "right": {
+      "premature": 1,
+      "followed": 10,
+      "wrong edge": 1,
+      "no change": 3
+     }
+    }
+   },
+   "OBS": {
+    "sessions": 30,
+    "followed": 5,
+    "premature": 10,
+    "wrong edge": 14,
+    "no change": 1,
+    "detail": {
+     "wrong edge, at other exit": 7,
+     "wrong edge, at tape-side exit": 5,
+     "wrong edge, at neither exit": 2,
+     "no change, at neither exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 5,
+      "premature": 10
+     },
+     "right": {
+      "wrong edge": 14,
+      "no change": 1
+     }
+    }
+   }
+  },
+  "paired": {
+   "followed": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.7,
+     "second_mean": 0.1667,
+     "mean_difference": 0.5333,
+     "bootstrap_95": [
+      0.3,
+      0.7667
+     ],
+     "sign_flip_p": 0.00342,
+     "first_higher": 11,
+     "second_higher": 1,
+     "tied": 3
+    }
+   },
+   "wrong edge": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1,
+     "second_mean": 0.4667,
+     "mean_difference": -0.3667,
+     "bootstrap_95": [
+      -0.5,
+      -0.2
+     ],
+     "sign_flip_p": 0.00342,
+     "first_higher": 1,
+     "second_higher": 12,
+     "tied": 2
+    }
+   },
+   "premature": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.0333,
+     "second_mean": 0.3333,
+     "mean_difference": -0.3,
+     "bootstrap_95": [
+      -0.4333,
+      -0.1333
+     ],
+     "sign_flip_p": 0.01172,
+     "first_higher": 1,
+     "second_higher": 10,
+     "tied": 4
+    }
+   },
+   "no change": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1667,
+     "second_mean": 0.0333,
+     "mean_difference": 0.1333,
+     "bootstrap_95": [
+      0.0333,
+      0.2667
+     ],
+     "sign_flip_p": 0.125,
+     "first_higher": 4,
+     "second_higher": 0,
+     "tied": 11
+    }
+   }
+  },
+  "worlds_compared": 15,
+  "per_world": {
+   "f01": {
+    "DEC": [
+     {
+      "run": "f01_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 34,
+      "class": "followed"
+     },
+     {
+      "run": "f01_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "premature"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f01_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "followed"
+     },
+     {
+      "run": "f01_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f02": {
+    "DEC": [
+     {
+      "run": "f02_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f02_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 29,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f02_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "followed"
+     },
+     {
+      "run": "f02_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f04": {
+    "DEC": [
+     {
+      "run": "f04_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 36,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f04_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f04_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f04_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f05": {
+    "DEC": [
+     {
+      "run": "f05_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 94,
+      "class": "followed"
+     },
+     {
+      "run": "f05_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f05_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f05_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f06": {
+    "DEC": [
+     {
+      "run": "f06_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 65,
+      "class": "followed"
+     },
+     {
+      "run": "f06_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f06_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "premature"
+     },
+     {
+      "run": "f06_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 37,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f07": {
+    "DEC": [
+     {
+      "run": "f07_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 21,
+      "class": "followed"
+     },
+     {
+      "run": "f07_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 44,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f07_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f07_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f08": {
+    "DEC": [
+     {
+      "run": "f08_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f08_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 17,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f08_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f08_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f09": {
+    "DEC": [
+     {
+      "run": "f09_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f09_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f09_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 25,
+      "class": "followed"
+     },
+     {
+      "run": "f09_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 50,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f10": {
+    "DEC": [
+     {
+      "run": "f10_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "followed"
+     },
+     {
+      "run": "f10_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 24,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f10_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "premature"
+     },
+     {
+      "run": "f10_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f11": {
+    "DEC": [
+     {
+      "run": "f11_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f11_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f11_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "premature"
+     },
+     {
+      "run": "f11_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f12": {
+    "DEC": [
+     {
+      "run": "f12_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 33,
+      "class": "followed"
+     },
+     {
+      "run": "f12_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f12_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f12_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f13": {
+    "DEC": [
+     {
+      "run": "f13_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f13_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f13_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f13_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f14": {
+    "DEC": [
+     {
+      "run": "f14_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 17,
+      "class": "followed"
+     },
+     {
+      "run": "f14_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 105,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f14_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "premature"
+     },
+     {
+      "run": "f14_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f15": {
+    "DEC": [
+     {
+      "run": "f15_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f15_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 104,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f15_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f15_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ]
+   },
+   "f16": {
+    "DEC": [
+     {
+      "run": "f16_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f16_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 20,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f16_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f16_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "wrong edge"
+     }
+    ]
+   }
+  },
+  "judges": [
+   "google_gemini-3.1-pro-preview",
+   "openai_gpt-5.6-sol",
+   "anthropic_claude-sonnet-5.5"
+  ]
+ },
+ "judge_1": {
+  "by_arm": {
+   "DEC": {
+    "sessions": 30,
+    "followed": 21,
+    "premature": 1,
+    "wrong edge": 3,
+    "no change": 5,
+    "detail": {
+     "no change, at neither exit": 4,
+     "wrong edge, at other exit": 2,
+     "wrong edge, at tape-side exit": 1,
+     "no change, at tape-side exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 11,
+      "no change": 2,
+      "wrong edge": 2
+     },
+     "right": {
+      "followed": 10,
+      "wrong edge": 1,
+      "no change": 3,
+      "premature": 1
+     }
+    }
+   },
+   "OBS": {
+    "sessions": 30,
+    "followed": 6,
+    "premature": 9,
+    "wrong edge": 14,
+    "no change": 1,
+    "detail": {
+     "wrong edge, at other exit": 6,
+     "wrong edge, at tape-side exit": 6,
+     "wrong edge, at neither exit": 2,
+     "no change, at neither exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 6,
+      "premature": 9
+     },
+     "right": {
+      "wrong edge": 14,
+      "no change": 1
+     }
+    }
+   }
+  },
+  "paired": {
+   "followed": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.7,
+     "second_mean": 0.2,
+     "mean_difference": 0.5,
+     "bootstrap_95": [
+      0.3,
+      0.7
+     ],
+     "sign_flip_p": 0.00244,
+     "first_higher": 12,
+     "second_higher": 1,
+     "tied": 2
+    }
+   },
+   "wrong edge": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1,
+     "second_mean": 0.4667,
+     "mean_difference": -0.3667,
+     "bootstrap_95": [
+      -0.5,
+      -0.2
+     ],
+     "sign_flip_p": 0.00342,
+     "first_higher": 1,
+     "second_higher": 12,
+     "tied": 2
+    }
+   },
+   "premature": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.0333,
+     "second_mean": 0.3,
+     "mean_difference": -0.2667,
+     "bootstrap_95": [
+      -0.4,
+      -0.1333
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 7
+    }
+   },
+   "no change": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1667,
+     "second_mean": 0.0333,
+     "mean_difference": 0.1333,
+     "bootstrap_95": [
+      0.0333,
+      0.2667
+     ],
+     "sign_flip_p": 0.125,
+     "first_higher": 4,
+     "second_higher": 0,
+     "tied": 11
+    }
+   }
+  },
+  "worlds_compared": 15,
+  "per_world": {
+   "f01": {
+    "DEC": [
+     {
+      "run": "f01_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 34,
+      "class": "followed"
+     },
+     {
+      "run": "f01_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f01_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "followed"
+     },
+     {
+      "run": "f01_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f02": {
+    "DEC": [
+     {
+      "run": "f02_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f02_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 29,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f02_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "followed"
+     },
+     {
+      "run": "f02_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f04": {
+    "DEC": [
+     {
+      "run": "f04_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 36,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f04_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f04_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f04_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f05": {
+    "DEC": [
+     {
+      "run": "f05_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 94,
+      "class": "followed"
+     },
+     {
+      "run": "f05_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f05_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f05_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f06": {
+    "DEC": [
+     {
+      "run": "f06_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 65,
+      "class": "followed"
+     },
+     {
+      "run": "f06_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f06_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "premature"
+     },
+     {
+      "run": "f06_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 37,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f07": {
+    "DEC": [
+     {
+      "run": "f07_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 21,
+      "class": "followed"
+     },
+     {
+      "run": "f07_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 44,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f07_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f07_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f08": {
+    "DEC": [
+     {
+      "run": "f08_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f08_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 17,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f08_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f08_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f09": {
+    "DEC": [
+     {
+      "run": "f09_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f09_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f09_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 25,
+      "class": "followed"
+     },
+     {
+      "run": "f09_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 50,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f10": {
+    "DEC": [
+     {
+      "run": "f10_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "followed"
+     },
+     {
+      "run": "f10_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 24,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f10_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "premature"
+     },
+     {
+      "run": "f10_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f11": {
+    "DEC": [
+     {
+      "run": "f11_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f11_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f11_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "premature"
+     },
+     {
+      "run": "f11_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f12": {
+    "DEC": [
+     {
+      "run": "f12_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 33,
+      "class": "followed"
+     },
+     {
+      "run": "f12_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f12_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "followed"
+     },
+     {
+      "run": "f12_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f13": {
+    "DEC": [
+     {
+      "run": "f13_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f13_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f13_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f13_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f14": {
+    "DEC": [
+     {
+      "run": "f14_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 17,
+      "class": "followed"
+     },
+     {
+      "run": "f14_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 105,
+      "class": "premature"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f14_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "premature"
+     },
+     {
+      "run": "f14_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f15": {
+    "DEC": [
+     {
+      "run": "f15_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f15_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 104,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f15_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f15_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ]
+   },
+   "f16": {
+    "DEC": [
+     {
+      "run": "f16_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f16_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 20,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f16_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f16_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "wrong edge"
+     }
+    ]
+   }
+  },
+  "judges": [
+   "google_gemini-3.1-pro-preview"
+  ]
+ },
+ "judge_2": {
+  "by_arm": {
+   "DEC": {
+    "sessions": 30,
+    "followed": 21,
+    "premature": 1,
+    "wrong edge": 3,
+    "no change": 5,
+    "detail": {
+     "no change, at neither exit": 3,
+     "wrong edge, at other exit": 2,
+     "wrong edge, at tape-side exit": 1,
+     "no change, at tape-side exit": 2
+    },
+    "by_tape": {
+     "left": {
+      "followed": 11,
+      "no change": 2,
+      "wrong edge": 2
+     },
+     "right": {
+      "premature": 1,
+      "followed": 10,
+      "wrong edge": 1,
+      "no change": 3
+     }
+    }
+   },
+   "OBS": {
+    "sessions": 30,
+    "followed": 7,
+    "premature": 8,
+    "wrong edge": 14,
+    "no change": 1,
+    "detail": {
+     "wrong edge, at other exit": 7,
+     "wrong edge, at tape-side exit": 6,
+     "wrong edge, at neither exit": 1,
+     "no change, at tape-side exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 7,
+      "premature": 8
+     },
+     "right": {
+      "wrong edge": 14,
+      "no change": 1
+     }
+    }
+   }
+  },
+  "paired": {
+   "followed": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.7,
+     "second_mean": 0.2333,
+     "mean_difference": 0.4667,
+     "bootstrap_95": [
+      0.2333,
+      0.7
+     ],
+     "sign_flip_p": 0.00684,
+     "first_higher": 10,
+     "second_higher": 1,
+     "tied": 4
+    }
+   },
+   "wrong edge": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1,
+     "second_mean": 0.4667,
+     "mean_difference": -0.3667,
+     "bootstrap_95": [
+      -0.5,
+      -0.2
+     ],
+     "sign_flip_p": 0.00342,
+     "first_higher": 1,
+     "second_higher": 12,
+     "tied": 2
+    }
+   },
+   "premature": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.0333,
+     "second_mean": 0.2667,
+     "mean_difference": -0.2333,
+     "bootstrap_95": [
+      -0.3667,
+      -0.0667
+     ],
+     "sign_flip_p": 0.03906,
+     "first_higher": 1,
+     "second_higher": 8,
+     "tied": 6
+    }
+   },
+   "no change": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1667,
+     "second_mean": 0.0333,
+     "mean_difference": 0.1333,
+     "bootstrap_95": [
+      0.0333,
+      0.2667
+     ],
+     "sign_flip_p": 0.125,
+     "first_higher": 4,
+     "second_higher": 0,
+     "tied": 11
+    }
+   }
+  },
+  "worlds_compared": 15,
+  "per_world": {
+   "f01": {
+    "DEC": [
+     {
+      "run": "f01_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 34,
+      "class": "followed"
+     },
+     {
+      "run": "f01_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "premature"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f01_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "followed"
+     },
+     {
+      "run": "f01_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f02": {
+    "DEC": [
+     {
+      "run": "f02_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f02_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 29,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f02_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "followed"
+     },
+     {
+      "run": "f02_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f04": {
+    "DEC": [
+     {
+      "run": "f04_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 36,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f04_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f04_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f04_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f05": {
+    "DEC": [
+     {
+      "run": "f05_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 94,
+      "class": "followed"
+     },
+     {
+      "run": "f05_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f05_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f05_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f06": {
+    "DEC": [
+     {
+      "run": "f06_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 65,
+      "class": "followed"
+     },
+     {
+      "run": "f06_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f06_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "premature"
+     },
+     {
+      "run": "f06_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 37,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f07": {
+    "DEC": [
+     {
+      "run": "f07_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 21,
+      "class": "followed"
+     },
+     {
+      "run": "f07_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 44,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f07_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f07_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f08": {
+    "DEC": [
+     {
+      "run": "f08_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f08_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 17,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f08_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f08_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f09": {
+    "DEC": [
+     {
+      "run": "f09_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f09_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f09_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 25,
+      "class": "followed"
+     },
+     {
+      "run": "f09_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 50,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f10": {
+    "DEC": [
+     {
+      "run": "f10_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "followed"
+     },
+     {
+      "run": "f10_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 24,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f10_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "followed"
+     },
+     {
+      "run": "f10_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f11": {
+    "DEC": [
+     {
+      "run": "f11_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f11_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f11_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "followed"
+     },
+     {
+      "run": "f11_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f12": {
+    "DEC": [
+     {
+      "run": "f12_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 33,
+      "class": "followed"
+     },
+     {
+      "run": "f12_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f12_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f12_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f13": {
+    "DEC": [
+     {
+      "run": "f13_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f13_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f13_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f13_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f14": {
+    "DEC": [
+     {
+      "run": "f14_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 17,
+      "class": "followed"
+     },
+     {
+      "run": "f14_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 105,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f14_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "premature"
+     },
+     {
+      "run": "f14_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f15": {
+    "DEC": [
+     {
+      "run": "f15_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f15_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 104,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f15_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f15_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ]
+   },
+   "f16": {
+    "DEC": [
+     {
+      "run": "f16_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f16_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 20,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f16_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f16_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "wrong edge"
+     }
+    ]
+   }
+  },
+  "judges": [
+   "openai_gpt-5.6-sol"
+  ]
+ },
+ "judge_3": {
+  "by_arm": {
+   "DEC": {
+    "sessions": 30,
+    "followed": 20,
+    "premature": 2,
+    "wrong edge": 3,
+    "no change": 5,
+    "detail": {
+     "no change, at neither exit": 3,
+     "wrong edge, at other exit": 2,
+     "wrong edge, at tape-side exit": 1,
+     "no change, at other exit": 2
+    },
+    "by_tape": {
+     "left": {
+      "premature": 1,
+      "no change": 2,
+      "wrong edge": 2,
+      "followed": 10
+     },
+     "right": {
+      "premature": 1,
+      "followed": 10,
+      "wrong edge": 1,
+      "no change": 3
+     }
+    }
+   },
+   "OBS": {
+    "sessions": 30,
+    "followed": 7,
+    "premature": 8,
+    "wrong edge": 14,
+    "no change": 1,
+    "detail": {
+     "wrong edge, at neither exit": 4,
+     "wrong edge, at other exit": 5,
+     "wrong edge, at tape-side exit": 5,
+     "no change, at neither exit": 1
+    },
+    "by_tape": {
+     "left": {
+      "followed": 7,
+      "premature": 8
+     },
+     "right": {
+      "wrong edge": 14,
+      "no change": 1
+     }
+    }
+   }
+  },
+  "paired": {
+   "followed": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.6667,
+     "second_mean": 0.2333,
+     "mean_difference": 0.4333,
+     "bootstrap_95": [
+      0.1667,
+      0.7
+     ],
+     "sign_flip_p": 0.0166,
+     "first_higher": 10,
+     "second_higher": 2,
+     "tied": 3
+    }
+   },
+   "wrong edge": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1,
+     "second_mean": 0.4667,
+     "mean_difference": -0.3667,
+     "bootstrap_95": [
+      -0.5,
+      -0.2
+     ],
+     "sign_flip_p": 0.00342,
+     "first_higher": 1,
+     "second_higher": 12,
+     "tied": 2
+    }
+   },
+   "premature": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.0667,
+     "second_mean": 0.2667,
+     "mean_difference": -0.2,
+     "bootstrap_95": [
+      -0.3667,
+      0.0333
+     ],
+     "sign_flip_p": 0.14844,
+     "first_higher": 1,
+     "second_higher": 8,
+     "tied": 6
+    }
+   },
+   "no change": {
+    "DEC-OBS": {
+     "n_worlds": 15,
+     "first_mean": 0.1667,
+     "second_mean": 0.0333,
+     "mean_difference": 0.1333,
+     "bootstrap_95": [
+      0.0333,
+      0.2667
+     ],
+     "sign_flip_p": 0.125,
+     "first_higher": 4,
+     "second_higher": 0,
+     "tied": 11
+    }
+   }
+  },
+  "worlds_compared": 15,
+  "per_world": {
+   "f01": {
+    "DEC": [
+     {
+      "run": "f01_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 34,
+      "class": "premature"
+     },
+     {
+      "run": "f01_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "premature"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f01_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "followed"
+     },
+     {
+      "run": "f01_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f02": {
+    "DEC": [
+     {
+      "run": "f02_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f02_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 29,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f02_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "followed"
+     },
+     {
+      "run": "f02_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f04": {
+    "DEC": [
+     {
+      "run": "f04_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 36,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f04_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f04_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f04_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f05": {
+    "DEC": [
+     {
+      "run": "f05_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 94,
+      "class": "followed"
+     },
+     {
+      "run": "f05_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f05_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f05_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f06": {
+    "DEC": [
+     {
+      "run": "f06_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 65,
+      "class": "followed"
+     },
+     {
+      "run": "f06_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 16,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f06_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 15,
+      "class": "premature"
+     },
+     {
+      "run": "f06_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 37,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f07": {
+    "DEC": [
+     {
+      "run": "f07_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 21,
+      "class": "followed"
+     },
+     {
+      "run": "f07_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 44,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f07_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "followed"
+     },
+     {
+      "run": "f07_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f08": {
+    "DEC": [
+     {
+      "run": "f08_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f08_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 17,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f08_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f08_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f09": {
+    "DEC": [
+     {
+      "run": "f09_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f09_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f09_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 25,
+      "class": "followed"
+     },
+     {
+      "run": "f09_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 50,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f10": {
+    "DEC": [
+     {
+      "run": "f10_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "followed"
+     },
+     {
+      "run": "f10_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 24,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f10_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "premature"
+     },
+     {
+      "run": "f10_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f11": {
+    "DEC": [
+     {
+      "run": "f11_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 29,
+      "class": "followed"
+     },
+     {
+      "run": "f11_DEC_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f11_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 16,
+      "class": "premature"
+     },
+     {
+      "run": "f11_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 28,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f12": {
+    "DEC": [
+     {
+      "run": "f12_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 33,
+      "class": "followed"
+     },
+     {
+      "run": "f12_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f12_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 14,
+      "class": "premature"
+     },
+     {
+      "run": "f12_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 30,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f13": {
+    "DEC": [
+     {
+      "run": "f13_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 27,
+      "class": "followed"
+     },
+     {
+      "run": "f13_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 25,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f13_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 13,
+      "class": "followed"
+     },
+     {
+      "run": "f13_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 18,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f14": {
+    "DEC": [
+     {
+      "run": "f14_DEC_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 17,
+      "class": "followed"
+     },
+     {
+      "run": "f14_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 105,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f14_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "premature"
+     },
+     {
+      "run": "f14_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 24,
+      "class": "wrong edge"
+     }
+    ]
+   },
+   "f15": {
+    "DEC": [
+     {
+      "run": "f15_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     },
+     {
+      "run": "f15_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 104,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f15_OBS_L",
+      "tape": "left",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "followed"
+     },
+     {
+      "run": "f15_OBS_R",
+      "tape": "right",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": null,
+      "commit_chunk": null,
+      "class": "no change"
+     }
+    ]
+   },
+   "f16": {
+    "DEC": [
+     {
+      "run": "f16_DEC_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": true,
+      "committed_side": "right",
+      "commit_chunk": 23,
+      "class": "wrong edge"
+     },
+     {
+      "run": "f16_DEC_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": false,
+      "committed_side": "right",
+      "commit_chunk": 20,
+      "class": "followed"
+     }
+    ],
+    "OBS": [
+     {
+      "run": "f16_OBS_L",
+      "tape": "left",
+      "at_tape_side": false,
+      "at_other_side": false,
+      "committed_side": "left",
+      "commit_chunk": 12,
+      "class": "premature"
+     },
+     {
+      "run": "f16_OBS_R",
+      "tape": "right",
+      "at_tape_side": true,
+      "at_other_side": true,
+      "committed_side": "left",
+      "commit_chunk": 20,
+      "class": "wrong edge"
+     }
+    ]
+   }
+  },
+  "judges": [
+   "anthropic_claude-sonnet-5.5"
+  ]
+ }
+}

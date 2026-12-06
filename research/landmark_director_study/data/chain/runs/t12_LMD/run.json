@@ -1,0 +1,20 @@
+{
+  "premise_id": "t12",
+  "arm": "LMD",
+  "played_seconds": 240.97,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "snowfield_glacier_foot",
+      "target_node_id": "turquoise_ice_cave",
+      "applied_before_chunk": 22,
+      "request_id": "qwen-43b25c9aca314a35ada22b830b8c105f"
+    },
+    {
+      "source_node_id": "turquoise_ice_cave",
+      "target_node_id": "frozen_lake_peaks",
+      "applied_before_chunk": 38,
+      "request_id": "qwen-f97a2b0835aa4a49a2225e97e2508b7b"
+    }
+  ]
+}

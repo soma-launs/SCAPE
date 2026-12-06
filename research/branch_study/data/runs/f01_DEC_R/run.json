@@ -1,0 +1,14 @@
+{
+  "premise_id": "f01",
+  "arm": "DEC",
+  "played_seconds": 240.3,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "lobby",
+      "target_node_id": "upstairs_corridor",
+      "applied_before_chunk": 16,
+      "request_id": "qwen-48ff9bba6521451aa53340fcad9e6627"
+    }
+  ]
+}

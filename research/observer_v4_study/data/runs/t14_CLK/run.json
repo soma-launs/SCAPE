@@ -1,0 +1,20 @@
+{
+  "premise_id": "t14",
+  "arm": "CLK",
+  "played_seconds": 240.17,
+  "last_chunk": 126,
+  "commits": [
+    {
+      "source_node_id": "boardwalk_approach",
+      "target_node_id": "bird_hide_interior",
+      "applied_before_chunk": 25,
+      "request_id": "clock-1ac3eff45e6d4374b165aefe48b5909c"
+    },
+    {
+      "source_node_id": "bird_hide_interior",
+      "target_node_id": "jetty_boat",
+      "applied_before_chunk": 50,
+      "request_id": "clock-d010643985d342e581b6aa57a6889dfb"
+    }
+  ]
+}

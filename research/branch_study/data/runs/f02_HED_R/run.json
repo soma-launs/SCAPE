@@ -1,0 +1,14 @@
+{
+  "premise_id": "f02",
+  "arm": "HED",
+  "played_seconds": 240.16,
+  "last_chunk": 121,
+  "commits": [
+    {
+      "source_node_id": "library_hall",
+      "target_node_id": "map_room",
+      "applied_before_chunk": 18,
+      "request_id": "qwen-84c2ba3c6e1f473d81d94ddfd50c7413"
+    }
+  ]
+}

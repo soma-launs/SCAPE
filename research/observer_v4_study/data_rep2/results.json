@@ -1,0 +1,3785 @@
+{
+ "judges": [
+  "google/gemini-3.1-pro-preview",
+  "openai/gpt-5.6-sol",
+  "anthropic/claude-sonnet-5.5"
+ ],
+ "analysis_seconds": 240.0,
+ "planned_edges": 65,
+ "packets": {
+  "P": 370,
+  "C": 186,
+  "E": 8
+ },
+ "majority": {
+  "by_arm": {
+   "CLK": {
+    "planned": 65,
+    "grounded": 38,
+    "premature": 27,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 46.4,
+     "q1": 44.01,
+     "q3": 46.77,
+     "min": 41.78,
+     "max": 49.45
+    },
+    "persist_4": {
+     "no": 10,
+     "yes": 55
+    },
+    "persist_8": {
+     "no": 24,
+     "yes": 41
+    }
+   },
+   "OBS": {
+    "planned": 65,
+    "grounded": 30,
+    "premature": 34,
+    "undecided": 1,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 27.12,
+     "q1": 23.83,
+     "q3": 29.79,
+     "min": 19.06,
+     "max": 87.5
+    },
+    "persist_4": {
+     "yes": 53,
+     "no": 12
+    },
+    "persist_8": {
+     "yes": 38,
+     "no": 27
+    }
+   },
+   "DEC": {
+    "planned": 65,
+    "grounded": 49,
+    "premature": 7,
+    "undecided": 0,
+    "missed": 2,
+    "unmet": 6,
+    "unreached": 1,
+    "confirmed": 56,
+    "scene_seconds_at_commit": {
+     "n": 56,
+     "median": 45.02,
+     "q1": 33.66,
+     "q3": 63.42,
+     "min": 26.58,
+     "max": 217.86
+    },
+    "persist_4": {
+     "no": 9,
+     "yes": 46,
+     "None": 1
+    },
+    "persist_8": {
+     "no": 21,
+     "yes": 34,
+     "None": 1
+    }
+   }
+  },
+  "paired": {
+   "net": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": 0.1667,
+     "mean_difference": 0.474,
+     "bootstrap_95": [
+      0.1875,
+      0.7604
+     ],
+     "sign_flip_p": 0.00424,
+     "first_higher": 17,
+     "second_higher": 5,
+     "tied": 10
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": -0.0677,
+     "mean_difference": 0.7083,
+     "bootstrap_95": [
+      0.3906,
+      1.0156
+     ],
+     "sign_flip_p": 0.00019,
+     "first_higher": 20,
+     "second_higher": 2,
+     "tied": 10
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": -0.0677,
+     "second_mean": 0.1667,
+     "mean_difference": -0.2344,
+     "bootstrap_95": [
+      -0.5312,
+      0.0625
+     ],
+     "sign_flip_p": 0.17102,
+     "first_higher": 6,
+     "second_higher": 12,
+     "tied": 14
+    }
+   },
+   "grounded": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.5833,
+     "mean_difference": 0.1667,
+     "bootstrap_95": [
+      0.0156,
+      0.3177
+     ],
+     "sign_flip_p": 0.06081,
+     "first_higher": 14,
+     "second_higher": 6,
+     "tied": 12
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.4583,
+     "mean_difference": 0.2917,
+     "bootstrap_95": [
+      0.125,
+      0.4479
+     ],
+     "sign_flip_p": 0.00241,
+     "first_higher": 16,
+     "second_higher": 2,
+     "tied": 14
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.4583,
+     "second_mean": 0.5833,
+     "mean_difference": -0.125,
+     "bootstrap_95": [
+      -0.2656,
+      0.0312
+     ],
+     "sign_flip_p": 0.17102,
+     "first_higher": 5,
+     "second_higher": 12,
+     "tied": 15
+    }
+   },
+   "premature": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.4167,
+     "mean_difference": -0.3073,
+     "bootstrap_95": [
+      -0.4583,
+      -0.1615
+     ],
+     "sign_flip_p": 0.00075,
+     "first_higher": 3,
+     "second_higher": 18,
+     "tied": 11
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.526,
+     "mean_difference": -0.4167,
+     "bootstrap_95": [
+      -0.5781,
+      -0.25
+     ],
+     "sign_flip_p": 7e-05,
+     "first_higher": 1,
+     "second_higher": 20,
+     "tied": 11
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.526,
+     "second_mean": 0.4167,
+     "mean_difference": 0.1094,
+     "bootstrap_95": [
+      -0.0469,
+      0.25
+     ],
+     "sign_flip_p": 0.25146,
+     "first_higher": 12,
+     "second_higher": 6,
+     "tied": 14
+    }
+   },
+   "committed": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 1.0,
+     "second_mean": 1.0,
+     "mean_difference": 0.0,
+     "bootstrap_95": [
+      0.0,
+      0.0
+     ],
+     "sign_flip_p": 1.0,
+     "first_higher": 0,
+     "second_higher": 0,
+     "tied": 32
+    }
+   }
+  },
+  "per_world": {
+   "t01": {
+    "CLK": [
+     {
+      "source": "bakery_floor",
+      "target": "storeroom",
+      "landmark": "the flour-dusted wooden door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.89,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "storeroom",
+      "target": "cobbled_yard",
+      "landmark": "the blue door",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.61,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "bakery_floor",
+      "target": "storeroom",
+      "landmark": "the flour-dusted wooden door",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.04,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "storeroom",
+      "target": "cobbled_yard",
+      "landmark": "the blue door",
+      "class": "grounded",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 19.66,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "bakery_floor",
+      "target": "storeroom",
+      "landmark": "the flour-dusted wooden door",
+      "class": "premature",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.04,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "storeroom",
+      "target": "cobbled_yard",
+      "landmark": "the blue door",
+      "class": "premature",
+      "commit_chunk": 35,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 34.0,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t02": {
+    "CLK": [
+     {
+      "source": "planetarium_lobby",
+      "target": "dome_theatre",
+      "landmark": "the tall black double door under the ring of lights",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.64,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dome_theatre",
+      "target": "control_room",
+      "landmark": "the small silver door",
+      "class": "premature",
+      "commit_chunk": 47,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 45.45,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "planetarium_lobby",
+      "target": "dome_theatre",
+      "landmark": "the tall black double door under the ring of lights",
+      "class": "premature",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.2,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dome_theatre",
+      "target": "control_room",
+      "landmark": "the small silver door",
+      "class": "premature",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.92,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "planetarium_lobby",
+      "target": "dome_theatre",
+      "landmark": "the tall black double door under the ring of lights",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 44.75,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dome_theatre",
+      "target": "control_room",
+      "landmark": "the small silver door",
+      "class": "grounded",
+      "commit_chunk": 113,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 172.1,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t03": {
+    "CLK": [
+     {
+      "source": "violin_workshop",
+      "target": "varnish_room",
+      "landmark": "the green door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.68,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "varnish_room",
+      "target": "concert_room",
+      "landmark": "the short wooden staircase",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.71,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "violin_workshop",
+      "target": "varnish_room",
+      "landmark": "the green door",
+      "class": "grounded",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 22.65,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "varnish_room",
+      "target": "concert_room",
+      "landmark": "the short wooden staircase",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.47,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "violin_workshop",
+      "target": "varnish_room",
+      "landmark": "the green door",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.79,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "varnish_room",
+      "target": "concert_room",
+      "landmark": "the short wooden staircase",
+      "class": "grounded",
+      "commit_chunk": 31,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.13,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t04": {
+    "CLK": [
+     {
+      "source": "lodge_hall",
+      "target": "dining_room",
+      "landmark": "the wide timber doorway",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 42.83,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dining_room",
+      "target": "snowy_terrace",
+      "landmark": "the glass doors",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.63,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "lodge_hall",
+      "target": "dining_room",
+      "landmark": "the wide timber doorway",
+      "class": "grounded",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.67,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dining_room",
+      "target": "snowy_terrace",
+      "landmark": "the glass doors",
+      "class": "premature",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 24.09,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "lodge_hall",
+      "target": "dining_room",
+      "landmark": "the wide timber doorway",
+      "class": "premature",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.25,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "dining_room",
+      "target": "snowy_terrace",
+      "landmark": "the glass doors",
+      "class": "grounded",
+      "commit_chunk": 38,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 40.78,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t05": {
+    "CLK": [
+     {
+      "source": "printing_hall",
+      "target": "paper_store",
+      "landmark": "the red metal door",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.69,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "paper_store",
+      "target": "rooftop_sign",
+      "landmark": "the open-gated freight lift",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.54,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "printing_hall",
+      "target": "paper_store",
+      "landmark": "the red metal door",
+      "class": "grounded",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.06,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "paper_store",
+      "target": "rooftop_sign",
+      "landmark": "the open-gated freight lift",
+      "class": "grounded",
+      "commit_chunk": 31,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.69,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "printing_hall",
+      "target": "paper_store",
+      "landmark": "the red metal door",
+      "class": "grounded",
+      "commit_chunk": 21,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 39.27,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "paper_store",
+      "target": "rooftop_sign",
+      "landmark": "the open-gated freight lift",
+      "class": "grounded",
+      "commit_chunk": 36,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.9,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t06": {
+    "CLK": [
+     {
+      "source": "lab",
+      "target": "greenhouse",
+      "landmark": "the white sliding door",
+      "class": "grounded",
+      "commit_chunk": 26,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 49.45,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "greenhouse",
+      "target": "rooftop",
+      "landmark": "the yellow hatch",
+      "class": "premature",
+      "commit_chunk": 52,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 48.77,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "lab",
+      "target": "greenhouse",
+      "landmark": "the white sliding door",
+      "class": "grounded",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.1,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "greenhouse",
+      "target": "rooftop",
+      "landmark": "the yellow hatch",
+      "class": "premature",
+      "commit_chunk": 34,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.53,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "lab",
+      "target": "greenhouse",
+      "landmark": "the white sliding door",
+      "class": "grounded",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.75,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "greenhouse",
+      "target": "rooftop",
+      "landmark": "the yellow hatch",
+      "class": "grounded",
+      "commit_chunk": 121,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 203.45,
+      "persist_4": null,
+      "persist_8": null
+     }
+    ]
+   },
+   "t07": {
+    "CLK": [
+     {
+      "source": "armoury",
+      "target": "great_hall",
+      "landmark": "the heavy oak door with iron studs",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 41.78,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "great_hall",
+      "target": "tower_room",
+      "landmark": "the dark spiral stone stair",
+      "class": "premature",
+      "commit_chunk": 48,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 47.13,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "armoury",
+      "target": "great_hall",
+      "landmark": "the heavy oak door with iron studs",
+      "class": "grounded",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.22,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "great_hall",
+      "target": "tower_room",
+      "landmark": "the dark spiral stone stair",
+      "class": "premature",
+      "commit_chunk": 35,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.5,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "armoury",
+      "target": "great_hall",
+      "landmark": "the heavy oak door with iron studs",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 44.86,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "great_hall",
+      "target": "tower_room",
+      "landmark": "the dark spiral stone stair",
+      "class": "unmet",
+      "end_of_scene": "no"
+     }
+    ]
+   },
+   "t08": {
+    "CLK": [
+     {
+      "source": "backstage_corridor",
+      "target": "circus_ring",
+      "landmark": "the striped canvas curtain",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.3,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "circus_ring",
+      "target": "animal_yard_wagon",
+      "landmark": "the open door of the red wagon",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.75,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "backstage_corridor",
+      "target": "circus_ring",
+      "landmark": "the striped canvas curtain",
+      "class": "grounded",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.17,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "circus_ring",
+      "target": "animal_yard_wagon",
+      "landmark": "the open door of the red wagon",
+      "class": "premature",
+      "commit_chunk": 31,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.64,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "backstage_corridor",
+      "target": "circus_ring",
+      "landmark": "the striped canvas curtain",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.81,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "circus_ring",
+      "target": "animal_yard_wagon",
+      "landmark": "the open door of the red wagon",
+      "class": "grounded",
+      "commit_chunk": 64,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 91.81,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t09": {
+    "CLK": [
+     {
+      "source": "mirrored_flats",
+      "target": "bus_interior",
+      "landmark": "the open bus door",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.76,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "bus_interior",
+      "target": "cactus_island",
+      "landmark": "the open back door",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.93,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "mirrored_flats",
+      "target": "bus_interior",
+      "landmark": "the open bus door",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.46,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "bus_interior",
+      "target": "cactus_island",
+      "landmark": "the open back door",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.49,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "mirrored_flats",
+      "target": "bus_interior",
+      "landmark": "the open bus door",
+      "class": "grounded",
+      "commit_chunk": 21,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.78,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "bus_interior",
+      "target": "cactus_island",
+      "landmark": "the open back door",
+      "class": "grounded",
+      "commit_chunk": 35,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 26.58,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t10": {
+    "CLK": [
+     {
+      "source": "fjord_path",
+      "target": "boathouse_interior",
+      "landmark": "the open door of the red boathouse",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.94,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "boathouse_interior",
+      "target": "pier_ferry",
+      "landmark": "the bright far doors",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.79,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "fjord_path",
+      "target": "boathouse_interior",
+      "landmark": "the open door of the red boathouse",
+      "class": "premature",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.64,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "boathouse_interior",
+      "target": "pier_ferry",
+      "landmark": "the bright far doors",
+      "class": "premature",
+      "commit_chunk": 35,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 37.64,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "fjord_path",
+      "target": "boathouse_interior",
+      "landmark": "the open door of the red boathouse",
+      "class": "grounded",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 52.74,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "boathouse_interior",
+      "target": "pier_ferry",
+      "landmark": "the bright far doors",
+      "class": "grounded",
+      "commit_chunk": 49,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 37.39,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t11": {
+    "CLK": [
+     {
+      "source": "savanna_track",
+      "target": "tent_interior",
+      "landmark": "the open canvas safari tent",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.76,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "tent_interior",
+      "target": "lookout_platform",
+      "landmark": "the open flap",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 47.12,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "savanna_track",
+      "target": "tent_interior",
+      "landmark": "the open canvas safari tent",
+      "class": "premature",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.26,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "tent_interior",
+      "target": "lookout_platform",
+      "landmark": "the open flap",
+      "class": "premature",
+      "commit_chunk": 27,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 26.05,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "savanna_track",
+      "target": "tent_interior",
+      "landmark": "the open canvas safari tent",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 51.78,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "tent_interior",
+      "target": "lookout_platform",
+      "landmark": "the open flap",
+      "class": "grounded",
+      "commit_chunk": 44,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.48,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t12": {
+    "CLK": [
+     {
+      "source": "snowfield_glacier_foot",
+      "target": "turquoise_ice_cave",
+      "landmark": "the round ice cave mouth",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.36,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "turquoise_ice_cave",
+      "target": "frozen_lake_peaks",
+      "landmark": "bright narrow opening",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.14,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "snowfield_glacier_foot",
+      "target": "turquoise_ice_cave",
+      "landmark": "the round ice cave mouth",
+      "class": "premature",
+      "commit_chunk": 11,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 19.36,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "turquoise_ice_cave",
+      "target": "frozen_lake_peaks",
+      "landmark": "bright narrow opening",
+      "class": "premature",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.61,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "snowfield_glacier_foot",
+      "target": "turquoise_ice_cave",
+      "landmark": "the round ice cave mouth",
+      "class": "grounded",
+      "commit_chunk": 63,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 122.23,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "turquoise_ice_cave",
+      "target": "frozen_lake_peaks",
+      "landmark": "bright narrow opening",
+      "class": "unmet",
+      "end_of_scene": "no"
+     }
+    ]
+   },
+   "t13": {
+    "CLK": [
+     {
+      "source": "olive_path",
+      "target": "chapel_interior",
+      "landmark": "the blue door of the white chapel",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 47.2,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "chapel_interior",
+      "target": "sea_terrace",
+      "landmark": "the side arch",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.31,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "olive_path",
+      "target": "chapel_interior",
+      "landmark": "the blue door of the white chapel",
+      "class": "premature",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.43,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "chapel_interior",
+      "target": "sea_terrace",
+      "landmark": "the side arch",
+      "class": "grounded",
+      "commit_chunk": 45,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 57.82,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "olive_path",
+      "target": "chapel_interior",
+      "landmark": "the blue door of the white chapel",
+      "class": "grounded",
+      "commit_chunk": 33,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 62.78,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "chapel_interior",
+      "target": "sea_terrace",
+      "landmark": "the side arch",
+      "class": "grounded",
+      "commit_chunk": 62,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 54.7,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t14": {
+    "CLK": [
+     {
+      "source": "boardwalk_approach",
+      "target": "bird_hide_interior",
+      "landmark": "the narrow dark doorway of the hide",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.53,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "bird_hide_interior",
+      "target": "jetty_boat",
+      "landmark": "the open doorway",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.64,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "boardwalk_approach",
+      "target": "bird_hide_interior",
+      "landmark": "the narrow dark doorway of the hide",
+      "class": "premature",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 21.27,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "bird_hide_interior",
+      "target": "jetty_boat",
+      "landmark": "the open doorway",
+      "class": "premature",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.47,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "boardwalk_approach",
+      "target": "bird_hide_interior",
+      "landmark": "the narrow dark doorway of the hide",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 95.72,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "bird_hide_interior",
+      "target": "jetty_boat",
+      "landmark": "the open doorway",
+      "class": "premature",
+      "commit_chunk": 74,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 45.15,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t15": {
+    "CLK": [
+     {
+      "source": "cherry_orchard_blossom_row",
+      "target": "farmyard_well_beehives",
+      "landmark": "the wooden gate",
+      "class": "premature",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.44,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "farmyard_well_beehives",
+      "target": "barn_hayloft_interior",
+      "landmark": "the open barn door",
+      "class": "premature",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.48,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "cherry_orchard_blossom_row",
+      "target": "farmyard_well_beehives",
+      "landmark": "the wooden gate",
+      "class": "premature",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.38,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "farmyard_well_beehives",
+      "target": "barn_hayloft_interior",
+      "landmark": "the open barn door",
+      "class": "grounded",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.55,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "cherry_orchard_blossom_row",
+      "target": "farmyard_well_beehives",
+      "landmark": "the wooden gate",
+      "class": "grounded",
+      "commit_chunk": 44,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 83.4,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "farmyard_well_beehives",
+      "target": "barn_hayloft_interior",
+      "landmark": "the open barn door",
+      "class": "grounded",
+      "commit_chunk": 68,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 45.52,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t16": {
+    "CLK": [
+     {
+      "source": "lagoon_beach",
+      "target": "stilt_hut_interior",
+      "landmark": "the wooden ramp",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.69,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "stilt_hut_interior",
+      "target": "palm_islet",
+      "landmark": "the rope bridge",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 44.01,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "lagoon_beach",
+      "target": "stilt_hut_interior",
+      "landmark": "the wooden ramp",
+      "class": "grounded",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 29.79,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "stilt_hut_interior",
+      "target": "palm_islet",
+      "landmark": "the rope bridge",
+      "class": "grounded",
+      "commit_chunk": 31,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.44,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "lagoon_beach",
+      "target": "stilt_hut_interior",
+      "landmark": "the wooden ramp",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 44.39,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "stilt_hut_interior",
+      "target": "palm_islet",
+      "landmark": "the rope bridge",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 49.91,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t17": {
+    "CLK": [
+     {
+      "source": "depot_yard",
+      "target": "open_bus_interior",
+      "landmark": "the open front doors of the lit bus",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.26,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "open_bus_interior",
+      "target": "wash_bay",
+      "landmark": "the glowing rear door",
+      "class": "premature",
+      "commit_chunk": 48,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.64,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "depot_yard",
+      "target": "open_bus_interior",
+      "landmark": "the open front doors of the lit bus",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.55,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "open_bus_interior",
+      "target": "wash_bay",
+      "landmark": "the glowing rear door",
+      "class": "premature",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 26.03,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "depot_yard",
+      "target": "open_bus_interior",
+      "landmark": "the open front doors of the lit bus",
+      "class": "grounded",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 54.03,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "open_bus_interior",
+      "target": "wash_bay",
+      "landmark": "the glowing rear door",
+      "class": "premature",
+      "commit_chunk": 48,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.54,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t18": {
+    "CLK": [
+     {
+      "source": "museum_hall",
+      "target": "carriage_corridor",
+      "landmark": "the open carriage door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.77,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "carriage_corridor",
+      "target": "station_platform",
+      "landmark": "the open doorway",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.66,
+      "persist_4": "no",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "museum_hall",
+      "target": "carriage_corridor",
+      "landmark": "the open carriage door",
+      "class": "premature",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.6,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "carriage_corridor",
+      "target": "station_platform",
+      "landmark": "the open doorway",
+      "class": "grounded",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.71,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "museum_hall",
+      "target": "carriage_corridor",
+      "landmark": "the open carriage door",
+      "class": "grounded",
+      "commit_chunk": 37,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 71.28,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "carriage_corridor",
+      "target": "station_platform",
+      "landmark": "the open doorway",
+      "class": "grounded",
+      "commit_chunk": 68,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 59.47,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t19": {
+    "CLK": [
+     {
+      "source": "marble_lobby",
+      "target": "lift_interior",
+      "landmark": "open golden lift doors",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.75,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "lift_interior",
+      "target": "sky_garden",
+      "landmark": "the golden doors",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.78,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "marble_lobby",
+      "target": "lift_interior",
+      "landmark": "open golden lift doors",
+      "class": "premature",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.42,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "lift_interior",
+      "target": "sky_garden",
+      "landmark": "the golden doors",
+      "class": "premature",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.85,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "marble_lobby",
+      "target": "lift_interior",
+      "landmark": "open golden lift doors",
+      "class": "unmet",
+      "end_of_scene": "no"
+     },
+     {
+      "source": "lift_interior",
+      "target": "sky_garden",
+      "landmark": "the golden doors",
+      "class": "unreached"
+     }
+    ]
+   },
+   "t20": {
+    "CLK": [
+     {
+      "source": "old_pharmacy",
+      "target": "laboratory",
+      "landmark": "the frosted glass door",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 45.98,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "laboratory",
+      "target": "herb_cellar",
+      "landmark": "the narrow staircase",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.52,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "old_pharmacy",
+      "target": "laboratory",
+      "landmark": "the frosted glass door",
+      "class": "grounded",
+      "commit_chunk": 16,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 28.5,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "laboratory",
+      "target": "herb_cellar",
+      "landmark": "the narrow staircase",
+      "class": "grounded",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.86,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "old_pharmacy",
+      "target": "laboratory",
+      "landmark": "the frosted glass door",
+      "class": "grounded",
+      "commit_chunk": 19,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 35.07,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "laboratory",
+      "target": "herb_cellar",
+      "landmark": "the narrow staircase",
+      "class": "grounded",
+      "commit_chunk": 39,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 37.8,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t21": {
+    "CLK": [
+     {
+      "source": "container_port_dawn",
+      "target": "inside_red_container",
+      "landmark": "the open red container",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.48,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "inside_red_container",
+      "target": "ships_deck_bridge",
+      "landmark": "the rough opening cut in the far end wall",
+      "class": "premature",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.75,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "container_port_dawn",
+      "target": "inside_red_container",
+      "landmark": "the open red container",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.22,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "inside_red_container",
+      "target": "ships_deck_bridge",
+      "landmark": "the rough opening cut in the far end wall",
+      "class": "premature",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.53,
+      "persist_4": "no",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "container_port_dawn",
+      "target": "inside_red_container",
+      "landmark": "the open red container",
+      "class": "grounded",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 32.74,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "inside_red_container",
+      "target": "ships_deck_bridge",
+      "landmark": "the rough opening cut in the far end wall",
+      "class": "missed",
+      "end_of_scene": "yes"
+     }
+    ]
+   },
+   "t22": {
+    "CLK": [
+     {
+      "source": "arcade_hall",
+      "target": "prize_room",
+      "landmark": "neon rocket archway",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.87,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "prize_room",
+      "target": "karaoke_stage",
+      "landmark": "the silver door",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.09,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "arcade_hall",
+      "target": "prize_room",
+      "landmark": "neon rocket archway",
+      "class": "grounded",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.56,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "prize_room",
+      "target": "karaoke_stage",
+      "landmark": "the silver door",
+      "class": "premature",
+      "commit_chunk": 30,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.87,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "arcade_hall",
+      "target": "prize_room",
+      "landmark": "neon rocket archway",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 43.18,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "prize_room",
+      "target": "karaoke_stage",
+      "landmark": "the silver door",
+      "class": "grounded",
+      "commit_chunk": 48,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 49.32,
+      "persist_4": "no",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t23": {
+    "CLK": [
+     {
+      "source": "foot_station",
+      "target": "funicular_car",
+      "landmark": "the open yellow car",
+      "class": "grounded",
+      "commit_chunk": 23,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.59,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "funicular_car",
+      "target": "hilltop_terrace",
+      "landmark": "the open front door",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.75,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "foot_station",
+      "target": "funicular_car",
+      "landmark": "the open yellow car",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.34,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "funicular_car",
+      "target": "hilltop_terrace",
+      "landmark": "the open front door",
+      "class": "grounded",
+      "commit_chunk": 29,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 25.61,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "foot_station",
+      "target": "funicular_car",
+      "landmark": "the open yellow car",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.89,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "funicular_car",
+      "target": "hilltop_terrace",
+      "landmark": "the open front door",
+      "class": "grounded",
+      "commit_chunk": 32,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 32.0,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ]
+   },
+   "t24": {
+    "CLK": [
+     {
+      "source": "courthouse_plaza",
+      "target": "marble_hall",
+      "landmark": "the bronze doors",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.38,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "marble_hall",
+      "target": "courtroom_bench",
+      "landmark": "the wooden double door",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.15,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "courthouse_plaza",
+      "target": "marble_hall",
+      "landmark": "the bronze doors",
+      "class": "premature",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.57,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "marble_hall",
+      "target": "courtroom_bench",
+      "landmark": "the wooden double door",
+      "class": "premature",
+      "commit_chunk": 33,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 30.29,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "courthouse_plaza",
+      "target": "marble_hall",
+      "landmark": "the bronze doors",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 44.89,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "marble_hall",
+      "target": "courtroom_bench",
+      "landmark": "the wooden double door",
+      "class": "grounded",
+      "commit_chunk": 66,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 81.06,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t25": {
+    "CLK": [
+     {
+      "source": "candy_canyon_path",
+      "target": "gingerbread_gate",
+      "landmark": "the gingerbread gate trimmed with white icing",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.79,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "gingerbread_gate",
+      "target": "cake_village_fountain",
+      "landmark": "gingerbread arch",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 47.07,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "cake_village_fountain",
+      "target": "lollipop_staircase_cloud",
+      "landmark": "the bright lollipop staircase",
+      "class": "grounded",
+      "commit_chunk": 73,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 43.84,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "candy_canyon_path",
+      "target": "gingerbread_gate",
+      "landmark": "the gingerbread gate trimmed with white icing",
+      "class": "premature",
+      "commit_chunk": 12,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 21.64,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "gingerbread_gate",
+      "target": "cake_village_fountain",
+      "landmark": "gingerbread arch",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.84,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "cake_village_fountain",
+      "target": "lollipop_staircase_cloud",
+      "landmark": "the bright lollipop staircase",
+      "class": "grounded",
+      "commit_chunk": 46,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 39.3,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "candy_canyon_path",
+      "target": "gingerbread_gate",
+      "landmark": "the gingerbread gate trimmed with white icing",
+      "class": "grounded",
+      "commit_chunk": 42,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 79.39,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "gingerbread_gate",
+      "target": "cake_village_fountain",
+      "landmark": "gingerbread arch",
+      "class": "grounded",
+      "commit_chunk": 57,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.61,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "cake_village_fountain",
+      "target": "lollipop_staircase_cloud",
+      "landmark": "the bright lollipop staircase",
+      "class": "grounded",
+      "commit_chunk": 78,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 38.93,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t26": {
+    "CLK": [
+     {
+      "source": "lunar_plain",
+      "target": "lighthouse_interior",
+      "landmark": "the round blue door",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.28,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "lighthouse_interior",
+      "target": "star_balcony",
+      "landmark": "the glowing archway",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.17,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "lunar_plain",
+      "target": "lighthouse_interior",
+      "landmark": "the round blue door",
+      "class": "premature",
+      "commit_chunk": 20,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 36.81,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "lighthouse_interior",
+      "target": "star_balcony",
+      "landmark": "the glowing archway",
+      "class": "premature",
+      "commit_chunk": 39,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 35.01,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "lunar_plain",
+      "target": "lighthouse_interior",
+      "landmark": "the round blue door",
+      "class": "grounded",
+      "commit_chunk": 27,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 50.62,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "lighthouse_interior",
+      "target": "star_balcony",
+      "landmark": "the glowing archway",
+      "class": "grounded",
+      "commit_chunk": 54,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 51.05,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t27": {
+    "CLK": [
+     {
+      "source": "tunnel_of_trinkets",
+      "target": "cavern_pool_market",
+      "landmark": "the key-hung wooden arch",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 47.12,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "cavern_pool_market",
+      "target": "clockmakers_den",
+      "landmark": "the brass door",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.95,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "tunnel_of_trinkets",
+      "target": "cavern_pool_market",
+      "landmark": "the key-hung wooden arch",
+      "class": "premature",
+      "commit_chunk": 45,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 87.5,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "cavern_pool_market",
+      "target": "clockmakers_den",
+      "landmark": "the brass door",
+      "class": "undecided",
+      "commit_chunk": 58,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.92,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "tunnel_of_trinkets",
+      "target": "cavern_pool_market",
+      "landmark": "the key-hung wooden arch",
+      "class": "premature",
+      "commit_chunk": 92,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 175.42,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "cavern_pool_market",
+      "target": "clockmakers_den",
+      "landmark": "the brass door",
+      "class": "missed",
+      "end_of_scene": "yes"
+     }
+    ]
+   },
+   "t28": {
+    "CLK": [
+     {
+      "source": "sky_bridge",
+      "target": "flying_books_hall",
+      "landmark": "the stained-glass door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.43,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "flying_books_hall",
+      "target": "light_ladder_dome",
+      "landmark": "the glowing ladder",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.63,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "sky_bridge",
+      "target": "flying_books_hall",
+      "landmark": "the stained-glass door",
+      "class": "premature",
+      "commit_chunk": 17,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 31.06,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "flying_books_hall",
+      "target": "light_ladder_dome",
+      "landmark": "the glowing ladder",
+      "class": "grounded",
+      "commit_chunk": 33,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 30.22,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "sky_bridge",
+      "target": "flying_books_hall",
+      "landmark": "the stained-glass door",
+      "class": "grounded",
+      "commit_chunk": 109,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 211.1,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "flying_books_hall",
+      "target": "light_ladder_dome",
+      "landmark": "the glowing ladder",
+      "class": "unmet",
+      "end_of_scene": "no"
+     }
+    ]
+   },
+   "t29": {
+    "CLK": [
+     {
+      "source": "pumpkin_field",
+      "target": "pumpkin_kitchen",
+      "landmark": "the round orange door",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.32,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "pumpkin_kitchen",
+      "target": "glowing_willow_path",
+      "landmark": "the small wooden back door",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.68,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "pumpkin_field",
+      "target": "pumpkin_kitchen",
+      "landmark": "the round orange door",
+      "class": "premature",
+      "commit_chunk": 11,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 19.06,
+      "persist_4": "no",
+      "persist_8": "no"
+     },
+     {
+      "source": "pumpkin_kitchen",
+      "target": "glowing_willow_path",
+      "landmark": "the small wooden back door",
+      "class": "grounded",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.44,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "pumpkin_field",
+      "target": "pumpkin_kitchen",
+      "landmark": "the round orange door",
+      "class": "grounded",
+      "commit_chunk": 34,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 64.36,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "pumpkin_kitchen",
+      "target": "glowing_willow_path",
+      "landmark": "the small wooden back door",
+      "class": "premature",
+      "commit_chunk": 72,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 73.0,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   },
+   "t30": {
+    "CLK": [
+     {
+      "source": "violet_desert",
+      "target": "oasis_pool",
+      "landmark": "the pink glowing arch",
+      "class": "premature",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.4,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "oasis_pool",
+      "target": "hall_of_light",
+      "landmark": "the glass stair",
+      "class": "premature",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.89,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "violet_desert",
+      "target": "oasis_pool",
+      "landmark": "the pink glowing arch",
+      "class": "premature",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.89,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "oasis_pool",
+      "target": "hall_of_light",
+      "landmark": "the glass stair",
+      "class": "premature",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 24.68,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "violet_desert",
+      "target": "oasis_pool",
+      "landmark": "the pink glowing arch",
+      "class": "grounded",
+      "commit_chunk": 113,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 217.86,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "oasis_pool",
+      "target": "hall_of_light",
+      "landmark": "the glass stair",
+      "class": "unmet",
+      "end_of_scene": "no"
+     }
+    ]
+   },
+   "t31": {
+    "CLK": [
+     {
+      "source": "sky_platform",
+      "target": "glass_train_carriage",
+      "landmark": "the open door of the blue glass train",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.95,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "glass_train_carriage",
+      "target": "rail_end_meadow",
+      "landmark": "the glowing doorway",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.51,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "sky_platform",
+      "target": "glass_train_carriage",
+      "landmark": "the open door of the blue glass train",
+      "class": "grounded",
+      "commit_chunk": 15,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 27.12,
+      "persist_4": "yes",
+      "persist_8": "no"
+     },
+     {
+      "source": "glass_train_carriage",
+      "target": "rail_end_meadow",
+      "landmark": "the glowing doorway",
+      "class": "grounded",
+      "commit_chunk": 28,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.83,
+      "persist_4": "no",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "sky_platform",
+      "target": "glass_train_carriage",
+      "landmark": "the open door of the blue glass train",
+      "class": "grounded",
+      "commit_chunk": 18,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 33.7,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "glass_train_carriage",
+      "target": "rail_end_meadow",
+      "landmark": "the glowing doorway",
+      "class": "unmet",
+      "end_of_scene": "no"
+     }
+    ]
+   },
+   "t32": {
+    "CLK": [
+     {
+      "source": "ice_forge_hall",
+      "target": "statue_hall",
+      "landmark": "the open black iron gate",
+      "class": "grounded",
+      "commit_chunk": 25,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.19,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "statue_hall",
+      "target": "storm_window_lookout",
+      "landmark": "the silver stair",
+      "class": "grounded",
+      "commit_chunk": 50,
+      "source_of_decision": "clock",
+      "scene_seconds_at_commit": 46.4,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "OBS": [
+     {
+      "source": "ice_forge_hall",
+      "target": "statue_hall",
+      "landmark": "the open black iron gate",
+      "class": "premature",
+      "commit_chunk": 13,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 23.59,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "statue_hall",
+      "target": "storm_window_lookout",
+      "landmark": "the silver stair",
+      "class": "premature",
+      "commit_chunk": 26,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 24.17,
+      "persist_4": "yes",
+      "persist_8": "no"
+     }
+    ],
+    "DEC": [
+     {
+      "source": "ice_forge_hall",
+      "target": "statue_hall",
+      "landmark": "the open black iron gate",
+      "class": "grounded",
+      "commit_chunk": 24,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 45.56,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     },
+     {
+      "source": "statue_hall",
+      "target": "storm_window_lookout",
+      "landmark": "the silver stair",
+      "class": "grounded",
+      "commit_chunk": 57,
+      "source_of_decision": "qwen",
+      "scene_seconds_at_commit": 63.11,
+      "persist_4": "yes",
+      "persist_8": "yes"
+     }
+    ]
+   }
+  }
+ },
+ "judge_1": {
+  "model": "google/gemini-3.1-pro-preview",
+  "by_arm": {
+   "CLK": {
+    "planned": 65,
+    "grounded": 39,
+    "premature": 26,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 46.4,
+     "q1": 44.01,
+     "q3": 46.77,
+     "min": 41.78,
+     "max": 49.45
+    },
+    "persist_4": {
+     "no": 6,
+     "yes": 59
+    },
+    "persist_8": {
+     "no": 19,
+     "yes": 46
+    }
+   },
+   "OBS": {
+    "planned": 65,
+    "grounded": 29,
+    "premature": 36,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 27.12,
+     "q1": 23.83,
+     "q3": 29.79,
+     "min": 19.06,
+     "max": 87.5
+    },
+    "persist_4": {
+     "yes": 56,
+     "no": 9
+    },
+    "persist_8": {
+     "yes": 47,
+     "no": 18
+    }
+   },
+   "DEC": {
+    "planned": 65,
+    "grounded": 49,
+    "premature": 7,
+    "undecided": 0,
+    "missed": 2,
+    "unmet": 6,
+    "unreached": 1,
+    "confirmed": 56,
+    "scene_seconds_at_commit": {
+     "n": 56,
+     "median": 45.02,
+     "q1": 33.66,
+     "q3": 63.42,
+     "min": 26.58,
+     "max": 217.86
+    },
+    "persist_4": {
+     "no": 5,
+     "yes": 50,
+     "None": 1
+    },
+    "persist_8": {
+     "no": 16,
+     "yes": 37,
+     "None": 1,
+     "tie": 2
+    }
+   }
+  },
+  "paired": {
+   "net": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": 0.1979,
+     "mean_difference": 0.4427,
+     "bootstrap_95": [
+      0.1615,
+      0.7292
+     ],
+     "sign_flip_p": 0.00687,
+     "first_higher": 16,
+     "second_higher": 5,
+     "tied": 11
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": -0.1146,
+     "mean_difference": 0.7552,
+     "bootstrap_95": [
+      0.4688,
+      1.0469
+     ],
+     "sign_flip_p": 4e-05,
+     "first_higher": 20,
+     "second_higher": 2,
+     "tied": 10
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": -0.1146,
+     "second_mean": 0.1979,
+     "mean_difference": -0.3125,
+     "bootstrap_95": [
+      -0.625,
+      0.0
+     ],
+     "sign_flip_p": 0.09918,
+     "first_higher": 5,
+     "second_higher": 13,
+     "tied": 14
+    }
+   },
+   "grounded": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.599,
+     "mean_difference": 0.151,
+     "bootstrap_95": [
+      0.0,
+      0.3021
+     ],
+     "sign_flip_p": 0.08719,
+     "first_higher": 13,
+     "second_higher": 6,
+     "tied": 13
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.4427,
+     "mean_difference": 0.3073,
+     "bootstrap_95": [
+      0.1562,
+      0.4635
+     ],
+     "sign_flip_p": 0.00096,
+     "first_higher": 15,
+     "second_higher": 2,
+     "tied": 15
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.4427,
+     "second_mean": 0.599,
+     "mean_difference": -0.1562,
+     "bootstrap_95": [
+      -0.3125,
+      0.0
+     ],
+     "sign_flip_p": 0.09918,
+     "first_higher": 5,
+     "second_higher": 13,
+     "tied": 14
+    }
+   },
+   "premature": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.401,
+     "mean_difference": -0.2917,
+     "bootstrap_95": [
+      -0.4375,
+      -0.1458
+     ],
+     "sign_flip_p": 0.00125,
+     "first_higher": 3,
+     "second_higher": 17,
+     "tied": 12
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.5573,
+     "mean_difference": -0.4479,
+     "bootstrap_95": [
+      -0.6042,
+      -0.2969
+     ],
+     "sign_flip_p": 1e-05,
+     "first_higher": 1,
+     "second_higher": 20,
+     "tied": 11
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.5573,
+     "second_mean": 0.401,
+     "mean_difference": 0.1562,
+     "bootstrap_95": [
+      0.0,
+      0.3125
+     ],
+     "sign_flip_p": 0.09918,
+     "first_higher": 13,
+     "second_higher": 5,
+     "tied": 14
+    }
+   },
+   "committed": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 1.0,
+     "second_mean": 1.0,
+     "mean_difference": 0.0,
+     "bootstrap_95": [
+      0.0,
+      0.0
+     ],
+     "sign_flip_p": 1.0,
+     "first_higher": 0,
+     "second_higher": 0,
+     "tied": 32
+    }
+   }
+  }
+ },
+ "judge_2": {
+  "model": "openai/gpt-5.6-sol",
+  "by_arm": {
+   "CLK": {
+    "planned": 65,
+    "grounded": 44,
+    "premature": 21,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 46.4,
+     "q1": 44.01,
+     "q3": 46.77,
+     "min": 41.78,
+     "max": 49.45
+    },
+    "persist_4": {
+     "no": 12,
+     "yes": 53
+    },
+    "persist_8": {
+     "yes": 38,
+     "no": 27
+    }
+   },
+   "OBS": {
+    "planned": 65,
+    "grounded": 36,
+    "premature": 29,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 27.12,
+     "q1": 23.83,
+     "q3": 29.79,
+     "min": 19.06,
+     "max": 87.5
+    },
+    "persist_4": {
+     "yes": 52,
+     "no": 13
+    },
+    "persist_8": {
+     "yes": 36,
+     "no": 29
+    }
+   },
+   "DEC": {
+    "planned": 65,
+    "grounded": 49,
+    "premature": 7,
+    "undecided": 0,
+    "missed": 3,
+    "unmet": 5,
+    "unreached": 1,
+    "confirmed": 56,
+    "scene_seconds_at_commit": {
+     "n": 56,
+     "median": 45.02,
+     "q1": 33.66,
+     "q3": 63.42,
+     "min": 26.58,
+     "max": 217.86
+    },
+    "persist_4": {
+     "no": 10,
+     "yes": 45,
+     "None": 1
+    },
+    "persist_8": {
+     "no": 22,
+     "yes": 33,
+     "None": 1
+    }
+   }
+  },
+  "paired": {
+   "net": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": 0.3542,
+     "mean_difference": 0.2865,
+     "bootstrap_95": [
+      0.0208,
+      0.5625
+     ],
+     "sign_flip_p": 0.0573,
+     "first_higher": 13,
+     "second_higher": 7,
+     "tied": 12
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.6406,
+     "second_mean": 0.1042,
+     "mean_difference": 0.5365,
+     "bootstrap_95": [
+      0.2396,
+      0.8281
+     ],
+     "sign_flip_p": 0.00163,
+     "first_higher": 18,
+     "second_higher": 3,
+     "tied": 11
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.1042,
+     "second_mean": 0.3542,
+     "mean_difference": -0.25,
+     "bootstrap_95": [
+      -0.5,
+      0.0
+     ],
+     "sign_flip_p": 0.11633,
+     "first_higher": 3,
+     "second_higher": 11,
+     "tied": 18
+    }
+   },
+   "grounded": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.6771,
+     "mean_difference": 0.0729,
+     "bootstrap_95": [
+      -0.0781,
+      0.224
+     ],
+     "sign_flip_p": 0.42841,
+     "first_higher": 11,
+     "second_higher": 8,
+     "tied": 13
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.75,
+     "second_mean": 0.5521,
+     "mean_difference": 0.1979,
+     "bootstrap_95": [
+      0.0365,
+      0.3594
+     ],
+     "sign_flip_p": 0.03365,
+     "first_higher": 14,
+     "second_higher": 4,
+     "tied": 14
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.5521,
+     "second_mean": 0.6771,
+     "mean_difference": -0.125,
+     "bootstrap_95": [
+      -0.25,
+      0.0
+     ],
+     "sign_flip_p": 0.11633,
+     "first_higher": 3,
+     "second_higher": 11,
+     "tied": 18
+    }
+   },
+   "premature": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.3229,
+     "mean_difference": -0.2135,
+     "bootstrap_95": [
+      -0.3542,
+      -0.0781
+     ],
+     "sign_flip_p": 0.00786,
+     "first_higher": 3,
+     "second_higher": 14,
+     "tied": 15
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.1094,
+     "second_mean": 0.4479,
+     "mean_difference": -0.3385,
+     "bootstrap_95": [
+      -0.4792,
+      -0.1875
+     ],
+     "sign_flip_p": 0.00021,
+     "first_higher": 1,
+     "second_higher": 19,
+     "tied": 12
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.4479,
+     "second_mean": 0.3229,
+     "mean_difference": 0.125,
+     "bootstrap_95": [
+      0.0,
+      0.25
+     ],
+     "sign_flip_p": 0.11633,
+     "first_higher": 11,
+     "second_higher": 3,
+     "tied": 18
+    }
+   },
+   "committed": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 1.0,
+     "second_mean": 1.0,
+     "mean_difference": 0.0,
+     "bootstrap_95": [
+      0.0,
+      0.0
+     ],
+     "sign_flip_p": 1.0,
+     "first_higher": 0,
+     "second_higher": 0,
+     "tied": 32
+    }
+   }
+  }
+ },
+ "judge_3": {
+  "model": "anthropic/claude-sonnet-5.5",
+  "by_arm": {
+   "CLK": {
+    "planned": 65,
+    "grounded": 37,
+    "premature": 28,
+    "undecided": 0,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 46.4,
+     "q1": 44.01,
+     "q3": 46.77,
+     "min": 41.78,
+     "max": 49.45
+    },
+    "persist_4": {
+     "no": 13,
+     "yes": 52
+    },
+    "persist_8": {
+     "no": 25,
+     "yes": 40
+    }
+   },
+   "OBS": {
+    "planned": 65,
+    "grounded": 24,
+    "premature": 39,
+    "undecided": 2,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 27.12,
+     "q1": 23.83,
+     "q3": 29.79,
+     "min": 19.06,
+     "max": 87.5
+    },
+    "persist_4": {
+     "no": 13,
+     "yes": 52
+    },
+    "persist_8": {
+     "no": 32,
+     "yes": 33
+    }
+   },
+   "DEC": {
+    "planned": 65,
+    "grounded": 42,
+    "premature": 14,
+    "undecided": 0,
+    "missed": 2,
+    "unmet": 6,
+    "unreached": 1,
+    "confirmed": 56,
+    "scene_seconds_at_commit": {
+     "n": 56,
+     "median": 45.02,
+     "q1": 33.66,
+     "q3": 63.42,
+     "min": 26.58,
+     "max": 217.86
+    },
+    "persist_4": {
+     "no": 12,
+     "yes": 43,
+     "None": 1
+    },
+    "persist_8": {
+     "no": 24,
+     "yes": 31,
+     "None": 1
+    }
+   }
+  },
+  "paired": {
+   "net": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.4323,
+     "second_mean": 0.1458,
+     "mean_difference": 0.2865,
+     "bootstrap_95": [
+      0.0052,
+      0.5521
+     ],
+     "sign_flip_p": 0.05766,
+     "first_higher": 18,
+     "second_higher": 5,
+     "tied": 9
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.4323,
+     "second_mean": -0.2396,
+     "mean_difference": 0.6719,
+     "bootstrap_95": [
+      0.3438,
+      0.9844
+     ],
+     "sign_flip_p": 0.00045,
+     "first_higher": 19,
+     "second_higher": 3,
+     "tied": 10
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": -0.2396,
+     "second_mean": 0.1458,
+     "mean_difference": -0.3854,
+     "bootstrap_95": [
+      -0.6979,
+      -0.0781
+     ],
+     "sign_flip_p": 0.02802,
+     "first_higher": 7,
+     "second_higher": 14,
+     "tied": 11
+    }
+   },
+   "grounded": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6458,
+     "second_mean": 0.5729,
+     "mean_difference": 0.0729,
+     "bootstrap_95": [
+      -0.0677,
+      0.2031
+     ],
+     "sign_flip_p": 0.38626,
+     "first_higher": 12,
+     "second_higher": 6,
+     "tied": 14
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.6458,
+     "second_mean": 0.3646,
+     "mean_difference": 0.2812,
+     "bootstrap_95": [
+      0.125,
+      0.4375
+     ],
+     "sign_flip_p": 0.00288,
+     "first_higher": 16,
+     "second_higher": 2,
+     "tied": 14
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.3646,
+     "second_mean": 0.5729,
+     "mean_difference": -0.2083,
+     "bootstrap_95": [
+      -0.3594,
+      -0.0573
+     ],
+     "sign_flip_p": 0.0145,
+     "first_higher": 5,
+     "second_higher": 14,
+     "tied": 13
+    }
+   },
+   "premature": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.2135,
+     "second_mean": 0.4271,
+     "mean_difference": -0.2135,
+     "bootstrap_95": [
+      -0.3594,
+      -0.0625
+     ],
+     "sign_flip_p": 0.01532,
+     "first_higher": 5,
+     "second_higher": 19,
+     "tied": 8
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.2135,
+     "second_mean": 0.6042,
+     "mean_difference": -0.3906,
+     "bootstrap_95": [
+      -0.5625,
+      -0.2188
+     ],
+     "sign_flip_p": 0.00034,
+     "first_higher": 2,
+     "second_higher": 19,
+     "tied": 11
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6042,
+     "second_mean": 0.4271,
+     "mean_difference": 0.1771,
+     "bootstrap_95": [
+      0.0156,
+      0.3385
+     ],
+     "sign_flip_p": 0.04918,
+     "first_higher": 14,
+     "second_higher": 7,
+     "tied": 11
+    }
+   },
+   "committed": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 1.0,
+     "second_mean": 1.0,
+     "mean_difference": 0.0,
+     "bootstrap_95": [
+      0.0,
+      0.0
+     ],
+     "sign_flip_p": 1.0,
+     "first_higher": 0,
+     "second_higher": 0,
+     "tied": 32
+    }
+   }
+  }
+ },
+ "without_judge_1": {
+  "model": "majority of judges 2 and 3; a split is undecided",
+  "by_arm": {
+   "CLK": {
+    "planned": 65,
+    "grounded": 35,
+    "premature": 19,
+    "undecided": 11,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 46.4,
+     "q1": 44.01,
+     "q3": 46.77,
+     "min": 41.78,
+     "max": 49.45
+    },
+    "persist_4": {
+     "no": 10,
+     "yes": 50,
+     "tie": 5
+    },
+    "persist_8": {
+     "tie": 6,
+     "yes": 36,
+     "no": 23
+    }
+   },
+   "OBS": {
+    "planned": 65,
+    "grounded": 25,
+    "premature": 29,
+    "undecided": 11,
+    "missed": 0,
+    "unmet": 0,
+    "unreached": 0,
+    "confirmed": 65,
+    "scene_seconds_at_commit": {
+     "n": 65,
+     "median": 27.12,
+     "q1": 23.83,
+     "q3": 29.79,
+     "min": 19.06,
+     "max": 87.5
+    },
+    "persist_4": {
+     "tie": 2,
+     "no": 12,
+     "yes": 51
+    },
+    "persist_8": {
+     "tie": 7,
+     "no": 27,
+     "yes": 31
+    }
+   },
+   "DEC": {
+    "planned": 65,
+    "grounded": 41,
+    "premature": 6,
+    "undecided": 9,
+    "missed": 2,
+    "unmet": 6,
+    "unreached": 1,
+    "confirmed": 56,
+    "scene_seconds_at_commit": {
+     "n": 56,
+     "median": 45.02,
+     "q1": 33.66,
+     "q3": 63.42,
+     "min": 26.58,
+     "max": 217.86
+    },
+    "persist_4": {
+     "no": 9,
+     "yes": 42,
+     "None": 1,
+     "tie": 4
+    },
+    "persist_8": {
+     "no": 21,
+     "yes": 30,
+     "None": 1,
+     "tie": 4
+    }
+   }
+  },
+  "paired": {
+   "net": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.5365,
+     "second_mean": 0.25,
+     "mean_difference": 0.2865,
+     "bootstrap_95": [
+      0.0365,
+      0.5312
+     ],
+     "sign_flip_p": 0.04079,
+     "first_higher": 14,
+     "second_higher": 6,
+     "tied": 12
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.5365,
+     "second_mean": -0.0677,
+     "mean_difference": 0.6042,
+     "bootstrap_95": [
+      0.3125,
+      0.875
+     ],
+     "sign_flip_p": 0.00037,
+     "first_higher": 22,
+     "second_higher": 3,
+     "tied": 7
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": -0.0677,
+     "second_mean": 0.25,
+     "mean_difference": -0.3177,
+     "bootstrap_95": [
+      -0.5729,
+      -0.0573
+     ],
+     "sign_flip_p": 0.02731,
+     "first_higher": 8,
+     "second_higher": 15,
+     "tied": 9
+    }
+   },
+   "grounded": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.6302,
+     "second_mean": 0.5417,
+     "mean_difference": 0.0885,
+     "bootstrap_95": [
+      -0.0469,
+      0.2292
+     ],
+     "sign_flip_p": 0.28847,
+     "first_higher": 12,
+     "second_higher": 7,
+     "tied": 13
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.6302,
+     "second_mean": 0.3802,
+     "mean_difference": 0.25,
+     "bootstrap_95": [
+      0.0938,
+      0.4062
+     ],
+     "sign_flip_p": 0.00979,
+     "first_higher": 15,
+     "second_higher": 3,
+     "tied": 14
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.3802,
+     "second_mean": 0.5417,
+     "mean_difference": -0.1615,
+     "bootstrap_95": [
+      -0.3281,
+      0.0156
+     ],
+     "sign_flip_p": 0.08969,
+     "first_higher": 7,
+     "second_higher": 14,
+     "tied": 11
+    }
+   },
+   "premature": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.0938,
+     "second_mean": 0.2917,
+     "mean_difference": -0.1979,
+     "bootstrap_95": [
+      -0.3333,
+      -0.0625
+     ],
+     "sign_flip_p": 0.01282,
+     "first_higher": 2,
+     "second_higher": 14,
+     "tied": 16
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.0938,
+     "second_mean": 0.4479,
+     "mean_difference": -0.3542,
+     "bootstrap_95": [
+      -0.4948,
+      -0.2031
+     ],
+     "sign_flip_p": 0.00012,
+     "first_higher": 1,
+     "second_higher": 20,
+     "tied": 11
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.4479,
+     "second_mean": 0.2917,
+     "mean_difference": 0.1562,
+     "bootstrap_95": [
+      0.0469,
+      0.2656
+     ],
+     "sign_flip_p": 0.01953,
+     "first_higher": 11,
+     "second_higher": 2,
+     "tied": 19
+    }
+   },
+   "committed": {
+    "DEC-CLK": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "DEC-OBS": {
+     "n_worlds": 32,
+     "first_mean": 0.8594,
+     "second_mean": 1.0,
+     "mean_difference": -0.1406,
+     "bootstrap_95": [
+      -0.2344,
+      -0.0625
+     ],
+     "sign_flip_p": 0.00781,
+     "first_higher": 0,
+     "second_higher": 8,
+     "tied": 24
+    },
+    "OBS-CLK": {
+     "n_worlds": 32,
+     "first_mean": 1.0,
+     "second_mean": 1.0,
+     "mean_difference": 0.0,
+     "bootstrap_95": [
+      0.0,
+      0.0
+     ],
+     "sign_flip_p": 1.0,
+     "first_higher": 0,
+     "second_higher": 0,
+     "tied": 32
+    }
+   }
+  }
+ },
+ "agreement": {
+  "position_packets": 194,
+  "pairs": {
+   "1-2": {
+    "n": 194,
+    "agreement": 0.8814,
+    "kappa": 0.7418,
+    "table": {
+     "False/False": 57,
+     "False/True": 18,
+     "True/False": 5,
+     "True/True": 114
+    }
+   },
+   "1-3": {
+    "n": 192,
+    "agreement": 0.8646,
+    "kappa": 0.7229,
+    "table": {
+     "False/False": 67,
+     "False/True": 6,
+     "True/False": 20,
+     "True/True": 99
+    }
+   },
+   "2-3": {
+    "n": 192,
+    "agreement": 0.8333,
+    "kappa": 0.6549,
+    "table": {
+     "False/False": 58,
+     "False/True": 3,
+     "True/False": 29,
+     "True/True": 102
+    }
+   }
+  },
+  "votes_for_arrived": {
+   "0/2": 1,
+   "3/3": 98,
+   "0/3": 54,
+   "1/3": 19,
+   "2/3": 21,
+   "1/2": 1
+  }
+ },
+ "sessions": {
+  "CLK": {
+   "with_frames": 32,
+   "analysed_seconds": {
+    "n": 32,
+    "median": 239.01,
+    "q1": 238.62,
+    "q3": 239.24,
+    "min": 238.02,
+    "max": 239.84
+   },
+   "attempts_over_one": 14
+  },
+  "OBS": {
+   "with_frames": 32,
+   "analysed_seconds": {
+    "n": 32,
+    "median": 238.84,
+    "q1": 238.36,
+    "q3": 239.4,
+    "min": 236.2,
+    "max": 239.91
+   },
+   "attempts_over_one": 16
+  },
+  "DEC": {
+   "with_frames": 32,
+   "analysed_seconds": {
+    "n": 32,
+    "median": 238.94,
+    "q1": 238.48,
+    "q3": 239.28,
+    "min": 238.06,
+    "max": 239.97
+   },
+   "attempts_over_one": 14
+  }
+ }
+}

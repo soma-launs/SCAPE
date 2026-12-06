@@ -1,0 +1,14 @@
+{
+  "premise_id": "f08",
+  "arm": "LMD",
+  "played_seconds": 240.42,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "cove_sunset",
+      "target_node_id": "pier_boat_deck",
+      "applied_before_chunk": 20,
+      "request_id": "qwen-cc6e5910ff614d5bb2aba0590d6638d2"
+    }
+  ]
+}

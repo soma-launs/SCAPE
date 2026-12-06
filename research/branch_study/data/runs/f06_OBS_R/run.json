@@ -1,0 +1,14 @@
+{
+  "premise_id": "f06",
+  "arm": "OBS",
+  "played_seconds": 240.8,
+  "last_chunk": 125,
+  "commits": [
+    {
+      "source_node_id": "desert_plain",
+      "target_node_id": "walled_garden",
+      "applied_before_chunk": 37,
+      "request_id": "qwen-337eced5e53b406c820eeb63bb9152c1"
+    }
+  ]
+}
